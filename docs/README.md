@@ -51,4 +51,5 @@ The official pages named in the brief were read for this pack: the OpenCV 4.13.0
 ## Team
 
 - [Agent knowledge](../knowledge/README.md): per-agent notes from official docs and tested worked examples, plus the findings from running them.
+- [Agent brains](agent-brains.md): each agent's name, model (opus, sonnet or haiku) and why, personality, and knowledge folder.
 - [expert-roster.md](expert-roster.md): the expert agents, their one-line jobs, and which agents share each skill (built as `.claude/agents/` and `.claude/skills/`; see `CLAUDE.md`).

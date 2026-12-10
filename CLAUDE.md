@@ -19,25 +19,27 @@ Research pack (read before working): `docs/README.md` → `docs/01-opencv-js-pip
 
 ## The team (project subagents in `.claude/agents/`)
 
-| Agent | Role |
-|---|---|
-| `orchestrator` | **Team lead.** Plans waves, runs experts in parallel, routes every handoff, guards contracts, gates shipping |
-| `meta-agent` | Maintains the team itself: agents, skills, roster, this file |
-| `opencv-js-expert` | CV pipeline: `src/cv/pixelate.js` |
-| `webassembly-expert` | OpenCV.js loading, Web Worker + client, Wasm performance and memory, `vendor/` |
-| `indexeddb-expert` | `src/db/**`: schema, transactions, quota and persistence |
-| `ui-designer-apple-liquid-glass` (**Sable**) | Apple-inspired Liquid Glass visual design, `styles/**`, tokens, icons |
-| `ux-designer-apple-hig` (**Wren**) | Apple-HIG-inspired flows, states, copy, accessible interactions (`docs/design/`) |
-| `web-app-engineer` | `index.html`, `src/app/**`: UI and integration |
-| `qa-test-engineer` | Playwright tests, fixtures, Definition-of-Done gate, screenshots |
-| `netlify-deploy-engineer` | `netlify.toml`, `_headers`, deploy and live verification |
-| `security-privacy-reviewer` | CSP (WebAssembly), camera and input rules, privacy sign-off |
-| `technical-writer` | README, user guide, final report |
+| Agent | Name · model | Role |
+|---|---|---|
+| `orchestrator` | **Maren** · opus | **Team lead.** Plans waves, runs experts in parallel, routes every handoff, guards contracts, gates shipping |
+| `meta-agent` | **Theo** · sonnet | Maintains the team itself: agents, skills, roster, this file |
+| `opencv-js-expert` | **Iris** · opus | CV pipeline: `src/cv/pixelate.js` |
+| `webassembly-expert` | **Otto** · opus | OpenCV.js loading, Web Worker + client, Wasm performance and memory, `vendor/` |
+| `indexeddb-expert` | **Hazel** · sonnet | `src/db/**`: schema, transactions, quota and persistence |
+| `ui-designer-apple-liquid-glass` | **Sable** · sonnet | Apple-inspired Liquid Glass visual design, `styles/**`, tokens, icons |
+| `ux-designer-apple-hig` | **Wren** · sonnet | Apple-HIG-inspired flows, states, copy, accessible interactions (`docs/design/`) |
+| `web-app-engineer` | **Milo** · sonnet | `index.html`, `src/app/**`: UI and integration |
+| `qa-test-engineer` | **Quinn** · sonnet | Playwright tests, fixtures, Definition-of-Done gate, screenshots |
+| `netlify-deploy-engineer` | **Dash** · haiku | `netlify.toml`, `_headers`, deploy and live verification |
+| `security-privacy-reviewer` | **Vera** · sonnet | CSP (WebAssembly), camera and input rules, privacy sign-off |
+| `technical-writer` | **Paige** · sonnet | README, user guide, final report |
 
 Each agent preloads its knowledge from **project skills** in `.claude/skills/<skill>/SKILL.md` through its `skills:`
 frontmatter (23 skills; the sharing table is in `docs/expert-roster.md`). Every agent preloads `team-handoff-protocol`.
 
 **Knowledge folders:** every agent also has `knowledge/<agent>/docs/` (notes from official documentation, each with its source link) and `knowledge/<agent>/examples/` (small worked examples that were run, with recorded results). Each agent file has a **Before you answer** section: read every file in that folder first and prefer it over memory. Index and key findings: `knowledge/README.md`.
+
+**Brains and personalities:** each agent has a first name, a personality (its **Who you are** section) and a `model:` chosen for its job: opus for the orchestrator, OpenCV.js and WebAssembly experts, sonnet for everyday engineering, design, review and writing, haiku for the Netlify checklist job. Table: `docs/agent-brains.md`. The orchestrator never passes a `model` on Agent calls, because that would override the file.
 
 ## How the team works
 

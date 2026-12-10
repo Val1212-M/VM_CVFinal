@@ -12,18 +12,18 @@ Roles are limited to what a static, browser-only app needs: there are no backend
 
 | # | Agent (file name) | Role | Job (one line) |
 |---|---|---|---|
-| 1 | `orchestrator` | Orchestrator (team lead) | Runs the team: turns goals into a wave plan, dispatches experts in parallel, routes every handoff between them, guards shared contracts, and decides when the app is ready to ship. |
-| 2 | `meta-agent` | Meta agent (team architect) | Designs and maintains the team itself: writes and audits the subagent and skill files, keeps the roster, CLAUDE.md and skill wiring consistent, and proposes new roles or skills when gaps appear. |
-| 3 | `opencv-js-expert` | OpenCV.js expert | Owns the computer-vision core: implements and tunes the shrink → k-means palette → nearest-neighbour pipeline in OpenCV.js, worker-safe and leak-free. |
-| 4 | `webassembly-expert` | WebAssembly expert | Owns the runtime: self-hosts and loads OpenCV.js (Wasm), runs it in a Web Worker with a safe message protocol, watchdog and respawn, and keeps load time, speed and memory within budget. |
-| 5 | `indexeddb-expert` | IndexedDB expert | Owns persistence: designs the versioned IndexedDB schema and implements db.js so sprites (original + pixel-art Blobs, palette, settings), user settings and history survive refreshes, upgrades and storage pressure. |
+| 1 | `orchestrator` | Orchestrator (team lead): Maren | Runs the team: turns goals into a wave plan, dispatches experts in parallel, routes every handoff between them, guards shared contracts, and decides when the app is ready to ship. |
+| 2 | `meta-agent` | Meta agent (team architect): Theo | Designs and maintains the team itself: writes and audits the subagent and skill files, keeps the roster, CLAUDE.md and skill wiring consistent, and proposes new roles or skills when gaps appear. |
+| 3 | `opencv-js-expert` | OpenCV.js expert: Iris | Owns the computer-vision core: implements and tunes the shrink → k-means palette → nearest-neighbour pipeline in OpenCV.js, worker-safe and leak-free. |
+| 4 | `webassembly-expert` | WebAssembly expert: Otto | Owns the runtime: self-hosts and loads OpenCV.js (Wasm), runs it in a Web Worker with a safe message protocol, watchdog and respawn, and keeps load time, speed and memory within budget. |
+| 5 | `indexeddb-expert` | IndexedDB expert: Hazel | Owns persistence: designs the versioned IndexedDB schema and implements db.js so sprites (original + pixel-art Blobs, palette, settings), user settings and history survive refreshes, upgrades and storage pressure. |
 | 6 | `ui-designer-apple-liquid-glass` | UI designer: Sable (Apple-style Liquid Glass) | Sable designs the look: an Apple-inspired Liquid Glass visual language (translucent controls over color-accurate canvases), design tokens, component styles, icons and light/dark themes. |
 | 7 | `ux-designer-apple-hig` | UX designer: Wren (Apple HIG) | Wren designs how it works: HIG-inspired flows, information hierarchy, every screen state, plain-language copy and accessible interactions, from first photo to downloaded sprite and gallery. |
-| 8 | `web-app-engineer` | Web app (front-end) engineer | Builds the app shell and integrates everything: the static HTML/ES-module UI, upload and webcam input, settings, result view, PNG download and gallery, wired to the worker client and db.js. |
-| 9 | `qa-test-engineer` | QA and test engineer | Proves it works: builds the Playwright test suite and fixtures, verifies pipeline invariants, worker resilience, memory, persistence, downloads, webcam and accessibility, and gates every wave against the Definition of Done. |
-| 10 | `netlify-deploy-engineer` | Netlify deploy engineer | Ships it: owns netlify.toml and _headers (caching, MIME, security headers), checks the opencv.js file-size limit, prepares the Git-connected static deploy, and verifies the live site. |
-| 11 | `security-privacy-reviewer` | Security and privacy reviewer | Keeps it safe and private: defines the CSP (including what WebAssembly needs), camera and input-handling rules, and reviews code and headers so photos never leave the device. |
-| 12 | `technical-writer` | Technical writer | Explains it: writes the README, the user guide (including DevTools troubleshooting) and the course final report, and keeps the research docs index current. |
+| 8 | `web-app-engineer` | Web app (front-end) engineer: Milo | Builds the app shell and integrates everything: the static HTML/ES-module UI, upload and webcam input, settings, result view, PNG download and gallery, wired to the worker client and db.js. |
+| 9 | `qa-test-engineer` | QA and test engineer: Quinn | Proves it works: builds the Playwright test suite and fixtures, verifies pipeline invariants, worker resilience, memory, persistence, downloads, webcam and accessibility, and gates every wave against the Definition of Done. |
+| 10 | `netlify-deploy-engineer` | Netlify deploy engineer: Dash | Ships it: owns netlify.toml and _headers (caching, MIME, security headers), checks the opencv.js file-size limit, prepares the Git-connected static deploy, and verifies the live site. |
+| 11 | `security-privacy-reviewer` | Security and privacy reviewer: Vera | Keeps it safe and private: defines the CSP (including what WebAssembly needs), camera and input-handling rules, and reviews code and headers so photos never leave the device. |
+| 12 | `technical-writer` | Technical writer: Paige | Explains it: writes the README, the user guide (including DevTools troubleshooting) and the course final report, and keeps the research docs index current. |
 
 Required by the brief: `orchestrator`, `opencv-js-expert`, `webassembly-expert`, `indexeddb-expert`, plus `meta-agent`, `ui-designer-apple-liquid-glass` (persona **Sable**) and `ux-designer-apple-hig` (persona **Wren**). The other five (`web-app-engineer`, `qa-test-engineer`, `netlify-deploy-engineer`, `security-privacy-reviewer`, `technical-writer`) cover integration, verification, static hosting, the CSP needed for WebAssembly plus camera privacy, and the course deliverables.
 
@@ -31,13 +31,13 @@ Required by the brief: `orchestrator`, `opencv-js-expert`, `webassembly-expert`,
 
 ### Leadership
 
-#### `orchestrator`: Orchestrator (team lead)
+#### `orchestrator`: Orchestrator (team lead): Maren
 *Runs the team: turns goals into a wave plan, dispatches experts in parallel, routes every handoff between them, guards shared contracts, and decides when the app is ready to ship.*
 
 - **Tools:** Agent, Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `project-delivery-plan`, `static-web-app-architecture`, `pixel-art-pipeline`, `web-worker-protocol`, `indexeddb-schema`, `design-tokens-css`, `netlify-static-deploy`
 
-#### `meta-agent`: Meta agent (team architect)
+#### `meta-agent`: Meta agent (team architect): Theo
 *Designs and maintains the team itself: writes and audits the subagent and skill files, keeps the roster, CLAUDE.md and skill wiring consistent, and proposes new roles or skills when gaps appear.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
@@ -45,19 +45,19 @@ Required by the brief: `orchestrator`, `opencv-js-expert`, `webassembly-expert`,
 
 ### Core experts
 
-#### `opencv-js-expert`: OpenCV.js expert
+#### `opencv-js-expert`: OpenCV.js expert: Iris
 *Owns the computer-vision core: implements and tunes the shrink → k-means palette → nearest-neighbour pipeline in OpenCV.js, worker-safe and leak-free.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `pixel-art-pipeline`, `opencv-js-api`, `cv-mat-memory`, `opencv-js-loading`, `web-worker-protocol`, `webassembly-performance`, `webcam-capture`, `png-export-download`, `static-web-app-architecture`
 
-#### `webassembly-expert`: WebAssembly expert
+#### `webassembly-expert`: WebAssembly expert: Otto
 *Owns the runtime: self-hosts and loads OpenCV.js (Wasm), runs it in a Web Worker with a safe message protocol, watchdog and respawn, and keeps load time, speed and memory within budget.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `opencv-js-loading`, `web-worker-protocol`, `webassembly-performance`, `cv-mat-memory`, `pixel-art-pipeline`, `opencv-js-api`, `netlify-static-deploy`, `browser-security-privacy`, `chrome-devtools-debugging`, `static-web-app-architecture`
 
-#### `indexeddb-expert`: IndexedDB expert
+#### `indexeddb-expert`: IndexedDB expert: Hazel
 *Owns persistence: designs the versioned IndexedDB schema and implements db.js so sprites (original + pixel-art Blobs, palette, settings), user settings and history survive refreshes, upgrades and storage pressure.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
@@ -79,31 +79,31 @@ Required by the brief: `orchestrator`, `opencv-js-expert`, `webassembly-expert`,
 
 ### Build, quality and ship
 
-#### `web-app-engineer`: Web app (front-end) engineer
+#### `web-app-engineer`: Web app (front-end) engineer: Milo
 *Builds the app shell and integrates everything: the static HTML/ES-module UI, upload and webcam input, settings, result view, PNG download and gallery, wired to the worker client and db.js.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `static-web-app-architecture`, `web-worker-protocol`, `indexeddb-schema`, `indexeddb-resilience`, `design-tokens-css`, `apple-hig-ux`, `accessibility-wcag`, `webcam-capture`, `png-export-download`, `opencv-js-loading`, `browser-security-privacy`, `browser-testing-playwright`, `chrome-devtools-debugging`
 
-#### `qa-test-engineer`: QA and test engineer
+#### `qa-test-engineer`: QA and test engineer: Quinn
 *Proves it works: builds the Playwright test suite and fixtures, verifies pipeline invariants, worker resilience, memory, persistence, downloads, webcam and accessibility, and gates every wave against the Definition of Done.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `browser-testing-playwright`, `pixel-art-pipeline`, `opencv-js-api`, `cv-mat-memory`, `web-worker-protocol`, `webassembly-performance`, `indexeddb-schema`, `indexeddb-resilience`, `accessibility-wcag`, `png-export-download`, `chrome-devtools-debugging`, `project-delivery-plan`
 
-#### `netlify-deploy-engineer`: Netlify deploy engineer
+#### `netlify-deploy-engineer`: Netlify deploy engineer: Dash
 *Ships it: owns netlify.toml and _headers (caching, MIME, security headers), checks the opencv.js file-size limit, prepares the Git-connected static deploy, and verifies the live site.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `netlify-static-deploy`, `static-web-app-architecture`, `opencv-js-loading`, `browser-security-privacy`, `webassembly-performance`, `browser-testing-playwright`, `chrome-devtools-debugging`
 
-#### `security-privacy-reviewer`: Security and privacy reviewer
+#### `security-privacy-reviewer`: Security and privacy reviewer: Vera
 *Keeps it safe and private: defines the CSP (including what WebAssembly needs), camera and input-handling rules, and reviews code and headers so photos never leave the device.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep, Bash
 - **Skills:** `team-handoff-protocol`, `browser-security-privacy`, `netlify-static-deploy`, `static-web-app-architecture`, `webcam-capture`, `indexeddb-schema`
 
-#### `technical-writer`: Technical writer
+#### `technical-writer`: Technical writer: Paige
 *Explains it: writes the README, the user guide (including DevTools troubleshooting) and the course final report, and keeps the research docs index current.*
 
 - **Tools:** Read, Write, Edit, Glob, Grep
@@ -206,3 +206,7 @@ Every agent has `knowledge/<agent>/docs/` (reference notes from official documen
 | [`technical-writer`](../knowledge/technical-writer/) | 3 | 6 |
 
 See `CLAUDE.md` for how to start the team, and `docs/README.md` for the research pack every agent reads.
+
+## 8. Names, models and personalities
+
+Every agent has a first name, a personality and a model chosen for its job. See `docs/agent-brains.md`.

@@ -58,7 +58,7 @@ def audit(root, team_rules=True):
         used |= set(sk)
         tools = fm.get("tools", "")
         tools = [t.strip() for t in (tools if isinstance(tools, list) else str(tools).split(","))]
-        agents[name] = dict(tools=tools, skills=sk, body=body)
+        agents[name] = dict(tools=tools, skills=sk, body=body, model=fm.get("model", "inherit"))
     if team_rules:
         for name, a in agents.items():
             has_agent = any(t == "Agent" or t.startswith("Agent(") for t in a["tools"])
@@ -66,6 +66,8 @@ def audit(root, team_rules=True):
                 P.append(f"{name}: only the orchestrator may have the Agent tool (experts never call each other)")
             if "team-handoff-protocol" not in a["skills"]: P.append(f"{name}: does not preload team-handoff-protocol")
             if "## Before you answer" not in a["body"]: P.append(f"{name}: no 'Before you answer' section")
+            if "## Who you are" not in a["body"]: P.append(f"{name}: no 'Who you are' (name and personality) section")
+            if a["model"] not in ("opus", "sonnet", "haiku"): P.append(f"{name}: model '{a['model']}' is not opus, sonnet or haiku")
             for sub in ("docs", "examples"):
                 d = f"{root}/knowledge/{name}/{sub}"
                 if not os.path.isdir(d) or not [x for x in os.listdir(d) if not x.startswith(".")]:
@@ -79,6 +81,12 @@ def audit(root, team_rules=True):
         rtext = open(roster, encoding="utf-8").read() if os.path.isfile(roster) else ""
         for name in agents:
             if f"`{name}`" not in rtext: P.append(f"docs/expert-roster.md does not mention `{name}`")
+        brains = f"{root}/docs/agent-brains.md"
+        btext = open(brains, encoding="utf-8").read() if os.path.isfile(brains) else ""
+        for name, a in agents.items():
+            row = next((l for l in btext.splitlines() if l.startswith(f"| [`{name}`]")), None)
+            if not row: P.append(f"docs/agent-brains.md has no row for `{name}`")
+            elif f"`{a['model']}`" not in row: P.append(f"docs/agent-brains.md model for `{name}` differs from its file ({a['model']})")
         cm = f"{root}/CLAUDE.md"
         if os.path.isfile(cm) and len(open(cm, encoding="utf-8").read().splitlines()) > 200:
             P.append("CLAUDE.md is over 200 lines (docs: target under 200)")
