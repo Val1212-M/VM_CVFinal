@@ -47,3 +47,7 @@ The official pages named in the brief were read for this pack: the OpenCV 4.13.0
 - The exact JS names of the TermCriteria type constants in the chosen build. The docs use defensive fallbacks to the numeric C++ values.
 - Netlify's default `Content-Type` for `.wasm`. The docs set it explicitly instead.
 - Netlify's 10 MB per-file figure comes from a Netlify support-forum answer that cites their troubleshooting docs, not from a spec page.
+
+## Team
+
+- [expert-roster.md](expert-roster.md): the expert agents, their one-line jobs, and which agents share each skill (built as `.claude/agents/` and `.claude/skills/`; see `CLAUDE.md`).
