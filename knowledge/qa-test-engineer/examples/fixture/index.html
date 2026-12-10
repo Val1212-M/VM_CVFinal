@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Pixel-Art Maker (test fixture)</title>
+<!-- A stand-in with the real app's user-visible contract (labels, status text, gallery), so the spec shows the
+     patterns. Point the spec at the real index.html once Wave 1 exists. -->
+<main>
+  <label>Choose a photo <input type="file" accept="image/png,image/jpeg,image/webp"></label>
+  <div role="radiogroup" aria-label="Sprite width">
+    <button role="radio" aria-checked="false" data-w="32">32</button>
+    <button role="radio" aria-checked="true" data-w="64">64</button>
+    <button role="radio" aria-checked="false" data-w="128">128</button>
+  </div>
+  <p role="status" aria-live="polite" data-testid="status">Choose a photo to start.</p>
+  <button id="download" disabled>Download PNG</button>
+  <h2>Gallery</h2><ul aria-label="Gallery" data-testid="gallery"></ul>
+</main>
+<script type="module" src="app.js"></script>

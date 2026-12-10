@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>wasm-expert examples</title>
+<script type="module">
+import { CvClient } from './cv-client.js';
+const log = {};
+// ---- Example 1: OpenCV worker, transfer, watchdog + respawn
+const client = new CvClient('./cv-worker.js', { jobMs: 3000 });
+log.version = await client.ready;
+const W = 64, H = 64, px = new Uint8ClampedArray(W * H * 4);
+// left half red, right half blue (a checkerboard would be averaged to one color by INTER_AREA)
+for (let i = 0; i < W * H; i++) px.set((i % W) < W / 2 ? [250, 10, 10, 255] : [10, 10, 250, 255], i * 4);
+const r = await client.run({ type: 'pixelate', width: W, height: H, buffer: px.buffer, k: 2 }, [px.buffer]);
+log.transferredByteLength = px.byteLength;                          // 0 after transfer (MDN)
+log.centers = Array.from(r.centers, Math.round);
+try { await client.run({ type: 'hang' }); } catch (e) { log.hang = e.message; }
+log.restarts = client.restarts;
+log.versionAfterRespawn = await client.ready;
+const r2 = await client.run({ type: 'pixelate', width: 2, height: 2, buffer: new Uint8ClampedArray(16).fill(200).buffer, k: 1 });
+log.afterRespawnCenters = Array.from(r2.centers, Math.round);
+
+// ---- Example 2: instantiateStreaming needs application/wasm; instantiate(ArrayBuffer) does not.
+const good = await WebAssembly.instantiateStreaming(fetch('/add.wasm'));
+log.addGood = good.instance.exports.add(2, 3);
+try { await WebAssembly.instantiateStreaming(fetch('/wrong-mime/add.wasm')); log.wrongMime = 'no error'; }
+catch (e) { log.wrongMime = e.name + ': ' + e.message; }
+const fallback = await WebAssembly.instantiate(await (await fetch('/wrong-mime/add.wasm')).arrayBuffer());
+log.addFallback = fallback.instance.exports.add(40, 2);
+
+// ---- Example 3: Memory.grow detaches the old buffer (MDN WebAssembly.Memory)
+const mem = new WebAssembly.Memory({ initial: 1, maximum: 4 });
+const view = new Uint8Array(mem.buffer); view[0] = 7;
+mem.grow(1);
+log.oldViewLengthAfterGrow = view.byteLength;                       // 0: detached
+log.newBufferBytes = mem.buffer.byteLength;                         // 2 * 65536
+log.valueKept = new Uint8Array(mem.buffer)[0];
+window.__log = log;
+</script>

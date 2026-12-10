@@ -15,8 +15,9 @@ description: "How to self-host, load and detect readiness of OpenCV.js 4.13 (pro
 async function getCv() {
   let m = self.cv;
   if (m instanceof Promise) m = await m;
-  if (!m.Mat) await new Promise(r => (m.onRuntimeInitialized = r));
-  return m;
+  if (!m.Mat) await new Promise(r => (m.onRuntimeInitialized = () => r()));
+  // Emscripten's Module has its own `then`: returning it from an async function never settles, so wrap it.
+  return { cv: m };
 }
 ```
 - If you set `Module.onRuntimeInitialized`, do it **before** the script loads (helpers.js chains it).

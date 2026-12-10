@@ -117,7 +117,7 @@ Required by the brief: `orchestrator`, `opencv-js-expert`, `webassembly-expert`,
 | `static-web-app-architecture` | The architecture rules for the Pixel-Art Maker: a static, browser-only app with no build step, no server and no API keys, plus the folder layout, module boundaries and local dev server. | `orchestrator`, `meta-agent`, `opencv-js-expert`, `webassembly-expert`, `indexeddb-expert`, `web-app-engineer`, `netlify-deploy-engineer`, `security-privacy-reviewer`, `technical-writer` | 9 |
 | `chrome-devtools-debugging` | How to diagnose and fix Pixel-Art Maker problems in Chrome DevTools: the Application panel's IndexedDB view (view, refresh, delete entry, clear store, delete database), Storage and Clear site data and quota simulation, worker console, Sources threads, Performance, Network cache and MIME checks. | `webassembly-expert`, `indexeddb-expert`, `web-app-engineer`, `qa-test-engineer`, `netlify-deploy-engineer`, `technical-writer` | 6 |
 | `pixel-art-pipeline` | The Pixel-Art Maker algorithm and its output contract: shrink with INTER_AREA, optional median/bilateral smoothing, k-means palette quantization, nearest-neighbour upscale, palette extraction. | `orchestrator`, `opencv-js-expert`, `webassembly-expert`, `ux-designer-apple-hig`, `qa-test-engineer`, `technical-writer` | 6 |
-| `browser-security-privacy` | Security and privacy requirements for a browser-only image app: Content-Security-Policy for OpenCV.js WebAssembly (wasm-unsafe-eval), worker CSP, camera Permissions-Policy, no data leaving the device, safe file handling and DOM output. | `webassembly-expert`, `indexeddb-expert`, `web-app-engineer`, `netlify-deploy-engineer`, `security-privacy-reviewer` | 5 |
+| `browser-security-privacy` | Security and privacy requirements for a browser-only image app: Content-Security-Policy for OpenCV.js (strict page policy, worker policy with unsafe-eval for Embind), camera Permissions-Policy, no data leaving the device, safe file handling and DOM output. | `webassembly-expert`, `indexeddb-expert`, `web-app-engineer`, `netlify-deploy-engineer`, `security-privacy-reviewer` | 5 |
 | `indexeddb-schema` | The IndexedDB contract for the Pixel-Art Maker: database name/version, object stores (sprites, settings, history), indexes, the sprite record shape with image Blobs and palette, and migration rules. | `orchestrator`, `indexeddb-expert`, `web-app-engineer`, `qa-test-engineer`, `security-privacy-reviewer` | 5 |
 | `netlify-static-deploy` | Deploying the Pixel-Art Maker to Netlify as a static site: publish directory, _headers and netlify.toml syntax, caching rules (immutable versioned vendor file, revalidated app shell), application/wasm, file-size guidance, atomic deploys, post-deploy checks. | `orchestrator`, `webassembly-expert`, `netlify-deploy-engineer`, `security-privacy-reviewer`, `technical-writer` | 5 |
 | `web-worker-protocol` | The message contract between the main thread (cv-client.js) and the OpenCV worker (cv-worker.js): message types, transferables, job ids, timeouts, cancel and respawn. | `orchestrator`, `opencv-js-expert`, `webassembly-expert`, `web-app-engineer`, `qa-test-engineer` | 5 |
@@ -185,5 +185,24 @@ A contract change is reported with `contracts_touched:` in a Handoff Report. The
 2. **Wave 1, build (parallel):** OpenCV.js expert (`pixelate.js`), WebAssembly expert (worker + client), IndexedDB expert (`db.js`), web-app engineer (UI with mocks), Sable (`app.css`), QA (harness + pipeline tests).
 3. **Wave 2, integrate:** web-app engineer wires the real modules. QA runs e2e, leak and timeout tests. Sable and Wren review screenshots. The security reviewer signs off.
 4. **Wave 3, ship:** Netlify engineer deploy checklist, technical writer docs and report, QA live smoke test.
+
+## 7. Knowledge folders
+
+Every agent has `knowledge/<agent>/docs/` (reference notes from official documentation, each with its source link) and `knowledge/<agent>/examples/` (small worked examples that were run, with recorded results). Each agent file has a **Before you answer** section: read every file there first and prefer it over memory. The agent owns its folder; `meta-agent` keeps the structure consistent.
+
+| Agent | Docs | Examples |
+|---|---:|---:|
+| [`orchestrator`](../knowledge/orchestrator/) | 2 | 5 |
+| [`meta-agent`](../knowledge/meta-agent/) | 3 | 4 |
+| [`opencv-js-expert`](../knowledge/opencv-js-expert/) | 5 | 5 |
+| [`webassembly-expert`](../knowledge/webassembly-expert/) | 5 | 5 |
+| [`indexeddb-expert`](../knowledge/indexeddb-expert/) | 6 | 7 |
+| [`ui-designer-apple-liquid-glass`](../knowledge/ui-designer-apple-liquid-glass/) | 5 | 7 |
+| [`ux-designer-apple-hig`](../knowledge/ux-designer-apple-hig/) | 6 | 5 |
+| [`web-app-engineer`](../knowledge/web-app-engineer/) | 4 | 6 |
+| [`qa-test-engineer`](../knowledge/qa-test-engineer/) | 4 | 4 |
+| [`netlify-deploy-engineer`](../knowledge/netlify-deploy-engineer/) | 3 | 4 |
+| [`security-privacy-reviewer`](../knowledge/security-privacy-reviewer/) | 3 | 2 |
+| [`technical-writer`](../knowledge/technical-writer/) | 3 | 6 |
 
 See `CLAUDE.md` for how to start the team, and `docs/README.md` for the research pack every agent reads.

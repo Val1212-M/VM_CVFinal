@@ -53,6 +53,7 @@ Rules:
 | `.claude/**`, `docs/expert-roster.md` | meta-agent | orchestrator |
 | `docs/team/plan.md`, `docs/team/decisions.md` | orchestrator | everyone |
 | `CLAUDE.md` | meta-agent (with orchestrator) | everyone |
+| `knowledge/<agent>/**` (notes and worked examples) | that agent (structure: meta-agent) | that agent |
 
 Research context for all agents is in `docs/01…05-*.md`. Read the relevant one before starting.
 

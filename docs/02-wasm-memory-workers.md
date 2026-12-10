@@ -78,7 +78,7 @@ JavaScript on the page runs on the **main thread**, which also paints and handle
 main thread (UI)                                  cv-worker.js (classic worker)
 ────────────────                                  ────────────────────────────
 new Worker('cv-worker.js')  ───────────────────▶  importScripts('opencv.js')
-                                                  cv = await getCv()
+                                                  { cv } = await getCv()
                             ◀──────────────────── postMessage({type:'ready'})
 file/webcam → ImageData (downscaled)
 postMessage({type:'pixelate', id, imageData,
@@ -100,18 +100,19 @@ importScripts('opencv.js');                // same-origin path on Netlify (e.g. 
 async function getCv() {
   let m = self.cv;
   if (m instanceof Promise) m = await m;
-  if (!m.Mat) await new Promise(r => (m.onRuntimeInitialized = r));
-  return m;
+  if (!m.Mat) await new Promise(r => (m.onRuntimeInitialized = () => r()));
+  // Emscripten's Module has its own `then`: returning it from an async function never settles, so wrap it.
+  return { cv: m };
 }
 
-const ready = getCv().then(cv => { self.postMessage({ type: 'ready', build: cv.getBuildInformation?.().split('\n')[1] }); return cv; })
+const ready = getCv().then((box) => { self.postMessage({ type: 'ready', build: box.cv.getBuildInformation?.().split('\n')[1] }); return box; })
                      .catch(err => { self.postMessage({ type: 'fatal', error: String(err) }); throw err; });
 
 self.onmessage = async (e) => {
   const { type, id, imageData, settings } = e.data;
   if (type !== 'pixelate') return;
   try {
-    const cv = await ready;
+    const { cv } = await ready;             // keep the module wrapped: it is a thenable
     const r = pixelate(cv, imageData, settings);          // from doc 01
     self.postMessage({ type: 'result', id, ...r }, [r.sprite.data.buffer, r.preview.data.buffer]);
   } catch (err) {

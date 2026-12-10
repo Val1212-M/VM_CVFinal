@@ -1,0 +1,10 @@
+# Example 2: netlify.toml for a static site with no build step. Headers live in _headers (one source of truth).
+[build]
+  publish = "."
+  command = ""
+
+# Equivalent TOML form of one rule, for reference (do not duplicate rules that are already in _headers):
+# [[headers]]
+#   for = "/vendor/*"
+#   [headers.values]
+#     Cache-Control = "public, max-age=31536000, immutable"

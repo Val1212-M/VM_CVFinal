@@ -1,0 +1,20 @@
+{
+  "buttons": ["Upload Photo", "Take Photo", "Use Photo", "Retake", "Make Pixel Art", "Generate", "Cancel",
+              "Download PNG", "Save to Gallery", "Delete", "Undo", "Delete All", "Try Again", "Change Photo"],
+  "labels": ["Sprite Width", "Colors", "Gallery"],
+  "messages": [
+    "Drop a photo here.",
+    "Your photo stays on this device.",
+    "Allow camera access in your browser to take a photo.",
+    "Camera access is off. You can turn it on in your browser's site settings, or upload a photo instead.",
+    "Preparing the pixel engine…",
+    "Making pixel art…",
+    "Pixel art ready, 64 by 48, 12 colors.",
+    "Saved to Gallery.",
+    "Sprite deleted.",
+    "Storage is full. Delete some sprites to save new ones.",
+    "That took too long, so it was stopped. Try a smaller sprite or fewer colors.",
+    "The pixel engine didn't load. Check your connection and try again."
+  ],
+  "alerts": [{ "title": "Delete all 23 sprites?", "text": "This can't be undone.", "buttons": ["Cancel", "Delete All"] }]
+}

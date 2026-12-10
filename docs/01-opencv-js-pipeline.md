@@ -69,9 +69,10 @@ async function getCv() {
   let m = self.cv;
   if (m instanceof Promise) m = await m;              // 4.x "promise-typed" builds
   if (!m.Mat) {                                        // still compiling WASM
-    await new Promise(res => { m.onRuntimeInitialized = res; });
+    await new Promise(res => { m.onRuntimeInitialized = () => res(); });
   }
-  return m;
+  // Emscripten's Module has its own `then`: returning it from an async function never settles, so wrap it.
+  return { cv: m };
 }
 ```
 
@@ -191,7 +192,7 @@ Also count the pixels per label. That gives "usage %" for each swatch and lets y
 ## 4. Reference implementation (worker-side, all Mats freed)
 
 ```js
-// pixelate.js: runs inside the worker after `cv = await getCv()`
+// pixelate.js: runs inside the worker after `({ cv } = await getCv())`
 function pixelate(cv, imageData, { spriteWidth = 64, k = 12, smoothing = 'median', scale = 8 }) {
   const mats = [];                         // track every Mat; free all in finally
   const track = m => (mats.push(m), m);

@@ -1,6 +1,6 @@
 ---
 name: browser-security-privacy
-description: "Security and privacy requirements for a browser-only image app: Content-Security-Policy for OpenCV.js WebAssembly (wasm-unsafe-eval), worker CSP, camera Permissions-Policy, no data leaving the device, safe file handling and DOM output. Use when writing headers, handling user files or camera, or reviewing code."
+description: "Security and privacy requirements for a browser-only image app: Content-Security-Policy for OpenCV.js (strict page policy, worker policy with unsafe-eval for Embind), camera Permissions-Policy, no data leaving the device, safe file handling and DOM output. Use when writing headers, handling user files or camera, or reviewing code."
 ---
 
 # Security and privacy
@@ -8,17 +8,26 @@ description: "Security and privacy requirements for a browser-only image app: Co
 **Privacy promise:** photos never leave the device. No uploads, analytics, third-party fonts/CDNs or
 trackers. Say so in the UI and the README.
 
-## CSP (start strict, loosen only on evidence)
+## CSP: split by response (verified in Chromium with the real OpenCV.js build, 2026-12-10)
+Dedicated workers are governed by the CSP delivered **with the worker script's own response**, so the page stays
+strict and only the worker gets what Embind needs.
+
+Page (`/`, `/index.html`):
 ```
-Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self';
+Content-Security-Policy: default-src 'self'; script-src 'self'; worker-src 'self';
   img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self'; connect-src 'self';
-  object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
 ```
-- `'wasm-unsafe-eval'` is needed to compile WebAssembly under CSP.
-- Embind-based builds may also generate JS with `new Function`. If the worker console shows a CSP
-  `unsafe-eval` violation when OpenCV loads, add `'unsafe-eval'` **and document why** in `docs/security.md`.
-- Dedicated workers are governed by the CSP delivered **with the worker script's own response**. Make sure
-  `/src/worker/*` responses carry it (the `/*` rule covers that on Netlify).
+Worker script (`/src/worker/*`):
+```
+Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval';
+  connect-src 'self'; object-src 'none'; base-uri 'none'
+```
+- Evidence: under `'wasm-unsafe-eval'` alone the OpenCV.js worker fails with `EvalError` (Embind uses `new Function`).
+  With the split, OpenCV boots and page `eval` is still blocked. Re-check after every OpenCV.js upgrade.
+- Put CSP on disjoint Netlify paths only (never `/*`), and check each live response shows exactly one CSP.
+- Playwright's `page.evaluate` bypasses CSP: test eval from page scripts.
+- Tested code: `knowledge/security-privacy-reviewer/examples/security-checks.cjs`.
 - No inline scripts or styles (keeps `style-src 'self'`). Set dynamic swatch colors through `element.style.setProperty`,
   which CSP does not block, not through `style=""` attributes in HTML strings.
 

@@ -29,8 +29,16 @@ Research: `docs/04-netlify-deployment.md`.
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(self), microphone=(), geolocation=()
-  Content-Security-Policy: <from security-privacy-reviewer; see browser-security-privacy>
+/
+  Content-Security-Policy: <page policy from browser-security-privacy>
+/index.html
+  Content-Security-Policy: <page policy from browser-security-privacy>
+/src/worker/*
+  Content-Security-Policy: <worker policy from browser-security-privacy>
 ```
+- **CSP only on disjoint paths, never on `/*`.** Netlify concatenates repeated header names into one header (two
+  policies), and its docs don't say how overlapping path rules merge. Verify each live response has exactly one CSP
+  (`curl -sI`). Worked, tested example: `knowledge/netlify-deploy-engineer/examples/_headers`.
 - Never mark un-hashed app files `immutable`.
 - COOP/COEP only if a threaded OpenCV build is adopted (it isn't).
 

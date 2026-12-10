@@ -37,6 +37,8 @@ Research pack (read before working): `docs/README.md` → `docs/01-opencv-js-pip
 Each agent preloads its knowledge from **project skills** in `.claude/skills/<skill>/SKILL.md` through its `skills:`
 frontmatter (23 skills; the sharing table is in `docs/expert-roster.md`). Every agent preloads `team-handoff-protocol`.
 
+**Knowledge folders:** every agent also has `knowledge/<agent>/docs/` (notes from official documentation, each with its source link) and `knowledge/<agent>/examples/` (small worked examples that were run, with recorded results). Each agent file has a **Before you answer** section: read every file in that folder first and prefer it over memory. Index and key findings: `knowledge/README.md`.
+
 ## How the team works
 
 1. **The orchestrator runs the experts in parallel.** It splits a goal into waves (`project-delivery-plan`):
@@ -68,6 +70,7 @@ frontmatter (23 skills; the sharing table is in `docs/expert-roster.md`). Every 
 - Layout and rules: `static-web-app-architecture` (vanilla ES modules, classic worker for OpenCV, no build step).
 - Run locally: `python3 -m http.server 8080` → http://localhost:8080 (Wasm and workers need http, not file://).
 - Every `cv.Mat` is deleted (`cv-mat-memory`). OpenCV never runs on the main thread.
+- CSP: strict page policy; only the worker script's policy adds `'unsafe-eval'` (OpenCV.js Embind needs it; verified).
 - No awaits inside IndexedDB transactions (`indexeddb-resilience`).
 - Cite official docs (OpenCV, MDN, Chrome DevTools, Netlify, webassembly.org) for technical claims.
 - Never commit secrets. None are needed.

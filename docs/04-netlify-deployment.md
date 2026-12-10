@@ -117,6 +117,14 @@ Rules from the Netlify headers doc:
 
 **Do NOT mark `app.js`, `cv-worker.js` or `index.html` as `immutable`** unless their filenames are content-hashed. Otherwise users get stuck on an old version after a deploy (one of the hang scenarios in doc 05).
 
+### Content-Security-Policy (verified 2026-12-10)
+OpenCV.js needs `'unsafe-eval'` (Embind builds functions with `new Function`). `'wasm-unsafe-eval'` alone fails with
+`EvalError`. A dedicated worker takes its CSP from its **own** script response, so keep the page strict and add
+`'unsafe-eval'` only on `/src/worker/*`. Because repeated header names are concatenated and overlapping path rules are
+not documented, put CSP on **disjoint** paths (`/`, `/index.html`, `/src/worker/*`, never `/*`) and check each live
+response shows exactly one CSP with `curl -sI`. Tested files: `knowledge/netlify-deploy-engineer/examples/_headers`
+and `check-headers.cjs`, `knowledge/security-privacy-reviewer/examples/security-checks.cjs`.
+
 ### Optional: COOP/COEP (only for a threaded OpenCV build)
 ```
 /*

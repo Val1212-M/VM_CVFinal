@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Example 2: the control dock. Regular glass over content, segmented controls (radio inputs = native semantics),
+     accent-tinted primary button (color on the background, not the label), 44px targets, visible focus. -->
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glass dock example</title>
+<link rel="stylesheet" href="01-tokens.css">
+<style>
+  body { margin: 0; min-height: 100vh; font: var(--font-body); color: var(--label); background: var(--bg); }
+  .stage { height: 60vh; background: linear-gradient(135deg, #ff6b6b, #ffd93d 40%, #6bcB77 70%, #4d96ff); }
+  .dock {
+    position: fixed; inset: auto var(--space-4) calc(var(--space-4) + env(safe-area-inset-bottom)) var(--space-4);
+    display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; padding: var(--space-3);
+    border-radius: var(--radius-card); background: var(--glass-regular-tint);
+    -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+    box-shadow: var(--glass-edge), var(--shadow-float);
+  }
+  fieldset { border: 0; margin: 0; padding: 0; display: flex; gap: 2px; background: var(--separator);
+             border-radius: var(--radius-control); padding: 2px; }
+  legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  fieldset label { position: relative; }
+  fieldset input { position: absolute; opacity: 0; inset: 0; margin: 0; }
+  fieldset span { display: grid; place-items: center; min-width: var(--hit-min); min-height: var(--hit-min);
+                  padding: 0 var(--space-3); border-radius: var(--radius-control); font: var(--font-callout);
+                  transition: background var(--motion-fast); }
+  fieldset input:checked + span { background: var(--surface); font-weight: 700; box-shadow: 0 1px 3px rgb(0 0 0 / 0.15); }
+  fieldset input:focus-visible + span, .primary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .primary { min-height: var(--hit-min); padding: 0 var(--space-6); border: 0; border-radius: var(--radius-control);
+             background: var(--accent); color: var(--on-accent); font: var(--font-callout); font-weight: 600; }
+</style>
+<div class="stage" role="img" aria-label="Photo area"></div>
+<form class="dock" aria-label="Sprite settings">
+  <fieldset><legend>Sprite width</legend>
+    <label><input type="radio" name="w" value="32"><span>32</span></label>
+    <label><input type="radio" name="w" value="64" checked><span>64</span></label>
+    <label><input type="radio" name="w" value="128"><span>128</span></label>
+  </fieldset>
+  <fieldset><legend>Palette size</legend>
+    <label><input type="radio" name="k" value="8"><span>8</span></label>
+    <label><input type="radio" name="k" value="12" checked><span>12</span></label>
+    <label><input type="radio" name="k" value="16"><span>16</span></label>
+  </fieldset>
+  <button class="primary" type="submit">Generate</button>
+</form>
+</html>
