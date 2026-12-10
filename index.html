@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn a photo into pixel art in your browser with OpenCV.js. Photos never leave your device.">
+  <meta name="color-scheme" content="light dark">
+  <title>Pixel-Art Maker</title>
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/app.css">
+  <script type="module" src="/src/app/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar glass">
+    <a class="brand" href="/" aria-label="Pixel-Art Maker home">
+      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Pixel-Art Maker</span>
+    </a>
+    <nav class="topnav" aria-label="Pages">
+      <a href="/how-it-works.html">How it works</a>
+      <a href="/resources.html">Resources</a>
+    </nav>
+    <div class="engine" data-testid="engine" data-state="loading">
+      <span class="engine-dot" aria-hidden="true"></span>
+      <span class="engine-text" data-testid="engine-text">Preparing the pixel engine…</span>
+      <button type="button" class="btn btn-small" data-testid="engine-retry" hidden>Retry</button>
+    </div>
+  </header>
+
+  <main id="main" class="layout">
+    <section class="card create" aria-labelledby="create-title">
+      <h1 id="create-title" class="title">Make pixel art from a photo</h1>
+      <p class="subtitle">Choose a photo, pick a size and a number of colors, then press Make Pixel Art.</p>
+
+      <div class="dropzone" data-testid="dropzone">
+        <p class="dropzone-hint">Drop a photo here</p>
+        <div class="row">
+          <label class="btn btn-primary file-btn">
+            <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-testid="file-input" aria-label="Upload Photo">
+            Upload Photo
+          </label>
+          <button type="button" class="btn" data-testid="camera-open">Take Photo</button>
+        </div>
+      </div>
+
+      <div class="camera" data-testid="camera" hidden>
+        <video class="camera-video" playsinline muted aria-label="Camera preview"></video>
+        <p class="caption">Your photo stays on this device.</p>
+        <div class="row">
+          <button type="button" class="btn btn-primary" data-testid="camera-capture">Capture</button>
+          <button type="button" class="btn" data-testid="camera-close">Close</button>
+        </div>
+      </div>
+
+      <div class="photo" data-testid="photo" hidden>
+        <img class="photo-thumb" alt="Selected photo" data-testid="photo-thumb">
+        <div>
+          <p class="photo-name" data-testid="photo-name"></p>
+          <p class="caption" data-testid="photo-size"></p>
+        </div>
+      </div>
+
+      <div class="settings">
+        <div class="setting">
+          <span class="setting-label" id="lbl-width">Sprite width</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="lbl-width" data-setting="spriteWidth">
+            <button type="button" role="radio" data-value="32">32</button>
+            <button type="button" role="radio" data-value="64">64</button>
+            <button type="button" role="radio" data-value="128">128</button>
+          </div>
+        </div>
+        <div class="setting">
+          <span class="setting-label" id="lbl-colors">Colors</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="lbl-colors" data-setting="paletteSize">
+            <button type="button" role="radio" data-value="8">8</button>
+            <button type="button" role="radio" data-value="12">12</button>
+            <button type="button" role="radio" data-value="16">16</button>
+          </div>
+        </div>
+        <div class="setting">
+          <span class="setting-label" id="lbl-smooth">Smoothing</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="lbl-smooth" data-setting="smoothing">
+            <button type="button" role="radio" data-value="none">Off</button>
+            <button type="button" role="radio" data-value="median">Median</button>
+            <button type="button" role="radio" data-value="bilateral">Bilateral</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row actions">
+        <button type="button" class="btn btn-primary btn-large" data-testid="generate" disabled>
+          <span class="spinner" aria-hidden="true"></span><span class="btn-label">Make Pixel Art</span>
+        </button>
+        <button type="button" class="btn" data-testid="cancel" hidden>Cancel</button>
+      </div>
+      <p class="status" role="status" aria-live="polite" data-testid="status">Choose a photo to start.</p>
+      <p class="error" role="alert" data-testid="error" hidden></p>
+    </section>
+
+    <section class="card result" aria-labelledby="result-title" data-testid="result" hidden>
+      <div class="result-head">
+        <h2 id="result-title" class="title">Your pixel art</h2>
+        <div class="segmented segmented-small" role="radiogroup" aria-label="View" data-view>
+          <button type="button" role="radio" data-value="side">Side by side</button>
+          <button type="button" role="radio" data-value="slider">Slider</button>
+        </div>
+      </div>
+      <div class="compare" data-testid="compare" data-mode="side">
+        <figure class="pane pane-before">
+          <canvas class="canvas-before" data-testid="before-canvas" aria-label="Before: original photo"></canvas>
+          <figcaption class="tag">Before</figcaption>
+        </figure>
+        <figure class="pane pane-after">
+          <canvas class="canvas-after" data-testid="after-canvas" aria-label="After: pixel art"></canvas>
+          <figcaption class="tag">After</figcaption>
+        </figure>
+      </div>
+      <label class="slider-row" data-testid="slider-row" hidden>
+        <span class="caption">Before</span>
+        <input type="range" min="0" max="100" value="50" data-testid="compare-slider" aria-label="Compare before and after">
+        <span class="caption">After</span>
+      </label>
+      <p class="meta" data-testid="result-meta"></p>
+      <h3 class="section-title" id="palette-title">Palette</h3>
+      <ul class="palette" data-testid="palette" aria-labelledby="palette-title"></ul>
+      <div class="row">
+        <button type="button" class="btn btn-primary" data-testid="download">Download PNG</button>
+        <button type="button" class="btn" data-testid="download-big">Download ×8</button>
+      </div>
+    </section>
+
+    <section class="card gallery" aria-labelledby="gallery-title">
+      <div class="result-head">
+        <h2 id="gallery-title" class="title">Gallery</h2>
+        <p class="caption" data-testid="storage"></p>
+      </div>
+      <p class="caption" data-testid="gallery-empty">Your sprites will appear here.</p>
+      <ul class="gallery-grid" data-testid="gallery"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Photos never leave your device. Everything runs in your browser.</p>
+    <p><a href="/how-it-works.html">How it works</a> · <a href="/resources.html">Resources</a></p>
+    <button type="button" class="btn btn-danger-quiet" data-testid="reset">Reset app data</button>
+  </footer>
+
+  <dialog class="dialog glass" data-testid="confirm">
+    <div class="dialog-body">
+      <p class="dialog-title" data-testid="confirm-title"></p>
+      <p class="caption" data-testid="confirm-body"></p>
+      <div class="row row-end">
+        <button type="button" class="btn" data-testid="confirm-cancel">Cancel</button>
+        <button type="button" class="btn btn-danger" data-testid="confirm-ok">Delete</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

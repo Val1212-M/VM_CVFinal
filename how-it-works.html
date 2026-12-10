@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>How it works · Pixel-Art Maker</title>
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar glass">
+    <a class="brand" href="/" aria-label="Pixel-Art Maker home">
+      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Pixel-Art Maker</span>
+    </a>
+    <nav class="topnav" aria-label="Pages">
+      <a href="/">App</a>
+      <a href="/how-it-works.html" aria-current="page">How it works</a>
+      <a href="/resources.html">Resources</a>
+    </nav>
+  </header>
+  <main id="main" class="layout prose">
+    <article class="card">
+      <h1 class="title-large">How it works</h1>
+      <p class="subtitle">Pixel-Art Maker turns a photo into a small sprite with a few colors. All of it happens on your
+        device, inside your browser. Nothing is uploaded.</p>
+
+      <h2>1. Shrink the photo</h2>
+      <p>Your photo is first made much smaller, for example 64 pixels wide. Each new pixel is the
+        <strong>average</strong> of the block of photo pixels it replaces (OpenCV calls this <code>INTER_AREA</code>).
+        Averaging keeps the colors clean instead of noisy. An optional light smoothing step (median or bilateral filter)
+        removes stray specks.</p>
+
+      <h2>2. Pick a small palette (k-means)</h2>
+      <p>Next the app chooses the 8, 12 or 16 colors that best describe the small image. It uses
+        <strong>k-means clustering</strong>: it places that many “color centers”, gives every pixel to its nearest center,
+        moves each center to the average of its pixels, and repeats until the centers stop moving. Every pixel is then
+        painted with its center's color. Those centers are the palette swatches you see.</p>
+
+      <h2>3. Scale it back up with sharp edges</h2>
+      <p>To show the sprite, each pixel is copied into a square block (OpenCV's <code>INTER_NEAREST</code>). No blending
+        happens between blocks, so the edges stay crisp and blocky, like classic game art.</p>
+
+      <h2>OpenCV.js</h2>
+      <p><strong>OpenCV</strong> is a widely used open-source library for computer vision, written in C++.
+        <strong>OpenCV.js</strong> is the same library made to run in a web browser. The app uses a pinned copy
+        (version 4.13.0) that is served from this site, not from anyone else's server.</p>
+
+      <h2>WebAssembly</h2>
+      <p><strong>WebAssembly</strong> (Wasm) is a compact format that lets code written in languages like C++ run in the
+        browser at close to native speed, inside the browser's security sandbox. OpenCV.js is OpenCV compiled to
+        WebAssembly. The app runs it in a <strong>Web Worker</strong>, a background thread, so the page never freezes
+        while the colors are being computed. The photo is capped at 1024 pixels on its long side first, which keeps the
+        work quick.</p>
+
+      <h2>IndexedDB</h2>
+      <p><strong>IndexedDB</strong> is a database built into your browser. The gallery stores each sprite there: the
+        pixel-art PNG, a reduced copy of your photo, the palette, the sprite size, the number of colors, the date and a
+        name. That's why your gallery is still there after a refresh. The data stays on this device and this website
+        only. Use <em>Reset app data</em> at the bottom of the app to delete all of it.</p>
+
+      <h2>Privacy</h2>
+      <p>No photo, sprite or setting is ever sent anywhere. The camera is used only when you press Take Photo, and it
+        turns off as soon as you capture or close it.</p>
+
+      <p><a class="btn btn-primary" href="/">Open the app</a> <a class="btn" href="/resources.html">See all resources</a></p>
+    </article>
+  </main>
+  <footer class="footer"><p>Photos never leave your device.</p></footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Resources · Pixel-Art Maker</title>
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar glass">
+    <a class="brand" href="/" aria-label="Pixel-Art Maker home">
+      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Pixel-Art Maker</span>
+    </a>
+    <nav class="topnav" aria-label="Pages">
+      <a href="/">App</a>
+      <a href="/how-it-works.html">How it works</a>
+      <a href="/resources.html" aria-current="page">Resources</a>
+    </nav>
+  </header>
+  <main id="main" class="layout prose">
+    <article class="card">
+      <h1 class="title-large">Resources</h1>
+      <p class="subtitle">Every link this project relies on. All of them are documentation pages; the app itself never
+        contacts any of these sites.</p>
+
+      <h2>This project</h2>
+      <ul class="links">
+        <li><a href="https://github.com/val1212-m/vm_cvfinal" rel="noopener noreferrer">GitHub repository (source code)</a></li>
+        <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/docs/user-guide.md" rel="noopener noreferrer">User guide (with troubleshooting)</a></li>
+        <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/README.md" rel="noopener noreferrer">README and deploy steps</a></li>
+        <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/docs/report.md" rel="noopener noreferrer">Final report</a></li>
+        <li><a href="/how-it-works.html">How it works (plain-language explanation)</a></li>
+      </ul>
+
+      <h2>OpenCV.js (computer vision)</h2>
+      <ul class="links">
+        <li><a href="https://docs.opencv.org/4.13.0/d5/d10/tutorial_js_root.html" rel="noopener noreferrer">OpenCV.js tutorials (4.13.0)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d0/d84/tutorial_js_usage.html" rel="noopener noreferrer">Using OpenCV.js</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/de/d06/tutorial_js_basic_ops.html" rel="noopener noreferrer">Basic operations on images (Mat, memory, delete)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/dd/d52/tutorial_js_geometric_transformations.html" rel="noopener noreferrer">Geometric transformations (resize)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/da/d54/group__imgproc__transform.html" rel="noopener noreferrer">resize and interpolation flags (INTER_AREA, INTER_NEAREST)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d5/d38/group__core__cluster.html" rel="noopener noreferrer">kmeans (core clustering)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d1/d5c/tutorial_py_kmeans_opencv.html" rel="noopener noreferrer">K-means color quantization tutorial</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d9/d5d/classcv_1_1TermCriteria.html" rel="noopener noreferrer">TermCriteria</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/dd/d6a/tutorial_js_filtering.html" rel="noopener noreferrer">Smoothing images (medianBlur, bilateralFilter)</a></li>
+        <li><a href="https://github.com/opencv/opencv/releases/tag/4.13.0" rel="noopener noreferrer">OpenCV 4.13.0 release (source of vendor/opencv-4.13.0.js)</a></li>
+      </ul>
+
+      <h2>WebAssembly and Web Workers</h2>
+      <ul class="links">
+        <li><a href="https://webassembly.org/" rel="noopener noreferrer">webassembly.org</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/WebAssembly" rel="noopener noreferrer">MDN: WebAssembly</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers" rel="noopener noreferrer">MDN: Using Web Workers</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Transferable_objects" rel="noopener noreferrer">MDN: Transferable objects</a></li>
+        <li><a href="https://emscripten.org/docs/api_reference/module.html" rel="noopener noreferrer">Emscripten Module object</a></li>
+      </ul>
+
+      <h2>IndexedDB and storage</h2>
+      <ul class="links">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB" rel="noopener noreferrer">MDN: Using IndexedDB</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/IDBOpenDBRequest/blocked_event" rel="noopener noreferrer">MDN: IDBOpenDBRequest blocked event</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria" rel="noopener noreferrer">MDN: Storage quotas and eviction</a></li>
+        <li><a href="https://developer.chrome.com/docs/devtools/storage/indexeddb" rel="noopener noreferrer">Chrome DevTools: view and change IndexedDB data</a></li>
+      </ul>
+
+      <h2>Browser APIs used by the app</h2>
+      <ul class="links">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia" rel="noopener noreferrer">MDN: getUserMedia (webcam)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/createImageBitmap" rel="noopener noreferrer">MDN: createImageBitmap</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas/convertToBlob" rel="noopener noreferrer">MDN: OffscreenCanvas.convertToBlob (PNG export)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/image-rendering" rel="noopener noreferrer">MDN: image-rendering (pixelated)</a></li>
+      </ul>
+
+      <h2>Security headers</h2>
+      <ul class="links">
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy" rel="noopener noreferrer">MDN: Content-Security-Policy</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/script-src" rel="noopener noreferrer">MDN: script-src and wasm-unsafe-eval</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy" rel="noopener noreferrer">MDN: Permissions-Policy</a></li>
+      </ul>
+
+      <h2>Deployment (Netlify)</h2>
+      <ul class="links">
+        <li><a href="https://docs.netlify.com/manage/routing/headers/" rel="noopener noreferrer">Netlify: Custom headers</a></li>
+        <li><a href="https://docs.netlify.com/build/configure-builds/file-based-configuration" rel="noopener noreferrer">Netlify: File-based configuration (netlify.toml)</a></li>
+        <li><a href="https://docs.netlify.com/build/caching/caching-overview/" rel="noopener noreferrer">Netlify: Caching overview</a></li>
+      </ul>
+
+      <h2>Design</h2>
+      <ul class="links">
+        <li><a href="https://developer.apple.com/design/human-interface-guidelines/" rel="noopener noreferrer">Apple Human Interface Guidelines</a></li>
+        <li><a href="https://developer.apple.com/design/human-interface-guidelines/materials" rel="noopener noreferrer">HIG: Materials (Liquid Glass)</a></li>
+        <li><a href="https://developer.apple.com/design/human-interface-guidelines/segmented-controls" rel="noopener noreferrer">HIG: Segmented controls</a></li>
+        <li><a href="https://www.w3.org/WAI/WCAG22/quickref/" rel="noopener noreferrer">WCAG 2.2 quick reference</a></li>
+      </ul>
+
+      <h2>Testing</h2>
+      <ul class="links">
+        <li><a href="https://playwright.dev/docs/input#upload-files" rel="noopener noreferrer">Playwright: upload files</a></li>
+        <li><a href="https://playwright.dev/docs/downloads" rel="noopener noreferrer">Playwright: downloads</a></li>
+        <li><a href="https://playwright.dev/docs/emulation" rel="noopener noreferrer">Playwright: emulation (dark mode, permissions)</a></li>
+      </ul>
+    </article>
+  </main>
+  <footer class="footer"><p>Photos never leave your device.</p></footer>
+</body>
+</html>

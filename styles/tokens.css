@@ -1,0 +1,52 @@
+/* Design tokens (contract: design-tokens v1, owner: Sable / ui-designer-apple-liquid-glass).
+   Apple-inspired Liquid Glass: glass only on controls and navigation layers, content stays opaque.
+   HIG Materials: https://developer.apple.com/design/human-interface-guidelines/materials
+   Token names follow the design-tokens-css skill; values are Sable's final choices (AA contrast checked). */
+:root {
+  color-scheme: light dark;
+  /* color */
+  --color-bg: #eef1f6;          --color-surface: #ffffff;     --color-canvas: #ffffff;
+  --color-text: #111317;        --color-text-2: #4f5562;      --color-accent: #2f5fd8;
+  --color-on-accent: #ffffff;   --color-danger: #c42f2f;      --color-success: #17824a;
+  --color-focus: #2f5fd8;       --color-separator: rgba(60, 60, 67, .18);
+  --color-checker-a: #e7e9ee;   --color-checker-b: #f7f8fa;
+  --color-segment-on: #ffffff;
+  /* glass */
+  --glass-tint: rgba(255, 255, 255, .62); --glass-blur: 24px;
+  --glass-stroke: rgba(255, 255, 255, .55); --glass-highlight: rgba(255, 255, 255, .8);
+  --glass-edge: inset 0 1px 0 rgba(255, 255, 255, .7), inset 0 -1px 0 rgba(0, 0, 0, .05);
+  --backdrop-a: #9ec5ff;        --backdrop-b: #ffc4e1;        --backdrop-c: #c9f2d8;
+  /* shape & space */
+  --radius-s: 10px; --radius-m: 16px; --radius-l: 24px; --radius-pill: 999px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-6: 24px; --space-8: 32px;
+  --hit-min: 44px;
+  /* type */
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-caption: 12px; --text-body: 15px; --text-title: 22px; --text-large: 34px;
+  /* elevation & motion */
+  --shadow-float: 0 8px 30px rgba(0, 0, 0, .12);
+  --motion-fast: 180ms; --motion-base: 280ms; --ease-spring: cubic-bezier(.2, .8, .2, 1.1);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0e0f12; --color-surface: #17191e; --color-canvas: #1c1e23;
+    --color-text: #f2f3f5; --color-text-2: #a9aebb; --color-accent: #6f9bff; --color-on-accent: #0b0d12;
+    --color-focus: #8fb2ff; --color-danger: #ff7a7a; --color-success: #4fd18b;
+    --color-separator: rgba(255, 255, 255, .14);
+    --color-checker-a: #24272e; --color-checker-b: #2c3038;
+    --color-segment-on: #3b404c;
+    --glass-tint: rgba(30, 32, 38, .55); --glass-stroke: rgba(255, 255, 255, .12);
+    --glass-highlight: rgba(255, 255, 255, .18);
+    --glass-edge: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 -1px 0 rgba(0, 0, 0, .3);
+    --backdrop-a: #1d2b55; --backdrop-b: #4a1f3c; --backdrop-c: #173a2b;
+    --shadow-float: 0 8px 30px rgba(0, 0, 0, .45);
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --glass-tint: var(--color-surface); }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root { --glass-tint: var(--color-surface); --glass-blur: 0px; }
+}
+@media (prefers-reduced-motion: reduce) { :root { --motion-fast: 0ms; --motion-base: 0ms; } }
