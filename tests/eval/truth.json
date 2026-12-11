@@ -1,0 +1,1297 @@
+[
+ {
+  "name": "flag-3-stripes",
+  "file": "flag-3-stripes.png",
+  "kind": "flat",
+  "note": "three vertical stripes",
+  "board": 29,
+  "beadsHigh": 29,
+  "pxPerBead": 10,
+  "width": 290,
+  "height": 290,
+  "paletteSize": 8,
+  "totalBeads": 841,
+  "colors": [
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 290,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 261,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 290,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "four-squares",
+  "file": "four-squares.png",
+  "kind": "flat",
+  "note": "four squares on white",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 624,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 100,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 100,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 100,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 100,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "three-discs",
+  "file": "three-discs.png",
+  "kind": "flat",
+  "note": "three discs",
+  "board": 58,
+  "beadsHigh": 58,
+  "pxPerBead": 8,
+  "width": 464,
+  "height": 464,
+  "paletteSize": 8,
+  "totalBeads": 3364,
+  "colors": [
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 2417,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 253,
+    "regions": 1
+   },
+   {
+    "hex": "#f58cb4",
+    "r": 245,
+    "g": 140,
+    "b": 180,
+    "beads": 377,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 317,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "checkerboard",
+  "file": "checkerboard.png",
+  "kind": "flat",
+  "note": "blocks touch at corners, so each color is one 8-connected region",
+  "board": 29,
+  "beadsHigh": 29,
+  "pxPerBead": 10,
+  "width": 290,
+  "height": 290,
+  "paletteSize": 8,
+  "totalBeads": 841,
+  "colors": [
+   {
+    "hex": "#19191e",
+    "r": 25,
+    "g": 25,
+    "b": 30,
+    "beads": 425,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 416,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "heart-outline",
+  "file": "heart-outline.png",
+  "kind": "flat",
+  "note": "red heart with a dark outline (keychain style)",
+  "board": 29,
+  "beadsHigh": 29,
+  "pxPerBead": 12,
+  "width": 348,
+  "height": 348,
+  "paletteSize": 8,
+  "totalBeads": 841,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 771,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 46,
+    "regions": 1
+   },
+   {
+    "hex": "#6e1428",
+    "r": 110,
+    "g": 20,
+    "b": 40,
+    "beads": 24,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "smiley",
+  "file": "smiley.png",
+  "kind": "flat",
+  "note": "face with two eyes and a mouth",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 484,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 502,
+    "regions": 1
+   },
+   {
+    "hex": "#19191e",
+    "r": 25,
+    "g": 25,
+    "b": 30,
+    "beads": 38,
+    "regions": 3
+   }
+  ]
+ },
+ {
+  "name": "mushroom-character",
+  "file": "mushroom-character.png",
+  "kind": "flat",
+  "note": "simple game character: cap, five spots, stem, outline",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 788,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 96,
+    "regions": 1
+   },
+   {
+    "hex": "#f0e1be",
+    "r": 240,
+    "g": 225,
+    "b": 190,
+    "beads": 24,
+    "regions": 5
+   },
+   {
+    "hex": "#19191e",
+    "r": 25,
+    "g": 25,
+    "b": 30,
+    "beads": 70,
+    "regions": 3
+   },
+   {
+    "hex": "#e1be8c",
+    "r": 225,
+    "g": 190,
+    "b": 140,
+    "beads": 46,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "ghost-character",
+  "file": "ghost-character.png",
+  "kind": "flat",
+  "note": "ghost with two eyes; wavy hem cuts the sky into pockets",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 812,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 188,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 24,
+    "regions": 2
+   }
+  ]
+ },
+ {
+  "name": "star-and-sparkles",
+  "file": "star-and-sparkles.png",
+  "kind": "flat",
+  "note": "star with five 2x2 sparkles (each one is a tiny region)",
+  "board": 58,
+  "beadsHigh": 58,
+  "pxPerBead": 8,
+  "width": 464,
+  "height": 464,
+  "paletteSize": 8,
+  "totalBeads": 3364,
+  "colors": [
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 2587,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 757,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 20,
+    "regions": 5
+   }
+  ]
+ },
+ {
+  "name": "rainbow-bands",
+  "file": "rainbow-bands.png",
+  "kind": "flat",
+  "note": "seven horizontal bands",
+  "board": 64,
+  "beadsHigh": 42,
+  "pxPerBead": 8,
+  "width": 512,
+  "height": 336,
+  "paletteSize": 8,
+  "totalBeads": 2688,
+  "colors": [
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 384,
+    "regions": 1
+   },
+   {
+    "hex": "#f0821e",
+    "r": 240,
+    "g": 130,
+    "b": 30,
+    "beads": 384,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 384,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 384,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 384,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 384,
+    "regions": 1
+   },
+   {
+    "hex": "#823caa",
+    "r": 130,
+    "g": 60,
+    "b": 170,
+    "beads": 384,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "polka-dots",
+  "file": "polka-dots.png",
+  "kind": "flat",
+  "note": "36 dots in three colors",
+  "board": 64,
+  "beadsHigh": 64,
+  "pxPerBead": 8,
+  "width": 512,
+  "height": 512,
+  "paletteSize": 8,
+  "totalBeads": 4096,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 3336,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 255,
+    "regions": 12
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 255,
+    "regions": 12
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 250,
+    "regions": 12
+   }
+  ]
+ },
+ {
+  "name": "letters-HI",
+  "file": "letters-HI.png",
+  "kind": "flat",
+  "note": "letters H, l and I",
+  "board": 58,
+  "beadsHigh": 29,
+  "pxPerBead": 8,
+  "width": 464,
+  "height": 232,
+  "paletteSize": 8,
+  "totalBeads": 1682,
+  "colors": [
+   {
+    "hex": "#f0e1be",
+    "r": 240,
+    "g": 225,
+    "b": 190,
+    "beads": 1274,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 268,
+    "regions": 2
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 140,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "tree-with-apples",
+  "file": "tree-with-apples.png",
+  "kind": "flat",
+  "note": "tree with five 2-bead apples (tiny regions)",
+  "board": 29,
+  "beadsHigh": 29,
+  "pxPerBead": 12,
+  "width": 348,
+  "height": 348,
+  "paletteSize": 8,
+  "totalBeads": 841,
+  "colors": [
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 639,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 157,
+    "regions": 1
+   },
+   {
+    "hex": "#784628",
+    "r": 120,
+    "g": 70,
+    "b": 40,
+    "beads": 35,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 10,
+    "regions": 5
+   }
+  ]
+ },
+ {
+  "name": "house-scene",
+  "file": "house-scene.png",
+  "kind": "flat",
+  "note": "eight colors: sky, walls, roof, door, windows, grass, chimney, sun, cloud",
+  "board": 64,
+  "beadsHigh": 48,
+  "pxPerBead": 8,
+  "width": 512,
+  "height": 384,
+  "paletteSize": 8,
+  "totalBeads": 3072,
+  "colors": [
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 1467,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 588,
+    "regions": 2
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 271,
+    "regions": 1
+   },
+   {
+    "hex": "#784628",
+    "r": 120,
+    "g": 70,
+    "b": 40,
+    "beads": 96,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 109,
+    "regions": 3
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#8c8c91",
+    "r": 140,
+    "g": 140,
+    "b": 145,
+    "beads": 17,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 12,
+    "regions": 2
+   }
+  ]
+ },
+ {
+  "name": "twelve-blocks",
+  "file": "twelve-blocks.png",
+  "kind": "flat",
+  "note": "twelve color blocks (needs the 12-color setting)",
+  "board": 64,
+  "beadsHigh": 48,
+  "pxPerBead": 8,
+  "width": 512,
+  "height": 384,
+  "paletteSize": 12,
+  "totalBeads": 3072,
+  "colors": [
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#f0821e",
+    "r": 240,
+    "g": 130,
+    "b": 30,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#aadc3c",
+    "r": 170,
+    "g": 220,
+    "b": 60,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#1e9696",
+    "r": 30,
+    "g": 150,
+    "b": 150,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#823caa",
+    "r": 130,
+    "g": 60,
+    "b": 170,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#f58cb4",
+    "r": 245,
+    "g": 140,
+    "b": 180,
+    "beads": 256,
+    "regions": 1
+   },
+   {
+    "hex": "#784628",
+    "r": 120,
+    "g": 70,
+    "b": 40,
+    "beads": 256,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "sixteen-blocks",
+  "file": "sixteen-blocks.png",
+  "kind": "flat",
+  "note": "sixteen color blocks on the largest board",
+  "board": 128,
+  "beadsHigh": 64,
+  "pxPerBead": 8,
+  "width": 1024,
+  "height": 512,
+  "paletteSize": 16,
+  "totalBeads": 8192,
+  "colors": [
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#f0821e",
+    "r": 240,
+    "g": 130,
+    "b": 30,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#aadc3c",
+    "r": 170,
+    "g": 220,
+    "b": 60,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#1e9696",
+    "r": 30,
+    "g": 150,
+    "b": 150,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#823caa",
+    "r": 130,
+    "g": 60,
+    "b": 170,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#f58cb4",
+    "r": 245,
+    "g": 140,
+    "b": 180,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#784628",
+    "r": 120,
+    "g": 70,
+    "b": 40,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#19191e",
+    "r": 25,
+    "g": 25,
+    "b": 30,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#8c8c91",
+    "r": 140,
+    "g": 140,
+    "b": 145,
+    "beads": 512,
+    "regions": 1
+   },
+   {
+    "hex": "#6e1428",
+    "r": 110,
+    "g": 20,
+    "b": 40,
+    "beads": 512,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "ring-with-center",
+  "file": "ring-with-center.png",
+  "kind": "flat",
+  "note": "purple ring and a purple dot inside an orange disc (nested regions)",
+  "board": 58,
+  "beadsHigh": 58,
+  "pxPerBead": 8,
+  "width": 464,
+  "height": 464,
+  "paletteSize": 8,
+  "totalBeads": 3364,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 2259,
+    "regions": 2
+   },
+   {
+    "hex": "#823caa",
+    "r": 130,
+    "g": 60,
+    "b": 170,
+    "beads": 937,
+    "regions": 2
+   },
+   {
+    "hex": "#f0821e",
+    "r": 240,
+    "g": 130,
+    "b": 30,
+    "beads": 168,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "single-bead-dots",
+  "file": "single-bead-dots.png",
+  "kind": "flat",
+  "note": "five single red beads inside a blue square",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 448,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 571,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 5,
+    "regions": 5
+   }
+  ]
+ },
+ {
+  "name": "gradient-lighting",
+  "file": "gradient-lighting.png",
+  "kind": "hard",
+  "note": "shapes on a background lit from the top: one background color, brightness ramps by 110 levels",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#f0e1be",
+    "r": 240,
+    "g": 225,
+    "b": 190,
+    "beads": 781,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 81,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 81,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 81,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "gradient-sky",
+  "file": "gradient-sky.png",
+  "kind": "hard",
+  "note": "sun over grass under a sky that fades from deep blue to pale",
+  "board": 58,
+  "beadsHigh": 40,
+  "pxPerBead": 8,
+  "width": 464,
+  "height": 320,
+  "paletteSize": 8,
+  "totalBeads": 2320,
+  "colors": [
+   {
+    "hex": "#78bef0",
+    "r": 120,
+    "g": 190,
+    "b": 240,
+    "beads": 1627,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 113,
+    "regions": 1
+   },
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 580,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "thin-lines",
+  "file": "thin-lines.png",
+  "kind": "hard",
+  "note": "pen-thin lines: the line covers 2 of the 10 pixels of its bead column",
+  "board": 29,
+  "beadsHigh": 29,
+  "pxPerBead": 10,
+  "width": 290,
+  "height": 290,
+  "paletteSize": 8,
+  "totalBeads": 841,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 752,
+    "regions": 1
+   },
+   {
+    "hex": "#19191e",
+    "r": 25,
+    "g": 25,
+    "b": 30,
+    "beads": 44,
+    "regions": 4
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 45,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "one-bead-lines",
+  "file": "one-bead-lines.png",
+  "kind": "hard",
+  "note": "grid of lines exactly one bead wide (the median filter treats them as noise)",
+  "board": 64,
+  "beadsHigh": 64,
+  "pxPerBead": 8,
+  "width": 512,
+  "height": 512,
+  "paletteSize": 8,
+  "totalBeads": 4096,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 3598,
+    "regions": 11
+   },
+   {
+    "hex": "#19191e",
+    "r": 25,
+    "g": 25,
+    "b": 30,
+    "beads": 318,
+    "regions": 24
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 180,
+    "regions": 3
+   }
+  ]
+ },
+ {
+  "name": "noise-gaussian",
+  "file": "noise-gaussian.png",
+  "kind": "hard",
+  "note": "Gaussian sensor noise, sigma 28 per channel",
+  "board": 32,
+  "beadsHigh": 32,
+  "pxPerBead": 8,
+  "width": 256,
+  "height": 256,
+  "paletteSize": 8,
+  "totalBeads": 1024,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 582,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 144,
+    "regions": 1
+   },
+   {
+    "hex": "#2850c8",
+    "r": 40,
+    "g": 80,
+    "b": 200,
+    "beads": 144,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 154,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "noise-salt-pepper",
+  "file": "noise-salt-pepper.png",
+  "kind": "hard",
+  "note": "6% of pixels replaced by pure black or white specks",
+  "board": 58,
+  "beadsHigh": 58,
+  "pxPerBead": 6,
+  "width": 348,
+  "height": 348,
+  "paletteSize": 8,
+  "totalBeads": 3364,
+  "colors": [
+   {
+    "hex": "#28a046",
+    "r": 40,
+    "g": 160,
+    "b": 70,
+    "beads": 2563,
+    "regions": 1
+   },
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 441,
+    "regions": 1
+   },
+   {
+    "hex": "#823caa",
+    "r": 130,
+    "g": 60,
+    "b": 170,
+    "beads": 360,
+    "regions": 1
+   }
+  ]
+ },
+ {
+  "name": "off-grid-scale",
+  "file": "off-grid-scale.png",
+  "kind": "hard",
+  "note": "bead edges do not line up with the resize grid (10.37 px per bead), so edge beads mix two colors",
+  "board": 29,
+  "beadsHigh": 29,
+  "pxPerBead": 10.37,
+  "width": 301,
+  "height": 301,
+  "paletteSize": 8,
+  "totalBeads": 841,
+  "colors": [
+   {
+    "hex": "#f5f5f0",
+    "r": 245,
+    "g": 245,
+    "b": 240,
+    "beads": 570,
+    "regions": 1
+   },
+   {
+    "hex": "#d62828",
+    "r": 214,
+    "g": 40,
+    "b": 40,
+    "beads": 100,
+    "regions": 1
+   },
+   {
+    "hex": "#19235a",
+    "r": 25,
+    "g": 35,
+    "b": 90,
+    "beads": 90,
+    "regions": 1
+   },
+   {
+    "hex": "#fad228",
+    "r": 250,
+    "g": 210,
+    "b": 40,
+    "beads": 81,
+    "regions": 1
+   }
+  ]
+ }
+]

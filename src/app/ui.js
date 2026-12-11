@@ -24,7 +24,7 @@ export const COPY = {
   versionChanged: 'Bead Pattern Maker was updated in another tab. Reload this page to keep using the gallery.',
   galleryEmpty: 'Your patterns will appear here.',
   listRow: (n, r, t) => `${n} beads · ${r === null || r === undefined ? '–' : r} regions · ${t === null || t === undefined ? '–' : t} tiny`,
-  listTotal: (beads, k, regions) => `${beads} beads · ${k} colors · ${regions === null ? '–' : regions} regions`,
+  listTotal: (beads, k, regions) => `${beads} beads · ${k} ${k === 1 ? 'color' : 'colors'} · ${regions === null ? '–' : regions} ${regions === 1 ? 'region' : 'regions'}`,
   noteTiny: (n) => `${n} tiny ${n === 1 ? 'spot' : 'spots'} (1–2 beads) ${n === 1 ? 'is' : 'are'} boxed in pink on the pattern. They are fiddly to place. Turn on Merge tiny spots and press Make Again to fold them into a neighbouring color.`,
   noteMerged: (m) => `${m} tiny ${m === 1 ? 'spot was' : 'spots were'} merged into a neighbouring color.`,
   noteNone: 'No tiny spots: every color region is at least 3 beads.',
@@ -95,7 +95,7 @@ export function renderPalette(list, palette) {
     const regions = document.createElement('span');
     regions.className = 'swatch-regions';
     const r = Number.isInteger(p.regions) ? p.regions : null, t = Number.isInteger(p.tiny) ? p.tiny : null;
-    regions.textContent = `${r === null ? '–' : r} regions · ${t === null ? '–' : t} tiny`;
+    regions.textContent = `${r === null ? '–' : r} ${r === 1 ? 'region' : 'regions'} · ${t === null ? '–' : t} tiny`;
     if (t) regions.classList.add('has-tiny');
     li.title = `${p.hex} · ${p.count} beads`;
     text.append(label, beads, regions);

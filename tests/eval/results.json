@@ -1,0 +1,8841 @@
+{
+ "date": "2026-12-11",
+ "seed": 20261211,
+ "engine": "OpenCV.js 4.13.0",
+ "configs": [
+  {
+   "id": "median",
+   "label": "Median (app default)",
+   "smoothing": "median"
+  },
+  {
+   "id": "none",
+   "label": "Smoothing off",
+   "smoothing": "none"
+  },
+  {
+   "id": "median-raw",
+   "label": "Median, no similar-color merge (before the fix)",
+   "smoothing": "median",
+   "mergeSimilar": false
+  }
+ ],
+ "summary": {
+  "median:flat": {
+   "n": 18,
+   "paletteDE": 6.191821188906535,
+   "paletteRGB": 14.289223293419816,
+   "beadErrPct": 2.2836722895885635,
+   "beadErr": 6.637362637362638,
+   "regionErr": 0.27472527472527475,
+   "regionExact": 0.8571428571428571,
+   "beadExact": 0.24175824175824176,
+   "imagesAllRegionsRight": 10,
+   "regionTotalErr": 1.2777777777777777,
+   "colorsRight": 15,
+   "extraColors": 0,
+   "missingColors": 3,
+   "ms": 4.833333333333333
+  },
+  "median:hard": {
+   "n": 7,
+   "paletteDE": 12.485060647722374,
+   "paletteRGB": 38.610965454543575,
+   "beadErrPct": 22.36529840644641,
+   "beadErr": 117.08333333333333,
+   "regionErr": 2.2916666666666665,
+   "regionExact": 0.7916666666666666,
+   "beadExact": 0.041666666666666664,
+   "imagesAllRegionsRight": 2,
+   "regionTotalErr": 5.714285714285714,
+   "colorsRight": 2,
+   "extraColors": 13,
+   "missingColors": 2,
+   "ms": 3.7142857142857144
+  },
+  "median:all": {
+   "n": 25,
+   "paletteDE": 7.95392823737497,
+   "paletteRGB": 21.099311098534468,
+   "beadErrPct": 7.906527602308761,
+   "beadErr": 29.68695652173913,
+   "regionErr": 0.6956521739130435,
+   "regionExact": 0.8434782608695652,
+   "beadExact": 0.2,
+   "imagesAllRegionsRight": 12,
+   "regionTotalErr": 2.52,
+   "colorsRight": 17,
+   "extraColors": 13,
+   "missingColors": 5,
+   "ms": 4.52
+  },
+  "none:flat": {
+   "n": 18,
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErrPct": 0,
+   "beadErr": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "imagesAllRegionsRight": 18,
+   "regionTotalErr": 0,
+   "colorsRight": 18,
+   "extraColors": 0,
+   "missingColors": 0,
+   "ms": 3.888888888888889
+  },
+  "none:hard": {
+   "n": 7,
+   "paletteDE": 7.963701677197574,
+   "paletteRGB": 27.975732223806798,
+   "beadErrPct": 24.53341313487345,
+   "beadErr": 130.125,
+   "regionErr": 0.4166666666666667,
+   "regionExact": 0.8333333333333334,
+   "beadExact": 0.5833333333333334,
+   "imagesAllRegionsRight": 2,
+   "regionTotalErr": 43.714285714285715,
+   "colorsRight": 2,
+   "extraColors": 17,
+   "missingColors": 0,
+   "ms": 3.857142857142857
+  },
+  "none:all": {
+   "n": 25,
+   "paletteDE": 2.2298364696153206,
+   "paletteRGB": 7.833205022665903,
+   "beadErrPct": 6.869355677764565,
+   "beadErr": 27.156521739130437,
+   "regionErr": 0.08695652173913043,
+   "regionExact": 0.9652173913043478,
+   "beadExact": 0.9130434782608695,
+   "imagesAllRegionsRight": 20,
+   "regionTotalErr": 12.24,
+   "colorsRight": 20,
+   "extraColors": 17,
+   "missingColors": 0,
+   "ms": 3.88
+  },
+  "median-raw:flat": {
+   "n": 18,
+   "paletteDE": 6.191821188906535,
+   "paletteRGB": 14.289223293419816,
+   "beadErrPct": 2.2836722895885635,
+   "beadErr": 6.637362637362638,
+   "regionErr": 0.27472527472527475,
+   "regionExact": 0.8571428571428571,
+   "beadExact": 0.24175824175824176,
+   "imagesAllRegionsRight": 10,
+   "regionTotalErr": 1.2777777777777777,
+   "colorsRight": 15,
+   "extraColors": 0,
+   "missingColors": 3,
+   "ms": 3.9444444444444446
+  },
+  "median-raw:hard": {
+   "n": 7,
+   "paletteDE": 12.229062964317993,
+   "paletteRGB": 37.691899539539186,
+   "beadErrPct": 39.450646684431796,
+   "beadErr": 231.20833333333334,
+   "regionErr": 6.458333333333333,
+   "regionExact": 0.5416666666666666,
+   "beadExact": 0.041666666666666664,
+   "imagesAllRegionsRight": 0,
+   "regionTotalErr": 44,
+   "colorsRight": 0,
+   "extraColors": 22,
+   "missingColors": 2,
+   "ms": 4.142857142857143
+  },
+  "median-raw:all": {
+   "n": 25,
+   "paletteDE": 7.882248886021744,
+   "paletteRGB": 20.84197264233324,
+   "beadErrPct": 12.69042512014467,
+   "beadErr": 53.504347826086956,
+   "regionErr": 1.565217391304348,
+   "regionExact": 0.7913043478260869,
+   "beadExact": 0.2,
+   "imagesAllRegionsRight": 10,
+   "regionTotalErr": 13.24,
+   "colorsRight": 15,
+   "extraColors": 22,
+   "missingColors": 5,
+   "ms": 4
+  }
+ },
+ "rows": [
+  {
+   "name": "flag-3-stripes",
+   "kind": "flat",
+   "note": "three vertical stripes",
+   "config": "median",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 3,
+   "gotRegions": 3,
+   "regionTotalErr": 0,
+   "ms": 15,
+   "roundTripMs": 18,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 290,
+     "gotBeads": 290,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 261,
+     "gotBeads": 261,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 290,
+     "gotBeads": 290,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#d62828",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 261,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "flag-3-stripes",
+   "kind": "flat",
+   "note": "three vertical stripes",
+   "config": "none",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 3,
+   "gotRegions": 3,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 290,
+     "gotBeads": 290,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 261,
+     "gotBeads": 261,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 290,
+     "gotBeads": 290,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#d62828",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 261,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "flag-3-stripes",
+   "kind": "flat",
+   "note": "three vertical stripes",
+   "config": "median-raw",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 3,
+   "gotRegions": 3,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 290,
+     "gotBeads": 290,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 261,
+     "gotBeads": 261,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 290,
+     "gotBeads": 290,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#d62828",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 261,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "four-squares",
+   "kind": "flat",
+   "note": "four squares on white",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 5,
+   "gotColors": 5,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 624,
+     "gotBeads": 640,
+     "beadErr": 16,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 6.4,
+   "beadErrPct": 3.125,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 640,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 96,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "four-squares",
+   "kind": "flat",
+   "note": "four squares on white",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 5,
+   "gotColors": 5,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 624,
+     "gotBeads": 624,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 100,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 100,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 100,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 100,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 624,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 100,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 100,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 100,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 100,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "four-squares",
+   "kind": "flat",
+   "note": "four squares on white",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 5,
+   "gotColors": 5,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 624,
+     "gotBeads": 640,
+     "beadErr": 16,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 96,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 6.4,
+   "beadErrPct": 3.125,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 640,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 96,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "three-discs",
+   "kind": "flat",
+   "note": "three discs",
+   "config": "median",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 8,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2417,
+     "gotBeads": 2429,
+     "beadErr": 12,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 253,
+     "gotBeads": 249,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 377,
+     "gotBeads": 373,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 317,
+     "gotBeads": 313,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 6,
+   "beadErrPct": 0.713436385255648,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 2429,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 373,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 313,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 249,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "three-discs",
+   "kind": "flat",
+   "note": "three discs",
+   "config": "none",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 4,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2417,
+     "gotBeads": 2417,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 253,
+     "gotBeads": 253,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 377,
+     "gotBeads": 377,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 317,
+     "gotBeads": 317,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 2417,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 377,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 317,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 253,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "three-discs",
+   "kind": "flat",
+   "note": "three discs",
+   "config": "median-raw",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 6,
+   "roundTripMs": 9,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2417,
+     "gotBeads": 2429,
+     "beadErr": 12,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 253,
+     "gotBeads": 249,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 377,
+     "gotBeads": 373,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 317,
+     "gotBeads": 313,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 6,
+   "beadErrPct": 0.713436385255648,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 2429,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 373,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 313,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 249,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "checkerboard",
+   "kind": "flat",
+   "note": "blocks touch at corners, so each color is one 8-connected region",
+   "config": "median",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 2,
+   "gotColors": 2,
+   "trueRegions": 2,
+   "gotRegions": 2,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 425,
+     "gotBeads": 425,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 416,
+     "gotBeads": 416,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#19191e",
+     "count": 425,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 416,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "checkerboard",
+   "kind": "flat",
+   "note": "blocks touch at corners, so each color is one 8-connected region",
+   "config": "none",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 2,
+   "gotColors": 2,
+   "trueRegions": 2,
+   "gotRegions": 2,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 425,
+     "gotBeads": 425,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 416,
+     "gotBeads": 416,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#19191e",
+     "count": 425,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 416,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "checkerboard",
+   "kind": "flat",
+   "note": "blocks touch at corners, so each color is one 8-connected region",
+   "config": "median-raw",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 2,
+   "gotColors": 2,
+   "trueRegions": 2,
+   "gotRegions": 2,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 425,
+     "gotBeads": 425,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 416,
+     "gotBeads": 416,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#19191e",
+     "count": 425,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 416,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "heart-outline",
+   "kind": "flat",
+   "note": "red heart with a dark outline (keychain style)",
+   "config": "median",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 3,
+   "gotRegions": 2,
+   "regionTotalErr": 1,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 771,
+     "gotBeads": 771,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 46,
+     "gotBeads": 70,
+     "beadErr": 24,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#6e1428",
+     "got": null,
+     "dE": 47.20612419868701,
+     "dRGB": 105.90561835898981,
+     "beads": 24,
+     "gotBeads": 0,
+     "beadErr": 24,
+     "regions": 1,
+     "gotRegions": 0,
+     "regionErr": 1,
+     "missing": true
+    }
+   ],
+   "paletteDE": 15.73537473289567,
+   "paletteRGB": 35.30187278632994,
+   "beadErr": 16,
+   "beadErrPct": 5.707491082045184,
+   "regionErr": 0.3333333333333333,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 771,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 70,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "heart-outline",
+   "kind": "flat",
+   "note": "red heart with a dark outline (keychain style)",
+   "config": "none",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 3,
+   "gotRegions": 3,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 771,
+     "gotBeads": 771,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 46,
+     "gotBeads": 46,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#6e1428",
+     "got": "#6e1428",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 24,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 771,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 46,
+     "regions": 1
+    },
+    {
+     "hex": "#6e1428",
+     "count": 24,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "heart-outline",
+   "kind": "flat",
+   "note": "red heart with a dark outline (keychain style)",
+   "config": "median-raw",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 3,
+   "gotRegions": 2,
+   "regionTotalErr": 1,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 771,
+     "gotBeads": 771,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 46,
+     "gotBeads": 70,
+     "beadErr": 24,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#6e1428",
+     "got": null,
+     "dE": 47.20612419868701,
+     "dRGB": 105.90561835898981,
+     "beads": 24,
+     "gotBeads": 0,
+     "beadErr": 24,
+     "regions": 1,
+     "gotRegions": 0,
+     "regionErr": 1,
+     "missing": true
+    }
+   ],
+   "paletteDE": 15.73537473289567,
+   "paletteRGB": 35.30187278632994,
+   "beadErr": 16,
+   "beadErrPct": 5.707491082045184,
+   "regionErr": 0.3333333333333333,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 771,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 70,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "smiley",
+   "kind": "flat",
+   "note": "face with two eyes and a mouth",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 5,
+   "gotRegions": 4,
+   "regionTotalErr": 1,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 484,
+     "gotBeads": 484,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 502,
+     "gotBeads": 524,
+     "beadErr": 22,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 38,
+     "gotBeads": 16,
+     "beadErr": 22,
+     "regions": 3,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 14.666666666666666,
+   "beadErrPct": 4.296875,
+   "regionErr": 0.3333333333333333,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#fad228",
+     "count": 524,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 484,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 16,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "smiley",
+   "kind": "flat",
+   "note": "face with two eyes and a mouth",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 484,
+     "gotBeads": 484,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 502,
+     "gotBeads": 502,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 38,
+     "gotBeads": 38,
+     "beadErr": 0,
+     "regions": 3,
+     "gotRegions": 3,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#fad228",
+     "count": 502,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 484,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 38,
+     "regions": 3
+    }
+   ]
+  },
+  {
+   "name": "smiley",
+   "kind": "flat",
+   "note": "face with two eyes and a mouth",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 5,
+   "gotRegions": 4,
+   "regionTotalErr": 1,
+   "ms": 3,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 484,
+     "gotBeads": 484,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 502,
+     "gotBeads": 524,
+     "beadErr": 22,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 38,
+     "gotBeads": 16,
+     "beadErr": 22,
+     "regions": 3,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 14.666666666666666,
+   "beadErrPct": 4.296875,
+   "regionErr": 0.3333333333333333,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#fad228",
+     "count": 524,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 484,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 16,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "mushroom-character",
+   "kind": "flat",
+   "note": "simple game character: cap, five spots, stem, outline",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 5,
+   "gotColors": 5,
+   "trueRegions": 11,
+   "gotRegions": 8,
+   "regionTotalErr": 3,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 788,
+     "gotBeads": 788,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 96,
+     "gotBeads": 154,
+     "beadErr": 58,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0e1be",
+     "got": "#f0e1be",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 4,
+     "beadErr": 20,
+     "regions": 5,
+     "gotRegions": 1,
+     "regionErr": 4,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 70,
+     "gotBeads": 8,
+     "beadErr": 62,
+     "regions": 3,
+     "gotRegions": 4,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#e1be8c",
+     "got": "#e1be8c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 46,
+     "gotBeads": 70,
+     "beadErr": 24,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 32.8,
+   "beadErrPct": 16.015625,
+   "regionErr": 1,
+   "regionExact": 0.6,
+   "beadExact": 0.2,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 788,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 154,
+     "regions": 1
+    },
+    {
+     "hex": "#e1be8c",
+     "count": 70,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 8,
+     "regions": 4
+    },
+    {
+     "hex": "#f0e1be",
+     "count": 4,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "mushroom-character",
+   "kind": "flat",
+   "note": "simple game character: cap, five spots, stem, outline",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 5,
+   "gotColors": 5,
+   "trueRegions": 11,
+   "gotRegions": 11,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 788,
+     "gotBeads": 788,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 96,
+     "gotBeads": 96,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0e1be",
+     "got": "#f0e1be",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 24,
+     "beadErr": 0,
+     "regions": 5,
+     "gotRegions": 5,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 70,
+     "gotBeads": 70,
+     "beadErr": 0,
+     "regions": 3,
+     "gotRegions": 3,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#e1be8c",
+     "got": "#e1be8c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 46,
+     "gotBeads": 46,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 788,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 70,
+     "regions": 3
+    },
+    {
+     "hex": "#e1be8c",
+     "count": 46,
+     "regions": 1
+    },
+    {
+     "hex": "#f0e1be",
+     "count": 24,
+     "regions": 5
+    }
+   ]
+  },
+  {
+   "name": "mushroom-character",
+   "kind": "flat",
+   "note": "simple game character: cap, five spots, stem, outline",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 5,
+   "gotColors": 5,
+   "trueRegions": 11,
+   "gotRegions": 8,
+   "regionTotalErr": 3,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 788,
+     "gotBeads": 788,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 96,
+     "gotBeads": 154,
+     "beadErr": 58,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0e1be",
+     "got": "#f0e1be",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 4,
+     "beadErr": 20,
+     "regions": 5,
+     "gotRegions": 1,
+     "regionErr": 4,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 70,
+     "gotBeads": 8,
+     "beadErr": 62,
+     "regions": 3,
+     "gotRegions": 4,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#e1be8c",
+     "got": "#e1be8c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 46,
+     "gotBeads": 70,
+     "beadErr": 24,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 32.8,
+   "beadErrPct": 16.015625,
+   "regionErr": 1,
+   "regionExact": 0.6,
+   "beadExact": 0.2,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 788,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 154,
+     "regions": 1
+    },
+    {
+     "hex": "#e1be8c",
+     "count": 70,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 8,
+     "regions": 4
+    },
+    {
+     "hex": "#f0e1be",
+     "count": 4,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "ghost-character",
+   "kind": "flat",
+   "note": "ghost with two eyes; wavy hem cuts the sky into pockets",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 812,
+     "gotBeads": 814,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 188,
+     "gotBeads": 186,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 24,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 1.3333333333333333,
+   "beadErrPct": 0.390625,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 814,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 186,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 24,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "ghost-character",
+   "kind": "flat",
+   "note": "ghost with two eyes; wavy hem cuts the sky into pockets",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 812,
+     "gotBeads": 812,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 188,
+     "gotBeads": 188,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 24,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 812,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 188,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 24,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "ghost-character",
+   "kind": "flat",
+   "note": "ghost with two eyes; wavy hem cuts the sky into pockets",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 812,
+     "gotBeads": 814,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 188,
+     "gotBeads": 186,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 24,
+     "gotBeads": 24,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 1.3333333333333333,
+   "beadErrPct": 0.390625,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 814,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 186,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 24,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "star-and-sparkles",
+   "kind": "flat",
+   "note": "star with five 2x2 sparkles (each one is a tiny region)",
+   "config": "median",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 7,
+   "gotRegions": 2,
+   "regionTotalErr": 5,
+   "ms": 4,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2587,
+     "gotBeads": 2605,
+     "beadErr": 18,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 757,
+     "gotBeads": 759,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": null,
+     "dE": 78.37512732496576,
+     "dRGB": 203.10096011589903,
+     "beads": 20,
+     "gotBeads": 0,
+     "beadErr": 20,
+     "regions": 5,
+     "gotRegions": 0,
+     "regionErr": 5,
+     "missing": true
+    }
+   ],
+   "paletteDE": 26.125042441655253,
+   "paletteRGB": 67.70032003863301,
+   "beadErr": 13.333333333333334,
+   "beadErrPct": 1.1890606420927468,
+   "regionErr": 1.6666666666666667,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#19235a",
+     "count": 2605,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 759,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "star-and-sparkles",
+   "kind": "flat",
+   "note": "star with five 2x2 sparkles (each one is a tiny region)",
+   "config": "none",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 7,
+   "gotRegions": 7,
+   "regionTotalErr": 0,
+   "ms": 6,
+   "roundTripMs": 8,
+   "perColor": [
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2587,
+     "gotBeads": 2587,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 757,
+     "gotBeads": 757,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 20,
+     "gotBeads": 20,
+     "beadErr": 0,
+     "regions": 5,
+     "gotRegions": 5,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#19235a",
+     "count": 2587,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 757,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 20,
+     "regions": 5
+    }
+   ]
+  },
+  {
+   "name": "star-and-sparkles",
+   "kind": "flat",
+   "note": "star with five 2x2 sparkles (each one is a tiny region)",
+   "config": "median-raw",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 7,
+   "gotRegions": 2,
+   "regionTotalErr": 5,
+   "ms": 4,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2587,
+     "gotBeads": 2605,
+     "beadErr": 18,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 757,
+     "gotBeads": 759,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": null,
+     "dE": 78.37512732496576,
+     "dRGB": 203.10096011589903,
+     "beads": 20,
+     "gotBeads": 0,
+     "beadErr": 20,
+     "regions": 5,
+     "gotRegions": 0,
+     "regionErr": 5,
+     "missing": true
+    }
+   ],
+   "paletteDE": 26.125042441655253,
+   "paletteRGB": 67.70032003863301,
+   "beadErr": 13.333333333333334,
+   "beadErrPct": 1.1890606420927468,
+   "regionErr": 1.6666666666666667,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#19235a",
+     "count": 2605,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 759,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "rainbow-bands",
+   "kind": "flat",
+   "note": "seven horizontal bands",
+   "config": "median",
+   "board": 64,
+   "beadsHigh": 42,
+   "paletteSize": 8,
+   "trueColors": 7,
+   "gotColors": 7,
+   "trueRegions": 7,
+   "gotRegions": 7,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#fad228",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 384,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "rainbow-bands",
+   "kind": "flat",
+   "note": "seven horizontal bands",
+   "config": "none",
+   "board": 64,
+   "beadsHigh": 42,
+   "paletteSize": 8,
+   "trueColors": 7,
+   "gotColors": 7,
+   "trueRegions": 7,
+   "gotRegions": 7,
+   "regionTotalErr": 0,
+   "ms": 4,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#fad228",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 384,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "rainbow-bands",
+   "kind": "flat",
+   "note": "seven horizontal bands",
+   "config": "median-raw",
+   "board": 64,
+   "beadsHigh": 42,
+   "paletteSize": 8,
+   "trueColors": 7,
+   "gotColors": 7,
+   "trueRegions": 7,
+   "gotRegions": 7,
+   "regionTotalErr": 0,
+   "ms": 4,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 384,
+     "gotBeads": 384,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#fad228",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 384,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 384,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "polka-dots",
+   "kind": "flat",
+   "note": "36 dots in three colors",
+   "config": "median",
+   "board": 64,
+   "beadsHigh": 64,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 37,
+   "gotRegions": 37,
+   "regionTotalErr": 0,
+   "ms": 7,
+   "roundTripMs": 10,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 3336,
+     "gotBeads": 3384,
+     "beadErr": 48,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 255,
+     "gotBeads": 234,
+     "beadErr": 21,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 255,
+     "gotBeads": 234,
+     "beadErr": 21,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 250,
+     "gotBeads": 244,
+     "beadErr": 6,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 24,
+   "beadErrPct": 2.34375,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 3384,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 244,
+     "regions": 12
+    },
+    {
+     "hex": "#d62828",
+     "count": 234,
+     "regions": 12
+    },
+    {
+     "hex": "#2850c8",
+     "count": 234,
+     "regions": 12
+    }
+   ]
+  },
+  {
+   "name": "polka-dots",
+   "kind": "flat",
+   "note": "36 dots in three colors",
+   "config": "none",
+   "board": 64,
+   "beadsHigh": 64,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 37,
+   "gotRegions": 37,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 8,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 3336,
+     "gotBeads": 3336,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 255,
+     "gotBeads": 255,
+     "beadErr": 0,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 255,
+     "gotBeads": 255,
+     "beadErr": 0,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 250,
+     "gotBeads": 250,
+     "beadErr": 0,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 3336,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 255,
+     "regions": 12
+    },
+    {
+     "hex": "#2850c8",
+     "count": 255,
+     "regions": 12
+    },
+    {
+     "hex": "#28a046",
+     "count": 250,
+     "regions": 12
+    }
+   ]
+  },
+  {
+   "name": "polka-dots",
+   "kind": "flat",
+   "note": "36 dots in three colors",
+   "config": "median-raw",
+   "board": 64,
+   "beadsHigh": 64,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 37,
+   "gotRegions": 37,
+   "regionTotalErr": 0,
+   "ms": 7,
+   "roundTripMs": 10,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 3336,
+     "gotBeads": 3384,
+     "beadErr": 48,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 255,
+     "gotBeads": 234,
+     "beadErr": 21,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 255,
+     "gotBeads": 234,
+     "beadErr": 21,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 250,
+     "gotBeads": 244,
+     "beadErr": 6,
+     "regions": 12,
+     "gotRegions": 12,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 24,
+   "beadErrPct": 2.34375,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 3384,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 244,
+     "regions": 12
+    },
+    {
+     "hex": "#d62828",
+     "count": 234,
+     "regions": 12
+    },
+    {
+     "hex": "#2850c8",
+     "count": 234,
+     "regions": 12
+    }
+   ]
+  },
+  {
+   "name": "letters-HI",
+   "kind": "flat",
+   "note": "letters H, l and I",
+   "config": "median",
+   "board": 58,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#f0e1be",
+     "got": "#f0e1be",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 1274,
+     "gotBeads": 1286,
+     "beadErr": 12,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 268,
+     "gotBeads": 260,
+     "beadErr": 8,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 140,
+     "gotBeads": 136,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 8,
+   "beadErrPct": 1.426872770511296,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f0e1be",
+     "count": 1286,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 260,
+     "regions": 2
+    },
+    {
+     "hex": "#d62828",
+     "count": 136,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "letters-HI",
+   "kind": "flat",
+   "note": "letters H, l and I",
+   "config": "none",
+   "board": 58,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#f0e1be",
+     "got": "#f0e1be",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 1274,
+     "gotBeads": 1274,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 268,
+     "gotBeads": 268,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 140,
+     "gotBeads": 140,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f0e1be",
+     "count": 1274,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 268,
+     "regions": 2
+    },
+    {
+     "hex": "#d62828",
+     "count": 140,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "letters-HI",
+   "kind": "flat",
+   "note": "letters H, l and I",
+   "config": "median-raw",
+   "board": 58,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 3,
+   "perColor": [
+    {
+     "hex": "#f0e1be",
+     "got": "#f0e1be",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 1274,
+     "gotBeads": 1286,
+     "beadErr": 12,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 268,
+     "gotBeads": 260,
+     "beadErr": 8,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 140,
+     "gotBeads": 136,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 8,
+   "beadErrPct": 1.426872770511296,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f0e1be",
+     "count": 1286,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 260,
+     "regions": 2
+    },
+    {
+     "hex": "#d62828",
+     "count": 136,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "tree-with-apples",
+   "kind": "flat",
+   "note": "tree with five 2-bead apples (tiny regions)",
+   "config": "median",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 8,
+   "gotRegions": 6,
+   "regionTotalErr": 2,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 639,
+     "gotBeads": 642,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 157,
+     "gotBeads": 163,
+     "beadErr": 6,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 35,
+     "gotBeads": 31,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#78a046",
+     "dE": 94.84314151618281,
+     "dRGB": 155.35765188750764,
+     "beads": 10,
+     "gotBeads": 5,
+     "beadErr": 5,
+     "regions": 5,
+     "gotRegions": 3,
+     "regionErr": 2,
+     "missing": false
+    }
+   ],
+   "paletteDE": 23.710785379045703,
+   "paletteRGB": 38.83941297187691,
+   "beadErr": 4.5,
+   "beadErrPct": 2.140309155766944,
+   "regionErr": 0.5,
+   "regionExact": 0.75,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 642,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 163,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 31,
+     "regions": 1
+    },
+    {
+     "hex": "#78a046",
+     "count": 5,
+     "regions": 3
+    }
+   ]
+  },
+  {
+   "name": "tree-with-apples",
+   "kind": "flat",
+   "note": "tree with five 2-bead apples (tiny regions)",
+   "config": "none",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 8,
+   "gotRegions": 8,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 639,
+     "gotBeads": 639,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 157,
+     "gotBeads": 157,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 35,
+     "gotBeads": 35,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 10,
+     "gotBeads": 10,
+     "beadErr": 0,
+     "regions": 5,
+     "gotRegions": 5,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 639,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 157,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 35,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 10,
+     "regions": 5
+    }
+   ]
+  },
+  {
+   "name": "tree-with-apples",
+   "kind": "flat",
+   "note": "tree with five 2-bead apples (tiny regions)",
+   "config": "median-raw",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 8,
+   "gotRegions": 6,
+   "regionTotalErr": 2,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 639,
+     "gotBeads": 642,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 157,
+     "gotBeads": 163,
+     "beadErr": 6,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 35,
+     "gotBeads": 31,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#78a046",
+     "dE": 94.84314151618281,
+     "dRGB": 155.35765188750764,
+     "beads": 10,
+     "gotBeads": 5,
+     "beadErr": 5,
+     "regions": 5,
+     "gotRegions": 3,
+     "regionErr": 2,
+     "missing": false
+    }
+   ],
+   "paletteDE": 23.710785379045703,
+   "paletteRGB": 38.83941297187691,
+   "beadErr": 4.5,
+   "beadErrPct": 2.140309155766944,
+   "regionErr": 0.5,
+   "regionExact": 0.75,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 642,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 163,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 31,
+     "regions": 1
+    },
+    {
+     "hex": "#78a046",
+     "count": 5,
+     "regions": 3
+    }
+   ]
+  },
+  {
+   "name": "house-scene",
+   "kind": "flat",
+   "note": "eight colors: sky, walls, roof, door, windows, grass, chimney, sun, cloud",
+   "config": "median",
+   "board": 64,
+   "beadsHigh": 48,
+   "paletteSize": 8,
+   "trueColors": 8,
+   "gotColors": 8,
+   "trueRegions": 12,
+   "gotRegions": 12,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 1467,
+     "gotBeads": 1478,
+     "beadErr": 11,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 588,
+     "gotBeads": 593,
+     "beadErr": 5,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 271,
+     "gotBeads": 268,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 96,
+     "gotBeads": 92,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 109,
+     "gotBeads": 97,
+     "beadErr": 12,
+     "regions": 3,
+     "gotRegions": 3,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#29a046",
+     "dE": 0.16165855687255826,
+     "dRGB": 1,
+     "beads": 512,
+     "gotBeads": 516,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#8c8c91",
+     "got": "#8c8c91",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 17,
+     "gotBeads": 16,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#f5d25a",
+     "dE": 119.9958888713037,
+     "dRGB": 281.1138559374119,
+     "beads": 12,
+     "gotBeads": 12,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 15.019693428522032,
+   "paletteRGB": 35.26423199217649,
+   "beadErr": 5,
+   "beadErrPct": 1.3020833333333333,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.125,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 1478,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 593,
+     "regions": 2
+    },
+    {
+     "hex": "#29a046",
+     "count": 516,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 268,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 97,
+     "regions": 3
+    },
+    {
+     "hex": "#784628",
+     "count": 92,
+     "regions": 1
+    },
+    {
+     "hex": "#8c8c91",
+     "count": 16,
+     "regions": 1
+    },
+    {
+     "hex": "#f5d25a",
+     "count": 12,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "house-scene",
+   "kind": "flat",
+   "note": "eight colors: sky, walls, roof, door, windows, grass, chimney, sun, cloud",
+   "config": "none",
+   "board": 64,
+   "beadsHigh": 48,
+   "paletteSize": 8,
+   "trueColors": 8,
+   "gotColors": 8,
+   "trueRegions": 12,
+   "gotRegions": 12,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 1467,
+     "gotBeads": 1467,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 588,
+     "gotBeads": 588,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 271,
+     "gotBeads": 271,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 96,
+     "gotBeads": 96,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 109,
+     "gotBeads": 109,
+     "beadErr": 0,
+     "regions": 3,
+     "gotRegions": 3,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#8c8c91",
+     "got": "#8c8c91",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 17,
+     "gotBeads": 17,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 12,
+     "gotBeads": 12,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 1467,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 588,
+     "regions": 2
+    },
+    {
+     "hex": "#28a046",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 271,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 109,
+     "regions": 3
+    },
+    {
+     "hex": "#784628",
+     "count": 96,
+     "regions": 1
+    },
+    {
+     "hex": "#8c8c91",
+     "count": 17,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 12,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "house-scene",
+   "kind": "flat",
+   "note": "eight colors: sky, walls, roof, door, windows, grass, chimney, sun, cloud",
+   "config": "median-raw",
+   "board": 64,
+   "beadsHigh": 48,
+   "paletteSize": 8,
+   "trueColors": 8,
+   "gotColors": 8,
+   "trueRegions": 12,
+   "gotRegions": 12,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 9,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 1467,
+     "gotBeads": 1478,
+     "beadErr": 11,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 588,
+     "gotBeads": 593,
+     "beadErr": 5,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 271,
+     "gotBeads": 268,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 96,
+     "gotBeads": 92,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 109,
+     "gotBeads": 97,
+     "beadErr": 12,
+     "regions": 3,
+     "gotRegions": 3,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#29a046",
+     "dE": 0.16165855687255826,
+     "dRGB": 1,
+     "beads": 512,
+     "gotBeads": 516,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#8c8c91",
+     "got": "#8c8c91",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 17,
+     "gotBeads": 16,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#f5d25a",
+     "dE": 119.9958888713037,
+     "dRGB": 281.1138559374119,
+     "beads": 12,
+     "gotBeads": 12,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 15.019693428522032,
+   "paletteRGB": 35.26423199217649,
+   "beadErr": 5,
+   "beadErrPct": 1.3020833333333333,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.125,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bef0",
+     "count": 1478,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 593,
+     "regions": 2
+    },
+    {
+     "hex": "#29a046",
+     "count": 516,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 268,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 97,
+     "regions": 3
+    },
+    {
+     "hex": "#784628",
+     "count": 92,
+     "regions": 1
+    },
+    {
+     "hex": "#8c8c91",
+     "count": 16,
+     "regions": 1
+    },
+    {
+     "hex": "#f5d25a",
+     "count": 12,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "twelve-blocks",
+   "kind": "flat",
+   "note": "twelve color blocks (needs the 12-color setting)",
+   "config": "median",
+   "board": 64,
+   "beadsHigh": 48,
+   "paletteSize": 12,
+   "trueColors": 12,
+   "gotColors": 12,
+   "trueRegions": 12,
+   "gotRegions": 14,
+   "regionTotalErr": 2,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#aadc3c",
+     "got": "#aadc3c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#1e9696",
+     "got": "#1e9696",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 254,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#78bef0",
+     "got": "#78bdee",
+     "dE": 0.6431708735929953,
+     "dRGB": 2.23606797749979,
+     "beads": 256,
+     "gotBeads": 260,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 254,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0.05359757279941627,
+   "paletteRGB": 0.18633899812498247,
+   "beadErr": 1.3333333333333333,
+   "beadErrPct": 0.5208333333333334,
+   "regionErr": 0.16666666666666666,
+   "regionExact": 0.8333333333333334,
+   "beadExact": 0.08333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bdee",
+     "count": 260,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 257,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 257,
+     "regions": 1
+    },
+    {
+     "hex": "#aadc3c",
+     "count": 257,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 257,
+     "regions": 2
+    },
+    {
+     "hex": "#19235a",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 255,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 255,
+     "regions": 2
+    },
+    {
+     "hex": "#784628",
+     "count": 255,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 255,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 254,
+     "regions": 1
+    },
+    {
+     "hex": "#1e9696",
+     "count": 254,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "twelve-blocks",
+   "kind": "flat",
+   "note": "twelve color blocks (needs the 12-color setting)",
+   "config": "none",
+   "board": 64,
+   "beadsHigh": 48,
+   "paletteSize": 12,
+   "trueColors": 12,
+   "gotColors": 12,
+   "trueRegions": 12,
+   "gotRegions": 12,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#aadc3c",
+     "got": "#aadc3c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#1e9696",
+     "got": "#1e9696",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#28a046",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#78bef0",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#aadc3c",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#1e9696",
+     "count": 256,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "twelve-blocks",
+   "kind": "flat",
+   "note": "twelve color blocks (needs the 12-color setting)",
+   "config": "median-raw",
+   "board": 64,
+   "beadsHigh": 48,
+   "paletteSize": 12,
+   "trueColors": 12,
+   "gotColors": 12,
+   "trueRegions": 12,
+   "gotRegions": 14,
+   "regionTotalErr": 2,
+   "ms": 6,
+   "roundTripMs": 8,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#aadc3c",
+     "got": "#aadc3c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#1e9696",
+     "got": "#1e9696",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 254,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#78bef0",
+     "got": "#78bdee",
+     "dE": 0.6431708735929953,
+     "dRGB": 2.23606797749979,
+     "beads": 256,
+     "gotBeads": 260,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 256,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 257,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 254,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 256,
+     "gotBeads": 255,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0.05359757279941627,
+   "paletteRGB": 0.18633899812498247,
+   "beadErr": 1.3333333333333333,
+   "beadErrPct": 0.5208333333333334,
+   "regionErr": 0.16666666666666666,
+   "regionExact": 0.8333333333333334,
+   "beadExact": 0.08333333333333333,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#78bdee",
+     "count": 260,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 257,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 257,
+     "regions": 1
+    },
+    {
+     "hex": "#aadc3c",
+     "count": 257,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 257,
+     "regions": 2
+    },
+    {
+     "hex": "#19235a",
+     "count": 256,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 255,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 255,
+     "regions": 2
+    },
+    {
+     "hex": "#784628",
+     "count": 255,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 255,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 254,
+     "regions": 1
+    },
+    {
+     "hex": "#1e9696",
+     "count": 254,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "sixteen-blocks",
+   "kind": "flat",
+   "note": "sixteen color blocks on the largest board",
+   "config": "median",
+   "board": 128,
+   "beadsHigh": 64,
+   "paletteSize": 16,
+   "trueColors": 16,
+   "gotColors": 16,
+   "trueRegions": 16,
+   "gotRegions": 20,
+   "regionTotalErr": 4,
+   "ms": 12,
+   "roundTripMs": 15,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 513,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 514,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#aadc3c",
+     "got": "#aadc3c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 515,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#1e9696",
+     "got": "#1e9696",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 514,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 510,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 510,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 510,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#8c8c91",
+     "got": "#8c8c91",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 514,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#6e1428",
+     "got": "#6e1428",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 1.25,
+   "beadErrPct": 0.244140625,
+   "regionErr": 0.25,
+   "regionExact": 0.75,
+   "beadExact": 0.25,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#aadc3c",
+     "count": 515,
+     "regions": 1
+    },
+    {
+     "hex": "#1e9696",
+     "count": 514,
+     "regions": 1
+    },
+    {
+     "hex": "#8c8c91",
+     "count": 514,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 514,
+     "regions": 2
+    },
+    {
+     "hex": "#d62828",
+     "count": 513,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 512,
+     "regions": 2
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#6e1428",
+     "count": 512,
+     "regions": 2
+    },
+    {
+     "hex": "#28a046",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 511,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 511,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 511,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 511,
+     "regions": 2
+    },
+    {
+     "hex": "#78bef0",
+     "count": 510,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 510,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 510,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "sixteen-blocks",
+   "kind": "flat",
+   "note": "sixteen color blocks on the largest board",
+   "config": "none",
+   "board": 128,
+   "beadsHigh": 64,
+   "paletteSize": 16,
+   "trueColors": 16,
+   "gotColors": 16,
+   "trueRegions": 16,
+   "gotRegions": 16,
+   "regionTotalErr": 0,
+   "ms": 10,
+   "roundTripMs": 14,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#aadc3c",
+     "got": "#aadc3c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#1e9696",
+     "got": "#1e9696",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#8c8c91",
+     "got": "#8c8c91",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#6e1428",
+     "got": "#6e1428",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#d62828",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#78bef0",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#aadc3c",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#1e9696",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#8c8c91",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#6e1428",
+     "count": 512,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "sixteen-blocks",
+   "kind": "flat",
+   "note": "sixteen color blocks on the largest board",
+   "config": "median-raw",
+   "board": 128,
+   "beadsHigh": 64,
+   "paletteSize": 16,
+   "trueColors": 16,
+   "gotColors": 16,
+   "trueRegions": 16,
+   "gotRegions": 20,
+   "regionTotalErr": 4,
+   "ms": 12,
+   "roundTripMs": 15,
+   "perColor": [
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 513,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 514,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#aadc3c",
+     "got": "#aadc3c",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 515,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#1e9696",
+     "got": "#1e9696",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 514,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#78bef0",
+     "got": "#78bef0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 510,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f58cb4",
+     "got": "#f58cb4",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#784628",
+     "got": "#784628",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 511,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 510,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 510,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#8c8c91",
+     "got": "#8c8c91",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 514,
+     "beadErr": 2,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#6e1428",
+     "got": "#6e1428",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 512,
+     "gotBeads": 512,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 1.25,
+   "beadErrPct": 0.244140625,
+   "regionErr": 0.25,
+   "regionExact": 0.75,
+   "beadExact": 0.25,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#aadc3c",
+     "count": 515,
+     "regions": 1
+    },
+    {
+     "hex": "#1e9696",
+     "count": 514,
+     "regions": 1
+    },
+    {
+     "hex": "#8c8c91",
+     "count": 514,
+     "regions": 1
+    },
+    {
+     "hex": "#f0821e",
+     "count": 514,
+     "regions": 2
+    },
+    {
+     "hex": "#d62828",
+     "count": 513,
+     "regions": 1
+    },
+    {
+     "hex": "#823caa",
+     "count": 512,
+     "regions": 2
+    },
+    {
+     "hex": "#f58cb4",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#6e1428",
+     "count": 512,
+     "regions": 2
+    },
+    {
+     "hex": "#28a046",
+     "count": 512,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 511,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 511,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 511,
+     "regions": 1
+    },
+    {
+     "hex": "#784628",
+     "count": 511,
+     "regions": 2
+    },
+    {
+     "hex": "#78bef0",
+     "count": 510,
+     "regions": 1
+    },
+    {
+     "hex": "#19191e",
+     "count": 510,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 510,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "ring-with-center",
+   "kind": "flat",
+   "note": "purple ring and a purple dot inside an orange disc (nested regions)",
+   "config": "median",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 4,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2259,
+     "gotBeads": 2267,
+     "beadErr": 8,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 937,
+     "gotBeads": 925,
+     "beadErr": 12,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 168,
+     "gotBeads": 172,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 8,
+   "beadErrPct": 0.713436385255648,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 2267,
+     "regions": 2
+    },
+    {
+     "hex": "#823caa",
+     "count": 925,
+     "regions": 2
+    },
+    {
+     "hex": "#f0821e",
+     "count": 172,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "ring-with-center",
+   "kind": "flat",
+   "note": "purple ring and a purple dot inside an orange disc (nested regions)",
+   "config": "none",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 4,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2259,
+     "gotBeads": 2259,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 937,
+     "gotBeads": 937,
+     "beadErr": 0,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 168,
+     "gotBeads": 168,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 2259,
+     "regions": 2
+    },
+    {
+     "hex": "#823caa",
+     "count": 937,
+     "regions": 2
+    },
+    {
+     "hex": "#f0821e",
+     "count": 168,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "ring-with-center",
+   "kind": "flat",
+   "note": "purple ring and a purple dot inside an orange disc (nested regions)",
+   "config": "median-raw",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 5,
+   "gotRegions": 5,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 2259,
+     "gotBeads": 2267,
+     "beadErr": 8,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#823caa",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 937,
+     "gotBeads": 925,
+     "beadErr": 12,
+     "regions": 2,
+     "gotRegions": 2,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f0821e",
+     "got": "#f0821e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 168,
+     "gotBeads": 172,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 8,
+   "beadErrPct": 0.713436385255648,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 2267,
+     "regions": 2
+    },
+    {
+     "hex": "#823caa",
+     "count": 925,
+     "regions": 2
+    },
+    {
+     "hex": "#f0821e",
+     "count": 172,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "single-bead-dots",
+   "kind": "flat",
+   "note": "five single red beads inside a blue square",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 7,
+   "gotRegions": 2,
+   "regionTotalErr": 5,
+   "ms": 3,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 448,
+     "gotBeads": 452,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 571,
+     "gotBeads": 572,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": null,
+     "dE": 92.42486353619863,
+     "dRGB": 239.741527483246,
+     "beads": 5,
+     "gotBeads": 0,
+     "beadErr": 5,
+     "regions": 5,
+     "gotRegions": 0,
+     "regionErr": 5,
+     "missing": true
+    }
+   ],
+   "paletteDE": 30.808287845399544,
+   "paletteRGB": 79.91384249441533,
+   "beadErr": 3.3333333333333335,
+   "beadErrPct": 0.9765625,
+   "regionErr": 1.6666666666666667,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#2850c8",
+     "count": 572,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 452,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "single-bead-dots",
+   "kind": "flat",
+   "note": "five single red beads inside a blue square",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 7,
+   "gotRegions": 7,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 448,
+     "gotBeads": 448,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 571,
+     "gotBeads": 571,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 5,
+     "gotBeads": 5,
+     "beadErr": 0,
+     "regions": 5,
+     "gotRegions": 5,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#2850c8",
+     "count": 571,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 448,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 5,
+     "regions": 5
+    }
+   ]
+  },
+  {
+   "name": "single-bead-dots",
+   "kind": "flat",
+   "note": "five single red beads inside a blue square",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 7,
+   "gotRegions": 2,
+   "regionTotalErr": 5,
+   "ms": 2,
+   "roundTripMs": 4,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 448,
+     "gotBeads": 452,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 571,
+     "gotBeads": 572,
+     "beadErr": 1,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": null,
+     "dE": 92.42486353619863,
+     "dRGB": 239.741527483246,
+     "beads": 5,
+     "gotBeads": 0,
+     "beadErr": 5,
+     "regions": 5,
+     "gotRegions": 0,
+     "regionErr": 5,
+     "missing": true
+    }
+   ],
+   "paletteDE": 30.808287845399544,
+   "paletteRGB": 79.91384249441533,
+   "beadErr": 3.3333333333333335,
+   "beadErrPct": 0.9765625,
+   "regionErr": 1.6666666666666667,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#2850c8",
+     "count": 572,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 452,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "gradient-lighting",
+   "kind": "hard",
+   "note": "shapes on a background lit from the top: one background color, brightness ramps by 110 levels",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 11,
+   "regionTotalErr": 7,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f0e1be",
+     "got": "#eadbb8",
+     "dE": 2.1216147050949967,
+     "dRGB": 10.392304845413264,
+     "beads": 781,
+     "gotBeads": 182,
+     "beadErr": 599,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 77,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 77,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 77,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0.5304036762737492,
+   "paletteRGB": 2.598076211353316,
+   "beadErr": 152.75,
+   "beadErrPct": 59.66796875,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 4,
+   "extraBeads": 611,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#ffffe9",
+     "count": 220,
+     "regions": 1
+    },
+    {
+     "hex": "#eadbb8",
+     "count": 182,
+     "regions": 1
+    },
+    {
+     "hex": "#c1b28f",
+     "count": 155,
+     "regions": 1
+    },
+    {
+     "hex": "#d4c5a2",
+     "count": 136,
+     "regions": 2
+    },
+    {
+     "hex": "#fcf0ce",
+     "count": 100,
+     "regions": 3
+    },
+    {
+     "hex": "#d62828",
+     "count": 77,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 77,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 77,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "gradient-lighting",
+   "kind": "hard",
+   "note": "shapes on a background lit from the top: one background color, brightness ramps by 110 levels",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 11,
+   "regionTotalErr": 7,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f0e1be",
+     "got": "#eadbb8",
+     "dE": 2.1216147050949967,
+     "dRGB": 10.392304845413264,
+     "beads": 781,
+     "gotBeads": 175,
+     "beadErr": 606,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 81,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 81,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 81,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0.5304036762737492,
+   "paletteRGB": 2.598076211353316,
+   "beadErr": 151.5,
+   "beadErrPct": 59.1796875,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.75,
+   "extraColors": 4,
+   "extraBeads": 606,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#ffffe9",
+     "count": 220,
+     "regions": 1
+    },
+    {
+     "hex": "#eadbb8",
+     "count": 175,
+     "regions": 1
+    },
+    {
+     "hex": "#c1b28f",
+     "count": 152,
+     "regions": 1
+    },
+    {
+     "hex": "#d4c5a2",
+     "count": 136,
+     "regions": 2
+    },
+    {
+     "hex": "#fcf1ce",
+     "count": 98,
+     "regions": 3
+    },
+    {
+     "hex": "#d62828",
+     "count": 81,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 81,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 81,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "gradient-lighting",
+   "kind": "hard",
+   "note": "shapes on a background lit from the top: one background color, brightness ramps by 110 levels",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 11,
+   "regionTotalErr": 7,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f0e1be",
+     "got": "#eadbb8",
+     "dE": 2.1216147050949967,
+     "dRGB": 10.392304845413264,
+     "beads": 781,
+     "gotBeads": 182,
+     "beadErr": 599,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 77,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2850c8",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 77,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 77,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0.5304036762737492,
+   "paletteRGB": 2.598076211353316,
+   "beadErr": 152.75,
+   "beadErrPct": 59.66796875,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 4,
+   "extraBeads": 611,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#ffffe9",
+     "count": 220,
+     "regions": 1
+    },
+    {
+     "hex": "#eadbb8",
+     "count": 182,
+     "regions": 1
+    },
+    {
+     "hex": "#c1b28f",
+     "count": 155,
+     "regions": 1
+    },
+    {
+     "hex": "#d4c5a2",
+     "count": 136,
+     "regions": 2
+    },
+    {
+     "hex": "#fcf0ce",
+     "count": 100,
+     "regions": 3
+    },
+    {
+     "hex": "#d62828",
+     "count": 77,
+     "regions": 1
+    },
+    {
+     "hex": "#28a046",
+     "count": 77,
+     "regions": 1
+    },
+    {
+     "hex": "#2850c8",
+     "count": 77,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "gradient-sky",
+   "kind": "hard",
+   "note": "sun over grass under a sky that fades from deep blue to pale",
+   "config": "median",
+   "board": 58,
+   "beadsHigh": 40,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 8,
+   "trueRegions": 3,
+   "gotRegions": 9,
+   "regionTotalErr": 6,
+   "ms": 5,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#82c5f0",
+     "dE": 4.659518413480492,
+     "dRGB": 12.206555615733702,
+     "beads": 1627,
+     "gotBeads": 323,
+     "beadErr": 1304,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 113,
+     "gotBeads": 109,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 580,
+     "gotBeads": 580,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.5531728044934974,
+   "paletteRGB": 4.068851871911234,
+   "beadErr": 436,
+   "beadErrPct": 56.37931034482759,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 5,
+   "extraBeads": 1308,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#28a046",
+     "count": 580,
+     "regions": 1
+    },
+    {
+     "hex": "#82c5f0",
+     "count": 323,
+     "regions": 1
+    },
+    {
+     "hex": "#b1e7f0",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#9bd7f0",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#4fa1f0",
+     "count": 263,
+     "regions": 1
+    },
+    {
+     "hex": "#67b2f0",
+     "count": 233,
+     "regions": 2
+    },
+    {
+     "hex": "#3b93f0",
+     "count": 232,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 109,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "gradient-sky",
+   "kind": "hard",
+   "note": "sun over grass under a sky that fades from deep blue to pale",
+   "config": "none",
+   "board": 58,
+   "beadsHigh": 40,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 8,
+   "trueRegions": 3,
+   "gotRegions": 9,
+   "regionTotalErr": 6,
+   "ms": 4,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#6cb6f0",
+     "dE": 5.394773331136318,
+     "dRGB": 14.422205101855958,
+     "beads": 1627,
+     "gotBeads": 233,
+     "beadErr": 1394,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 113,
+     "gotBeads": 113,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 580,
+     "gotBeads": 580,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.7982577770454393,
+   "paletteRGB": 4.8074017006186525,
+   "beadErr": 464.6666666666667,
+   "beadErrPct": 60.08620689655172,
+   "regionErr": 0.3333333333333333,
+   "regionExact": 0.6666666666666666,
+   "beadExact": 0.6666666666666666,
+   "extraColors": 5,
+   "extraBeads": 1394,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#28a046",
+     "count": 580,
+     "regions": 1
+    },
+    {
+     "hex": "#52a3f0",
+     "count": 309,
+     "regions": 1
+    },
+    {
+     "hex": "#b2e8f0",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#9bd7f0",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#84c7f0",
+     "count": 273,
+     "regions": 1
+    },
+    {
+     "hex": "#6cb6f0",
+     "count": 233,
+     "regions": 2
+    },
+    {
+     "hex": "#3b93f0",
+     "count": 232,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 113,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "gradient-sky",
+   "kind": "hard",
+   "note": "sun over grass under a sky that fades from deep blue to pale",
+   "config": "median-raw",
+   "board": 58,
+   "beadsHigh": 40,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 8,
+   "trueRegions": 3,
+   "gotRegions": 9,
+   "regionTotalErr": 6,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#78bef0",
+     "got": "#82c5f0",
+     "dE": 4.659518413480492,
+     "dRGB": 12.206555615733702,
+     "beads": 1627,
+     "gotBeads": 323,
+     "beadErr": 1304,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 113,
+     "gotBeads": 109,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#28a046",
+     "got": "#28a046",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 580,
+     "gotBeads": 580,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.5531728044934974,
+   "paletteRGB": 4.068851871911234,
+   "beadErr": 436,
+   "beadErrPct": 56.37931034482759,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0.3333333333333333,
+   "extraColors": 5,
+   "extraBeads": 1308,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#28a046",
+     "count": 580,
+     "regions": 1
+    },
+    {
+     "hex": "#82c5f0",
+     "count": 323,
+     "regions": 1
+    },
+    {
+     "hex": "#b1e7f0",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#9bd7f0",
+     "count": 290,
+     "regions": 1
+    },
+    {
+     "hex": "#4fa1f0",
+     "count": 263,
+     "regions": 1
+    },
+    {
+     "hex": "#67b2f0",
+     "count": 233,
+     "regions": 2
+    },
+    {
+     "hex": "#3b93f0",
+     "count": 232,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 109,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "thin-lines",
+   "kind": "hard",
+   "note": "pen-thin lines: the line covers 2 of the 10 pixels of its bead column",
+   "config": "median",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 6,
+   "gotRegions": 4,
+   "regionTotalErr": 2,
+   "ms": 2,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 752,
+     "gotBeads": 814,
+     "beadErr": 62,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": null,
+     "dE": 77.23945819922974,
+     "dRGB": 326.7062901139187,
+     "beads": 44,
+     "gotBeads": 0,
+     "beadErr": 44,
+     "regions": 4,
+     "gotRegions": 0,
+     "regionErr": 4,
+     "missing": true
+    },
+    {
+     "hex": "#d62828",
+     "got": "#efccc8",
+     "dE": 75.55457348043424,
+     "dRGB": 230.47993405066742,
+     "beads": 45,
+     "gotBeads": 27,
+     "beadErr": 18,
+     "regions": 1,
+     "gotRegions": 3,
+     "regionErr": 2,
+     "missing": false
+    }
+   ],
+   "paletteDE": 50.93134389322133,
+   "paletteRGB": 185.7287413881954,
+   "beadErr": 41.333333333333336,
+   "beadErrPct": 14.74435196195006,
+   "regionErr": 2,
+   "regionExact": 0.3333333333333333,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 814,
+     "regions": 1
+    },
+    {
+     "hex": "#efccc8",
+     "count": 27,
+     "regions": 3
+    }
+   ]
+  },
+  {
+   "name": "thin-lines",
+   "kind": "hard",
+   "note": "pen-thin lines: the line covers 2 of the 10 pixels of its bead column",
+   "config": "none",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 6,
+   "gotRegions": 6,
+   "regionTotalErr": 0,
+   "ms": 2,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 752,
+     "gotBeads": 752,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#c9c9c6",
+     "dE": 72.12843239172638,
+     "dRGB": 300.29319006597535,
+     "beads": 44,
+     "gotBeads": 44,
+     "beadErr": 0,
+     "regions": 4,
+     "gotRegions": 4,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#efccc8",
+     "dE": 75.55457348043424,
+     "dRGB": 230.47993405066742,
+     "beads": 45,
+     "gotBeads": 45,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 49.227668624053535,
+   "paletteRGB": 176.9243747055476,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 752,
+     "regions": 1
+    },
+    {
+     "hex": "#efccc8",
+     "count": 45,
+     "regions": 1
+    },
+    {
+     "hex": "#c9c9c6",
+     "count": 44,
+     "regions": 4
+    }
+   ]
+  },
+  {
+   "name": "thin-lines",
+   "kind": "hard",
+   "note": "pen-thin lines: the line covers 2 of the 10 pixels of its bead column",
+   "config": "median-raw",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 6,
+   "gotRegions": 4,
+   "regionTotalErr": 2,
+   "ms": 4,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 752,
+     "gotBeads": 814,
+     "beadErr": 62,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": null,
+     "dE": 77.23945819922974,
+     "dRGB": 326.7062901139187,
+     "beads": 44,
+     "gotBeads": 0,
+     "beadErr": 44,
+     "regions": 4,
+     "gotRegions": 0,
+     "regionErr": 4,
+     "missing": true
+    },
+    {
+     "hex": "#d62828",
+     "got": "#efccc8",
+     "dE": 75.55457348043424,
+     "dRGB": 230.47993405066742,
+     "beads": 45,
+     "gotBeads": 27,
+     "beadErr": 18,
+     "regions": 1,
+     "gotRegions": 3,
+     "regionErr": 2,
+     "missing": false
+    }
+   ],
+   "paletteDE": 50.93134389322133,
+   "paletteRGB": 185.7287413881954,
+   "beadErr": 41.333333333333336,
+   "beadErrPct": 14.74435196195006,
+   "regionErr": 2,
+   "regionExact": 0.3333333333333333,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 814,
+     "regions": 1
+    },
+    {
+     "hex": "#efccc8",
+     "count": 27,
+     "regions": 3
+    }
+   ]
+  },
+  {
+   "name": "one-bead-lines",
+   "kind": "hard",
+   "note": "grid of lines exactly one bead wide (the median filter treats them as noise)",
+   "config": "median",
+   "board": 64,
+   "beadsHigh": 64,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 38,
+   "gotRegions": 19,
+   "regionTotalErr": 19,
+   "ms": 5,
+   "roundTripMs": 8,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 3598,
+     "gotBeads": 3934,
+     "beadErr": 336,
+     "regions": 11,
+     "gotRegions": 1,
+     "regionErr": 10,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": null,
+     "dE": 87.68331725847474,
+     "dRGB": 189.85784155520147,
+     "beads": 318,
+     "gotBeads": 0,
+     "beadErr": 318,
+     "regions": 24,
+     "gotRegions": 0,
+     "regionErr": 24,
+     "missing": true
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 180,
+     "gotBeads": 162,
+     "beadErr": 18,
+     "regions": 3,
+     "gotRegions": 18,
+     "regionErr": 15,
+     "missing": false
+    }
+   ],
+   "paletteDE": 29.227772419491583,
+   "paletteRGB": 63.28594718506716,
+   "beadErr": 224,
+   "beadErrPct": 16.40625,
+   "regionErr": 16.333333333333332,
+   "regionExact": 0,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 3934,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 162,
+     "regions": 18
+    }
+   ]
+  },
+  {
+   "name": "one-bead-lines",
+   "kind": "hard",
+   "note": "grid of lines exactly one bead wide (the median filter treats them as noise)",
+   "config": "none",
+   "board": 64,
+   "beadsHigh": 64,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 38,
+   "gotRegions": 38,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 7,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 3598,
+     "gotBeads": 3598,
+     "beadErr": 0,
+     "regions": 11,
+     "gotRegions": 11,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": "#19191e",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 318,
+     "gotBeads": 318,
+     "beadErr": 0,
+     "regions": 24,
+     "gotRegions": 24,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 180,
+     "gotBeads": 180,
+     "beadErr": 0,
+     "regions": 3,
+     "gotRegions": 3,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 0,
+   "beadErrPct": 0,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 1,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 3598,
+     "regions": 11
+    },
+    {
+     "hex": "#19191e",
+     "count": 318,
+     "regions": 24
+    },
+    {
+     "hex": "#d62828",
+     "count": 180,
+     "regions": 3
+    }
+   ]
+  },
+  {
+   "name": "one-bead-lines",
+   "kind": "hard",
+   "note": "grid of lines exactly one bead wide (the median filter treats them as noise)",
+   "config": "median-raw",
+   "board": 64,
+   "beadsHigh": 64,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 2,
+   "trueRegions": 38,
+   "gotRegions": 19,
+   "regionTotalErr": 19,
+   "ms": 5,
+   "roundTripMs": 8,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 3598,
+     "gotBeads": 3934,
+     "beadErr": 336,
+     "regions": 11,
+     "gotRegions": 1,
+     "regionErr": 10,
+     "missing": false
+    },
+    {
+     "hex": "#19191e",
+     "got": null,
+     "dE": 87.68331725847474,
+     "dRGB": 189.85784155520147,
+     "beads": 318,
+     "gotBeads": 0,
+     "beadErr": 318,
+     "regions": 24,
+     "gotRegions": 0,
+     "regionErr": 24,
+     "missing": true
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 180,
+     "gotBeads": 162,
+     "beadErr": 18,
+     "regions": 3,
+     "gotRegions": 18,
+     "regionErr": 15,
+     "missing": false
+    }
+   ],
+   "paletteDE": 29.227772419491583,
+   "paletteRGB": 63.28594718506716,
+   "beadErr": 224,
+   "beadErrPct": 16.40625,
+   "regionErr": 16.333333333333332,
+   "regionExact": 0,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 1,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 3934,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 162,
+     "regions": 18
+    }
+   ]
+  },
+  {
+   "name": "noise-gaussian",
+   "kind": "hard",
+   "note": "Gaussian sensor noise, sigma 28 per channel",
+   "config": "median",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 4,
+   "trueRegions": 4,
+   "gotRegions": 4,
+   "regionTotalErr": 0,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#eeeeea",
+     "dE": 2.4667462573188534,
+     "dRGB": 11.575836902790225,
+     "beads": 582,
+     "gotBeads": 594,
+     "beadErr": 12,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62a2a",
+     "dE": 1.0026436610008416,
+     "dRGB": 2.8284271247461903,
+     "beads": 144,
+     "gotBeads": 140,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2a50c8",
+     "dE": 0.2332760283483858,
+     "dRGB": 2,
+     "beads": 144,
+     "gotBeads": 140,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#f1d22a",
+     "dE": 4.1457880604246355,
+     "dRGB": 9.219544457292889,
+     "beads": 154,
+     "gotBeads": 150,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.962113501773179,
+   "paletteRGB": 6.405952121207326,
+   "beadErr": 6,
+   "beadErrPct": 2.34375,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#eeeeea",
+     "count": 594,
+     "regions": 1
+    },
+    {
+     "hex": "#f1d22a",
+     "count": 150,
+     "regions": 1
+    },
+    {
+     "hex": "#2a50c8",
+     "count": 140,
+     "regions": 1
+    },
+    {
+     "hex": "#d62a2a",
+     "count": 140,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "noise-gaussian",
+   "kind": "hard",
+   "note": "Gaussian sensor noise, sigma 28 per channel",
+   "config": "none",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 5,
+   "trueRegions": 4,
+   "gotRegions": 52,
+   "regionTotalErr": 48,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#eeefea",
+     "dE": 2.1941840160246566,
+     "dRGB": 11,
+     "beads": 582,
+     "gotBeads": 368,
+     "beadErr": 214,
+     "regions": 1,
+     "gotRegions": 7,
+     "regionErr": 6,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d52929",
+     "dE": 0.8662681368710234,
+     "dRGB": 1.7320508075688772,
+     "beads": 144,
+     "gotBeads": 144,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2a50c8",
+     "dE": 0.2332760283483858,
+     "dRGB": 2,
+     "beads": 144,
+     "gotBeads": 144,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#f1d129",
+     "dE": 3.7654842727589513,
+     "dRGB": 9.1104335791443,
+     "beads": 154,
+     "gotBeads": 154,
+     "beadErr": 0,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.7648031135007543,
+   "paletteRGB": 5.9606210966782935,
+   "beadErr": 53.5,
+   "beadErrPct": 20.8984375,
+   "regionErr": 1.5,
+   "regionExact": 0.75,
+   "beadExact": 0.75,
+   "extraColors": 1,
+   "extraBeads": 214,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#eeefea",
+     "count": 368,
+     "regions": 7
+    },
+    {
+     "hex": "#efecec",
+     "count": 214,
+     "regions": 42
+    },
+    {
+     "hex": "#f1d129",
+     "count": 154,
+     "regions": 1
+    },
+    {
+     "hex": "#d52929",
+     "count": 144,
+     "regions": 1
+    },
+    {
+     "hex": "#2a50c8",
+     "count": 144,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "noise-gaussian",
+   "kind": "hard",
+   "note": "Gaussian sensor noise, sigma 28 per channel",
+   "config": "median-raw",
+   "board": 32,
+   "beadsHigh": 32,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 68,
+   "regionTotalErr": 64,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#efefeb",
+     "dE": 2.1261358155420527,
+     "dRGB": 9.848857801796106,
+     "beads": 582,
+     "gotBeads": 159,
+     "beadErr": 423,
+     "regions": 1,
+     "gotRegions": 17,
+     "regionErr": 16,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62829",
+     "dE": 0.5233776536388224,
+     "dRGB": 1,
+     "beads": 144,
+     "gotBeads": 68,
+     "beadErr": 76,
+     "regions": 1,
+     "gotRegions": 4,
+     "regionErr": 3,
+     "missing": false
+    },
+    {
+     "hex": "#2850c8",
+     "got": "#2a50c8",
+     "dE": 0.2332760283483858,
+     "dRGB": 2,
+     "beads": 144,
+     "gotBeads": 140,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#f2d128",
+     "dE": 3.255296423482801,
+     "dRGB": 8.06225774829855,
+     "beads": 154,
+     "gotBeads": 71,
+     "beadErr": 83,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.5345214802530154,
+   "paletteRGB": 5.227778887523664,
+   "beadErr": 146.5,
+   "beadErrPct": 57.2265625,
+   "regionErr": 5,
+   "regionExact": 0.25,
+   "beadExact": 0,
+   "extraColors": 4,
+   "extraBeads": 586,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#eeeeeb",
+     "count": 249,
+     "regions": 16
+    },
+    {
+     "hex": "#edede9",
+     "count": 186,
+     "regions": 21
+    },
+    {
+     "hex": "#efefeb",
+     "count": 159,
+     "regions": 17
+    },
+    {
+     "hex": "#2a50c8",
+     "count": 140,
+     "regions": 1
+    },
+    {
+     "hex": "#f1d32b",
+     "count": 79,
+     "regions": 3
+    },
+    {
+     "hex": "#d62b2b",
+     "count": 72,
+     "regions": 4
+    },
+    {
+     "hex": "#f2d128",
+     "count": 71,
+     "regions": 2
+    },
+    {
+     "hex": "#d62829",
+     "count": 68,
+     "regions": 4
+    }
+   ]
+  },
+  {
+   "name": "noise-salt-pepper",
+   "kind": "hard",
+   "note": "6% of pixels replaced by pure black or white specks",
+   "config": "median",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 3,
+   "trueRegions": 3,
+   "gotRegions": 3,
+   "regionTotalErr": 0,
+   "ms": 5,
+   "roundTripMs": 6,
+   "perColor": [
+    {
+     "hex": "#28a046",
+     "got": "#2d9e49",
+     "dE": 2.934558765409716,
+     "dRGB": 6.164414002968977,
+     "beads": 2563,
+     "gotBeads": 2571,
+     "beadErr": 8,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#edede9",
+     "dE": 2.809793799057431,
+     "dRGB": 13.30413469565007,
+     "beads": 441,
+     "gotBeads": 437,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#8140a7",
+     "dE": 3.8275021519426953,
+     "dRGB": 5.0990195135927845,
+     "beads": 360,
+     "gotBeads": 356,
+     "beadErr": 4,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 3.1906182388032804,
+   "paletteRGB": 8.18918940407061,
+   "beadErr": 5.333333333333333,
+   "beadErrPct": 0.4756242568370987,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 0,
+   "extraBeads": 0,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#2d9e49",
+     "count": 2571,
+     "regions": 1
+    },
+    {
+     "hex": "#edede9",
+     "count": 437,
+     "regions": 1
+    },
+    {
+     "hex": "#8140a7",
+     "count": 356,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "noise-salt-pepper",
+   "kind": "hard",
+   "note": "6% of pixels replaced by pure black or white specks",
+   "config": "none",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 6,
+   "trueRegions": 3,
+   "gotRegions": 238,
+   "regionTotalErr": 235,
+   "ms": 7,
+   "roundTripMs": 9,
+   "perColor": [
+    {
+     "hex": "#28a046",
+     "got": "#2a9d47",
+     "dE": 2.420585334213426,
+     "dRGB": 3.741657386773941,
+     "beads": 2563,
+     "gotBeads": 1978,
+     "beadErr": 585,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f2f2ed",
+     "dE": 1.044219467907704,
+     "dRGB": 5.196152422706632,
+     "beads": 441,
+     "gotBeads": 300,
+     "beadErr": 141,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#8543ab",
+     "dE": 3.8095308464074877,
+     "dRGB": 7.681145747868609,
+     "beads": 360,
+     "gotBeads": 228,
+     "beadErr": 132,
+     "regions": 1,
+     "gotRegions": 3,
+     "regionErr": 2,
+     "missing": false
+    }
+   ],
+   "paletteDE": 2.424778549509539,
+   "paletteRGB": 5.539651852449727,
+   "beadErr": 286,
+   "beadErrPct": 25.505350772889418,
+   "regionErr": 1,
+   "regionExact": 0.3333333333333333,
+   "beadExact": 0,
+   "extraColors": 3,
+   "extraBeads": 858,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#2a9d47",
+     "count": 1978,
+     "regions": 2
+    },
+    {
+     "hex": "#36a451",
+     "count": 585,
+     "regions": 186
+    },
+    {
+     "hex": "#f2f2ed",
+     "count": 300,
+     "regions": 1
+    },
+    {
+     "hex": "#8543ab",
+     "count": 228,
+     "regions": 3
+    },
+    {
+     "hex": "#e5e5e1",
+     "count": 141,
+     "regions": 27
+    },
+    {
+     "hex": "#7c3ba1",
+     "count": 132,
+     "regions": 19
+    }
+   ]
+  },
+  {
+   "name": "noise-salt-pepper",
+   "kind": "hard",
+   "note": "6% of pixels replaced by pure black or white specks",
+   "config": "median-raw",
+   "board": 58,
+   "beadsHigh": 58,
+   "paletteSize": 8,
+   "trueColors": 3,
+   "gotColors": 8,
+   "trueRegions": 3,
+   "gotRegions": 207,
+   "regionTotalErr": 204,
+   "ms": 8,
+   "roundTripMs": 11,
+   "perColor": [
+    {
+     "hex": "#28a046",
+     "got": "#2a9d46",
+     "dE": 2.031616662868843,
+     "dRGB": 3.6055512754639896,
+     "beads": 2563,
+     "gotBeads": 868,
+     "beadErr": 1695,
+     "regions": 1,
+     "gotRegions": 71,
+     "regionErr": 70,
+     "missing": false
+    },
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 441,
+     "gotBeads": 55,
+     "beadErr": 386,
+     "regions": 1,
+     "gotRegions": 10,
+     "regionErr": 9,
+     "missing": false
+    },
+    {
+     "hex": "#823caa",
+     "got": "#8341a9",
+     "dE": 3.4470627666095064,
+     "dRGB": 5.196152422706632,
+     "beads": 360,
+     "gotBeads": 248,
+     "beadErr": 112,
+     "regions": 1,
+     "gotRegions": 2,
+     "regionErr": 1,
+     "missing": false
+    }
+   ],
+   "paletteDE": 1.8262264764927831,
+   "paletteRGB": 2.9339012327235405,
+   "beadErr": 731,
+   "beadErrPct": 65.19024970273485,
+   "regionErr": 26.666666666666668,
+   "regionExact": 0,
+   "beadExact": 0,
+   "extraColors": 5,
+   "extraBeads": 2193,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#2d9f4a",
+     "count": 1409,
+     "regions": 18
+    },
+    {
+     "hex": "#2a9d46",
+     "count": 868,
+     "regions": 71
+    },
+    {
+     "hex": "#eeeeea",
+     "count": 298,
+     "regions": 4
+    },
+    {
+     "hex": "#33a14e",
+     "count": 294,
+     "regions": 70
+    },
+    {
+     "hex": "#8341a9",
+     "count": 248,
+     "regions": 2
+    },
+    {
+     "hex": "#7e3fa3",
+     "count": 108,
+     "regions": 10
+    },
+    {
+     "hex": "#e7e7e2",
+     "count": 84,
+     "regions": 22
+    },
+    {
+     "hex": "#f5f5f0",
+     "count": 55,
+     "regions": 10
+    }
+   ]
+  },
+  {
+   "name": "off-grid-scale",
+   "kind": "hard",
+   "note": "bead edges do not line up with the resize grid (10.37 px per bead), so edge beads mix two colors",
+   "config": "median",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 10,
+   "regionTotalErr": 6,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 570,
+     "gotBeads": 573,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 77,
+     "beadErr": 23,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 90,
+     "gotBeads": 76,
+     "beadErr": 14,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 66,
+     "beadErr": 15,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 13.75,
+   "beadErrPct": 6.539833531510107,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 4,
+   "extraBeads": 49,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 573,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 77,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 76,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 66,
+     "regions": 1
+    },
+    {
+     "hex": "#d93939",
+     "count": 19,
+     "regions": 1
+    },
+    {
+     "hex": "#fad536",
+     "count": 11,
+     "regions": 2
+    },
+    {
+     "hex": "#232d61",
+     "count": 10,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f2df",
+     "count": 9,
+     "regions": 2
+    }
+   ]
+  },
+  {
+   "name": "off-grid-scale",
+   "kind": "hard",
+   "note": "bead edges do not line up with the resize grid (10.37 px per bead), so edge beads mix two colors",
+   "config": "none",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 14,
+   "regionTotalErr": 10,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 570,
+     "gotBeads": 559,
+     "beadErr": 11,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 81,
+     "beadErr": 19,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 90,
+     "gotBeads": 80,
+     "beadErr": 10,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 70,
+     "beadErr": 11,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 12.75,
+   "beadErrPct": 6.064209274673009,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 4,
+   "extraBeads": 51,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 559,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 81,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 80,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 70,
+     "regions": 1
+    },
+    {
+     "hex": "#d93a3a",
+     "count": 19,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f2e2",
+     "count": 11,
+     "regions": 4
+    },
+    {
+     "hex": "#fad435",
+     "count": 11,
+     "regions": 4
+    },
+    {
+     "hex": "#232d61",
+     "count": 10,
+     "regions": 1
+    }
+   ]
+  },
+  {
+   "name": "off-grid-scale",
+   "kind": "hard",
+   "note": "bead edges do not line up with the resize grid (10.37 px per bead), so edge beads mix two colors",
+   "config": "median-raw",
+   "board": 29,
+   "beadsHigh": 29,
+   "paletteSize": 8,
+   "trueColors": 4,
+   "gotColors": 8,
+   "trueRegions": 4,
+   "gotRegions": 10,
+   "regionTotalErr": 6,
+   "ms": 3,
+   "roundTripMs": 5,
+   "perColor": [
+    {
+     "hex": "#f5f5f0",
+     "got": "#f5f5f0",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 570,
+     "gotBeads": 573,
+     "beadErr": 3,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#d62828",
+     "got": "#d62828",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 100,
+     "gotBeads": 77,
+     "beadErr": 23,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#19235a",
+     "got": "#19235a",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 90,
+     "gotBeads": 76,
+     "beadErr": 14,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    },
+    {
+     "hex": "#fad228",
+     "got": "#fad228",
+     "dE": 0,
+     "dRGB": 0,
+     "beads": 81,
+     "gotBeads": 66,
+     "beadErr": 15,
+     "regions": 1,
+     "gotRegions": 1,
+     "regionErr": 0,
+     "missing": false
+    }
+   ],
+   "paletteDE": 0,
+   "paletteRGB": 0,
+   "beadErr": 13.75,
+   "beadErrPct": 6.539833531510107,
+   "regionErr": 0,
+   "regionExact": 1,
+   "beadExact": 0,
+   "extraColors": 4,
+   "extraBeads": 49,
+   "missingColors": 0,
+   "palette": [
+    {
+     "hex": "#f5f5f0",
+     "count": 573,
+     "regions": 1
+    },
+    {
+     "hex": "#d62828",
+     "count": 77,
+     "regions": 1
+    },
+    {
+     "hex": "#19235a",
+     "count": 76,
+     "regions": 1
+    },
+    {
+     "hex": "#fad228",
+     "count": 66,
+     "regions": 1
+    },
+    {
+     "hex": "#d93939",
+     "count": 19,
+     "regions": 1
+    },
+    {
+     "hex": "#fad536",
+     "count": 11,
+     "regions": 2
+    },
+    {
+     "hex": "#232d61",
+     "count": 10,
+     "regions": 1
+    },
+    {
+     "hex": "#f5f2df",
+     "count": 9,
+     "regions": 2
+    }
+   ]
+  }
+ ]
+}

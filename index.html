@@ -84,11 +84,12 @@
         </div>
         <div class="setting">
           <span class="setting-label" id="lbl-smooth">Smoothing</span>
-          <div class="segmented" role="radiogroup" aria-labelledby="lbl-smooth" data-setting="smoothing">
+          <div class="segmented" role="radiogroup" aria-labelledby="lbl-smooth" aria-describedby="cap-smooth" data-setting="smoothing">
             <button type="button" role="radio" data-value="none">Off</button>
             <button type="button" role="radio" data-value="median">Median</button>
             <button type="button" role="radio" data-value="bilateral">Bilateral</button>
           </div>
+          <span class="caption" id="cap-smooth">Off for drawings and line art · Median for photos (removes stray specks, but also 1–2 bead details)</span>
         </div>
         <label class="toggle">
           <input type="checkbox" role="switch" data-testid="merge-tiny">

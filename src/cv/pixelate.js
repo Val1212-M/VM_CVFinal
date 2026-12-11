@@ -7,7 +7,8 @@
  * Steps (OpenCV 4.13 docs):
  *   1 matFromImageData -> cvtColor(RGBA2RGB) -> resize(INTER_AREA) to the board width in beads
  *   2 filtering: optional medianBlur(3) | bilateralFilter(5, 60, 60) so single noisy pixels don't become stray beads
- *   3 color segmentation: pack N x 3 CV_32F (no Mat.reshape in OpenCV.js) -> kmeans(K, KMEANS_PP_CENTERS) -> label map
+ *   3 color segmentation: pack N x 3 CV_32F (no Mat.reshape in OpenCV.js) -> kmeans(K, KMEANS_PP_CENTERS) -> label map;
+ *     centers closer than ΔE 3 (CIE76) are merged so one real color never shows up as two bead colors
  *   4 contours: per color mask -> findContours(RETR_CCOMP) -> count regions, boundingRect + countNonZero measure them,
  *     regions of 1-2 beads are "tiny"; optional merge into the neighbouring color they touch most
  *   5 histogram: calcHist on the label map = beads per color (the shopping list)
@@ -32,11 +33,49 @@
   var TINY_MAX = 2;                            // regions of 1-2 beads are hard to place with tweezers
   var MAX_TINY_LIST = 500;
   var PATTERN_MAX_W = 1024, PATTERN_MAX_PIXELS = 2.5e6;
+  var SIMILAR_DE = 3;                          // CIE76 ΔE: centers closer than this look like one bead color (JND ≈ 2.3)
 
   function clamp255(v) { return v < 0 ? 0 : v > 255 ? 255 : Math.round(v); }
   function hex2(v) { return (v < 16 ? '0' : '') + v.toString(16); }
   function hexOf(c) { return '#' + hex2(c[0]) + hex2(c[1]) + hex2(c[2]); }
   function dist2(a, b) { var r = a[0] - b[0], g = a[1] - b[1], bl = a[2] - b[2]; return r * r + g * g + bl * bl; }
+  /** sRGB (0-255) -> CIE L*a*b* (D65). Formulas: CIE 15 / IEC 61966-2-1 (sRGB transfer function). */
+  function toLab(c) {
+    function lin(v) { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }
+    var R = lin(c[0]), G = lin(c[1]), B = lin(c[2]);
+    var X = (0.4124 * R + 0.3576 * G + 0.1805 * B) / 0.95047, Y = 0.2126 * R + 0.7152 * G + 0.0722 * B,
+        Z = (0.0193 * R + 0.1192 * G + 0.9505 * B) / 1.08883;
+    function f(t) { return t > 216 / 24389 ? Math.cbrt(t) : (24389 / 27 * t + 16) / 116; }
+    return [116 * f(Y) - 16, 500 * (f(X) - f(Y)), 200 * (f(Y) - f(Z))];
+  }
+  function deltaE(a, b) { var p = toLab(a), q = toLab(b); return Math.sqrt(dist2(p, q)); }
+
+  /**
+   * Merge k-means centers that are closer than SIMILAR_DE (pixel-weighted mean). k-means always hands out K clusters;
+   * when the picture has fewer real colors (noise, flat art) it splits one color into shades nobody can tell apart,
+   * which would put two "different" bead colors on the shopping list. Found by the evaluation (docs/evaluation.md).
+   * @returns {{map:number[], colors:number[][], merged:number}} map[old] = new index
+   */
+  function mergeSimilarColors(colors, counts) {
+    var groups = colors.map(function (c, i) { return { c: c.slice(), n: counts[i], members: [i] }; });
+    var merged = 0;
+    for (;;) {
+      var bi = -1, bj = -1, best = SIMILAR_DE;
+      for (var i = 0; i < groups.length; i++) for (var j = i + 1; j < groups.length; j++) {
+        var d = deltaE(groups[i].c, groups[j].c);
+        if (d < best) { best = d; bi = i; bj = j; }
+      }
+      if (bi < 0) break;
+      var A = groups[bi], Bg = groups[bj], n = A.n + Bg.n || 1;
+      A.c = [0, 1, 2].map(function (k) { return clamp255((A.c[k] * A.n + Bg.c[k] * Bg.n) / n); });
+      A.n += Bg.n; A.members = A.members.concat(Bg.members);
+      groups.splice(bj, 1);
+      merged++;
+    }
+    var map = new Array(colors.length);
+    groups.forEach(function (g, gi) { g.members.forEach(function (m) { map[m] = gi; }); });
+    return { map: map, colors: groups.map(function (g) { return g.c; }), merged: merged };
+  }
 
   function normalizeSettings(s) {
     s = s || {};
@@ -50,7 +89,7 @@
     scale = Math.max(1, Math.min(32, scale));
     var seed = Number.isInteger(s.seed) ? s.seed : null;
     return { spriteWidth: spriteWidth, paletteSize: paletteSize, smoothing: smoothing, scale: scale,
-             mergeTiny: s.mergeTiny === true, pattern: s.pattern !== false, seed: seed };
+             mergeTiny: s.mergeTiny === true, mergeSimilar: s.mergeSimilar !== false, pattern: s.pattern !== false, seed: seed };
   }
 
   /**
@@ -196,9 +235,28 @@
         if (hexIndex[hx] === undefined) { hexIndex[hx] = colors.length; colors.push(rgbJ); }
         canon[j] = hexIndex[hx];
       }
-      var U = colors.length;
       var lab = new Uint8Array(N);                                         // JS-owned label map (survives heap growth)
       for (i = 0; i < N; i++) lab[i] = canon[Lk[i]];
+      var similarMerged = 0;
+      if (opt.mergeSimilar && colors.length > 1) {
+        var pre = new Array(colors.length);
+        for (j = 0; j < colors.length; j++) pre[j] = 0;
+        for (i = 0; i < N; i++) pre[lab[i]]++;
+        var ms = mergeSimilarColors(colors, pre);
+        if (ms.merged) {
+          for (i = 0; i < N; i++) lab[i] = ms.map[lab[i]];
+          colors = ms.colors; similarMerged = ms.merged;
+          // keep colors unique by hex even if a rounded mean lands on another color's hex
+          var seenHex = {}, remap = new Array(colors.length), uniqColors = [];
+          for (j = 0; j < colors.length; j++) {
+            var hj = hexOf(colors[j]);
+            if (seenHex[hj] === undefined) { seenHex[hj] = uniqColors.length; uniqColors.push(colors[j]); }
+            remap[j] = seenHex[hj];
+          }
+          if (uniqColors.length !== colors.length) { for (i = 0; i < N; i++) lab[i] = remap[lab[i]]; colors = uniqColors; }
+        }
+      }
+      var U = colors.length;
 
       // Contours: separate regions per color; optionally merge the tiny ones, then measure again.
       stage('regions');
@@ -267,9 +325,11 @@
         sprite: sprite, preview: preview, palette: palette,
         compactness: compactness,
         settings: { spriteWidth: opt.spriteWidth, paletteSize: opt.paletteSize, smoothing: opt.smoothing, mergeTiny: opt.mergeTiny,
+                    mergeSimilar: opt.mergeSimilar, similarDeltaE: SIMILAR_DE,
                     kmeans: { attempts: KMEANS.attempts, maxIter: KMEANS.maxIter, eps: KMEANS.eps, init: KMEANS.init } },
         pipelineVersion: 2,
         regions: { total: totalRegions, tiny: totalTiny, merged: merged, tinyMax: TINY_MAX },
+        similarMerged: similarMerged,
         tinyRegions: tinyList,
         pattern: pattern, cell: cell,
         ms: Math.round((root.performance || Date).now() - t0)
@@ -333,4 +393,6 @@
   root.pixelate.KMEANS = KMEANS;
   root.pixelate.SPRITE_WIDTHS = SPRITE_WIDTHS;
   root.pixelate.TINY_MAX = TINY_MAX;
+  root.pixelate.SIMILAR_DE = SIMILAR_DE;
+  root.pixelate.deltaE = deltaE;
 })(typeof self !== 'undefined' ? self : this);
