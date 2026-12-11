@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>How it works · Pixel-Art Maker</title>
+  <title>How it works · Bead Pattern Maker</title>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles/tokens.css">
   <link rel="stylesheet" href="/styles/app.css">
@@ -12,8 +12,8 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar glass">
-    <a class="brand" href="/" aria-label="Pixel-Art Maker home">
-      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Pixel-Art Maker</span>
+    <a class="brand" href="/" aria-label="Bead Pattern Maker home">
+      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Bead Pattern Maker</span>
     </a>
     <nav class="topnav" aria-label="Pages">
       <a href="/">App</a>
@@ -24,46 +24,112 @@
   <main id="main" class="layout prose">
     <article class="card">
       <h1 class="title-large">How it works</h1>
-      <p class="subtitle">Pixel-Art Maker turns a photo into a small sprite with a few colors. All of it happens on your
-        device, inside your browser. Nothing is uploaded.</p>
 
-      <h2>1. Shrink the photo</h2>
-      <p>Your photo is first made much smaller, for example 64 pixels wide. Each new pixel is the
-        <strong>average</strong> of the block of photo pixels it replaces (OpenCV calls this <code>INTER_AREA</code>).
-        Averaging keeps the colors clean instead of noisy. An optional light smoothing step (median or bilateral filter)
-        removes stray specks.</p>
+      <h2>The problem</h2>
+      <p>Anya makes fuse-bead (Perler) keychains and sells them at craft fairs. For every new design she draws a photo
+        onto graph paper square by square, then counts how many beads of each color she needs. That takes her about an
+        hour per design, and a miscount means running out of a color halfway through a board.</p>
+      <p>Bead Pattern Maker does both jobs in a few seconds: it turns a photo into a <strong>printable pattern</strong>
+        (one square per bead) and a <strong>bead shopping list</strong> (how many beads of each color). It also points out
+        <strong>tiny spots</strong> of one or two beads, which are fiddly to place with tweezers, and can fold them into a
+        neighbouring color. The same pattern works for cross-stitch: one bead is one stitch. Everything runs on your
+        device. Nothing is uploaded.</p>
 
-      <h2>2. Pick a small palette (k-means)</h2>
-      <p>Next the app chooses the 8, 12 or 16 colors that best describe the small image. It uses
-        <strong>k-means clustering</strong>: it places that many “color centers”, gives every pixel to its nearest center,
-        moves each center to the average of its pixels, and repeats until the centers stop moving. Every pixel is then
-        painted with its center's color. Those centers are the palette swatches you see.</p>
+      <h2>1. Shrink the photo to the board</h2>
+      <p>You choose the board width in beads: <strong>29</strong> (one small square pegboard), <strong>58</strong>
+        (2 × 2 small boards), or 32, 64 or 128. The photo is shrunk to exactly that many beads across. Each bead is the
+        <strong>average</strong> of the block of photo pixels it replaces (OpenCV's <code>INTER_AREA</code>), so colors
+        stay clean.</p>
 
-      <h2>3. Scale it back up with sharp edges</h2>
-      <p>To show the sprite, each pixel is copied into a square block (OpenCV's <code>INTER_NEAREST</code>). No blending
-        happens between blocks, so the edges stay crisp and blocky, like classic game art.</p>
+      <h2>2. Filter out noise (filtering)</h2>
+      <p>A single odd pixel in a photo would become a stray bead. An optional <strong>median filter</strong> replaces each
+        bead with the middle value of its 3 × 3 neighbourhood, which removes specks but keeps edges. A
+        <strong>bilateral filter</strong> smooths only between similar colors. The evaluation below shows the trade-off:
+        the median filter also removes real one- and two-bead details, so turn smoothing <em>off</em> for clean drawings
+        and line art.</p>
+
+      <h2>3. Pick the bead colors (color segmentation with k-means)</h2>
+      <p>The app finds the 8, 12 or 16 colors that best describe the small image with <strong>k-means clustering</strong>:
+        it places that many color centers, gives every bead to its nearest center, moves each center to the average of its
+        beads and repeats until the centers stop moving. Centers that end up closer than ΔE 3 (a difference you can barely
+        see) are merged, so one real color never appears twice on your shopping list.</p>
+
+      <h2>4. Count the beads (histogram)</h2>
+      <p>Every bead now carries a color number. A <strong>histogram</strong> of those numbers
+        (<code>cv.calcHist</code>, one bin per color) is the shopping list: how many beads of each color. The counts always
+        add up to the number of beads on the board.</p>
+
+      <h2>5. Find the separate regions and tiny spots (contours)</h2>
+      <p>For each color the app makes a black-and-white mask and traces the outline of every separate patch with
+        <strong><code>cv.findContours</code></strong>. Counting the outer outlines counts the regions (patches touching at a
+        corner count as one, as they do on a fused board). Each region is measured with its bounding box and a pixel count;
+        regions of one or two beads are flagged as <strong>tiny</strong>. With <em>Merge tiny spots</em> on, each tiny spot
+        takes the color of the neighbour it touches most, and everything is counted again.</p>
+
+      <h2>6. Draw the printable pattern</h2>
+      <p>The pattern enlarges every bead into a square with hard edges (<code>INTER_NEAREST</code>), draws a grid with a
+        bold line every 10 beads and a heavy seam where 29-bead pegboards meet, outlines every region in dark lines
+        (<code>cv.drawContours</code>) and puts a pink box around each tiny spot. Print it, or download it as a PNG, together
+        with the shopping list (also as CSV).</p>
+
+      <h2>Techniques at a glance</h2>
+      <div class="table-scroll"><table class="eval">
+        <thead><tr><th scope="col">Technique</th><th scope="col">Course group</th><th scope="col">What it does here</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">k-means color quantization</th><td>A. Histograms and color segmentation</td><td>picks the bead colors</td></tr>
+          <tr><th scope="row">Color histogram (calcHist)</th><td>A. Histograms and color segmentation</td><td>bead shopping list</td></tr>
+          <tr><th scope="row">Median / bilateral filter</th><td>A. Filtering</td><td>removes noise before the colors are picked</td></tr>
+          <tr><th scope="row">findContours, boundingRect, countNonZero</th><td>B. Contours, counting and shape measurement</td><td>counts regions, finds and merges tiny spots, draws outlines</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2 id="evaluation">How well it works</h2>
+      <p>We generated 25 test images with known right answers (flat shapes, simple characters, and harder cases with
+        gradients, thin lines, noise and an off-grid scale) and ran the real app pipeline on all of them.</p>
+      <!-- EVAL:START -->
+      <p class="caption">Measured on 2026-12-11 by <code>tests/eval/run-eval.mjs</code>: 25 generated images with known answers, run through the real app pipeline in Chromium. Full tables: <a href="https://github.com/val1212-m/vm_cvfinal/blob/main/docs/evaluation.md" rel="noopener noreferrer">docs/evaluation.md</a>.</p>
+      <div class="table-scroll"><table class="eval" data-testid="eval-table">
+      <thead><tr><th scope="col">Images (median smoothing)</th><th scope="col">Palette error (ΔE)</th><th scope="col">Beads off</th><th scope="col">Region error per color</th><th scope="col">Colors with exact region count</th></tr></thead><tbody>
+      <tr><th scope="row">Flat shapes and characters (18)</th><td>6.19</td><td>2.3%</td><td>0.27</td><td>86%</td></tr>
+      <tr><th scope="row">Hard (gradients, thin lines, noise, off-grid) (7)</th><td>12.49</td><td>22.4%</td><td>2.29</td><td>79%</td></tr>
+      <tr><th scope="row">All (25)</th><td>7.95</td><td>7.9%</td><td>0.70</td><td>84%</td></tr>
+      </tbody></table></div>
+      <p class="caption">ΔE below about 2.3 is hard to see. “Beads off” is the share of all beads counted for the wrong color.</p>
+      <h3>Where it goes wrong: gradient lighting</h3>
+      <div class="eval-pair">
+      <figure><img src="/assets/eval/gradient-lighting-input.png" alt="Input: shapes on a background lit from the top: one background color, brightness ramps by 110 levels" class="pixelated" loading="lazy"><figcaption class="caption">Input</figcaption></figure>
+      <figure><img src="/assets/eval/gradient-lighting-output.png" alt="Output pattern colors for gradient-lighting" class="pixelated" loading="lazy"><figcaption class="caption">Output (32 beads, 8 colors)</figcaption></figure>
+      </div>
+      <p>In the design the background is one color, but here it is lit unevenly, so its brightness ramps from top to bottom. k-means only sees color distances: it was given 8 clusters for 4 real colors and spent the spare ones on slices of the ramp, which are clearly different shades (more than ΔE 3 apart), so the similar-color merge correctly keeps them. The background came back as 5 bands: the shade matched to it covers only 182 of its 781 beads and 4 extra colors took the other 611. The pattern has 11 regions instead of 4, and the shopping list asks for 5 background colors. Turning smoothing off does not help (59.2% of beads off, 11 regions). The median filter also clips the square corners (81 → 77 beads). Fix it in the photo (even light): the app cannot tell a lighting ramp from real shading, and 8 is the smallest palette it offers.</p>
+      <h3>Where it goes wrong: thin lines</h3>
+      <div class="eval-pair">
+      <figure><img src="/assets/eval/thin-lines-input.png" alt="Input: pen-thin lines: the line covers 2 of the 10 pixels of its bead column" class="pixelated" loading="lazy"><figcaption class="caption">Input</figcaption></figure>
+      <figure><img src="/assets/eval/thin-lines-output.png" alt="Output pattern colors for thin-lines" class="pixelated" loading="lazy"><figcaption class="caption">Output (29 beads, 8 colors)</figcaption></figure>
+      </div>
+      <p>Each line covers only 2 of the 10 pixels of its bead, so shrinking with INTER_AREA turns every line bead into a blend of about 20% ink and 80% paper. With the median filter (the default) #19191e disappeared completely and the red line came back as 3 pale pink spots (#efccc8, ΔE 75.6 from the true red), because the median keeps only the beads where lines cross. With smoothing off every line survives in the right place (6 of 6 regions, 0.0% of beads off), but in the blended colors (#19191e → #c9c9c6, #d62828 → #efccc8; palette error ΔE 49.23). A bead holds one color, so a line thinner than a bead cannot keep its color; draw lines at least one bead wide, turn smoothing off for line art, and pick the line beads by hand.</p>
+      <!-- EVAL:END -->
 
       <h2>OpenCV.js</h2>
-      <p><strong>OpenCV</strong> is a widely used open-source library for computer vision, written in C++.
-        <strong>OpenCV.js</strong> is the same library made to run in a web browser. The app uses a pinned copy
-        (version 4.13.0) that is served from this site, not from anyone else's server.</p>
+      <p><strong>OpenCV</strong> is a widely used open-source computer-vision library written in C++.
+        <strong>OpenCV.js</strong> is the same library built for the web browser. The app uses a pinned copy (version
+        4.13.0) served from this site, not from anyone else's server.</p>
 
       <h2>WebAssembly</h2>
-      <p><strong>WebAssembly</strong> (Wasm) is a compact format that lets code written in languages like C++ run in the
-        browser at close to native speed, inside the browser's security sandbox. OpenCV.js is OpenCV compiled to
-        WebAssembly. The app runs it in a <strong>Web Worker</strong>, a background thread, so the page never freezes
-        while the colors are being computed. The photo is capped at 1024 pixels on its long side first, which keeps the
-        work quick.</p>
+      <p><strong>WebAssembly</strong> (Wasm) lets code written in languages like C++ run in the browser at close to
+        native speed, inside the browser's security sandbox. OpenCV.js is OpenCV compiled to WebAssembly. The app runs
+        it in a <strong>Web Worker</strong>, a background thread, so the page never freezes. Photos are capped at
+        1024 pixels on the long side first, which keeps the work quick.</p>
 
       <h2>IndexedDB</h2>
-      <p><strong>IndexedDB</strong> is a database built into your browser. The gallery stores each sprite there: the
-        pixel-art PNG, a reduced copy of your photo, the palette, the sprite size, the number of colors, the date and a
-        name. That's why your gallery is still there after a refresh. The data stays on this device and this website
-        only. Use <em>Reset app data</em> at the bottom of the app to delete all of it.</p>
+      <p><strong>IndexedDB</strong> is a database built into your browser. The gallery keeps each pattern there: the
+        pattern image, the bead colors as a PNG, a reduced copy of your photo, the shopping list, the region counts and
+        your settings. That is why your gallery is still there after a refresh. The data stays on this device and this
+        website only. Use <em>Reset app data</em> at the bottom of the app to delete all of it.</p>
 
       <h2>Privacy</h2>
-      <p>No photo, sprite or setting is ever sent anywhere. The camera is used only when you press Take Photo, and it
-        turns off as soon as you capture or close it.</p>
+      <p>No photo, pattern or setting is ever sent anywhere. The camera is used only when you press Take Photo, and it
+        turns off as soon as you capture or close it. On phones, Take Photo opens your phone's own camera app instead.
+        If your photo shows people, remember that the pattern can still be recognisable.</p>
 
       <p><a class="btn btn-primary" href="/">Open the app</a> <a class="btn" href="/resources.html">See all resources</a></p>
     </article>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Resources · Pixel-Art Maker</title>
+  <title>Resources · Bead Pattern Maker</title>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles/tokens.css">
   <link rel="stylesheet" href="/styles/app.css">
@@ -12,8 +12,8 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar glass">
-    <a class="brand" href="/" aria-label="Pixel-Art Maker home">
-      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Pixel-Art Maker</span>
+    <a class="brand" href="/" aria-label="Bead Pattern Maker home">
+      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Bead Pattern Maker</span>
     </a>
     <nav class="topnav" aria-label="Pages">
       <a href="/">App</a>
@@ -34,6 +34,8 @@
         <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/README.md" rel="noopener noreferrer">README and deploy steps</a></li>
         <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/docs/report.md" rel="noopener noreferrer">Final report</a></li>
         <li><a href="/how-it-works.html">How it works (plain-language explanation)</a></li>
+        <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/docs/evaluation.md" rel="noopener noreferrer">Evaluation results (25 generated images with known answers)</a></li>
+        <li><a href="https://github.com/val1212-m/vm_cvfinal/blob/main/docs/paper-notes.md" rel="noopener noreferrer">Paper notes (problem, pipeline, choices, limits)</a></li>
       </ul>
 
       <h2>OpenCV.js (computer vision)</h2>
@@ -47,6 +49,15 @@
         <li><a href="https://docs.opencv.org/4.13.0/d1/d5c/tutorial_py_kmeans_opencv.html" rel="noopener noreferrer">K-means color quantization tutorial</a></li>
         <li><a href="https://docs.opencv.org/4.13.0/d9/d5d/classcv_1_1TermCriteria.html" rel="noopener noreferrer">TermCriteria</a></li>
         <li><a href="https://docs.opencv.org/4.13.0/dd/d6a/tutorial_js_filtering.html" rel="noopener noreferrer">Smoothing images (medianBlur, bilateralFilter)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d5/daa/tutorial_js_contours_begin.html" rel="noopener noreferrer">Contours: getting started (findContours, drawContours)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/dc/dcf/tutorial_js_contour_features.html" rel="noopener noreferrer">Contour features (boundingRect, area)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d9/d8b/tutorial_py_contours_hierarchy.html" rel="noopener noreferrer">Contours hierarchy (RETR_CCOMP)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html" rel="noopener noreferrer">Structural analysis and shape descriptors (findContours reference)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d7/d32/tutorial_js_histogram_begins.html" rel="noopener noreferrer">Histograms: find, plot, analyze (calcHist)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d6/dc7/group__imgproc__hist.html" rel="noopener noreferrer">calcHist reference</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d4/d86/group__imgproc__filter.html" rel="noopener noreferrer">Image filtering reference (medianBlur, bilateralFilter)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d6/d6e/group__imgproc__draw.html" rel="noopener noreferrer">Drawing functions (line, rectangle)</a></li>
+        <li><a href="https://docs.opencv.org/4.13.0/d2/de8/group__core__array.html" rel="noopener noreferrer">Core array operations (countNonZero)</a></li>
         <li><a href="https://github.com/opencv/opencv/releases/tag/4.13.0" rel="noopener noreferrer">OpenCV 4.13.0 release (source of vendor/opencv-4.13.0.js)</a></li>
       </ul>
 
@@ -70,6 +81,11 @@
       <h2>Browser APIs used by the app</h2>
       <ul class="links">
         <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia" rel="noopener noreferrer">MDN: getUserMedia (webcam)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/capture" rel="noopener noreferrer">MDN: the capture attribute (phone camera)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/accept" rel="noopener noreferrer">MDN: the accept attribute (image/*)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/pointer" rel="noopener noreferrer">MDN: pointer media feature (coarse = touch)</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/print" rel="noopener noreferrer">MDN: window.print()</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Printing" rel="noopener noreferrer">MDN: printing with CSS</a></li>
         <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/createImageBitmap" rel="noopener noreferrer">MDN: createImageBitmap</a></li>
         <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas/convertToBlob" rel="noopener noreferrer">MDN: OffscreenCanvas.convertToBlob (PNG export)</a></li>
         <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/image-rendering" rel="noopener noreferrer">MDN: image-rendering (pixelated)</a></li>
@@ -101,7 +117,29 @@
       <ul class="links">
         <li><a href="https://playwright.dev/docs/input#upload-files" rel="noopener noreferrer">Playwright: upload files</a></li>
         <li><a href="https://playwright.dev/docs/downloads" rel="noopener noreferrer">Playwright: downloads</a></li>
-        <li><a href="https://playwright.dev/docs/emulation" rel="noopener noreferrer">Playwright: emulation (dark mode, permissions)</a></li>
+        <li><a href="https://playwright.dev/docs/emulation" rel="noopener noreferrer">Playwright: emulation (dark mode, permissions, mobile viewport)</a></li>
+        <li><a href="https://playwright.dev/docs/browser-contexts" rel="noopener noreferrer">Playwright: isolated browser contexts (fresh, incognito-like profiles)</a></li>
+        <li><a href="https://playwright.dev/docs/api/class-filechooser" rel="noopener noreferrer">Playwright: FileChooser (camera input on phones)</a></li>
+        <li><a href="https://nodejs.org/api/test.html" rel="noopener noreferrer">Node.js test runner (node:test)</a></li>
+      </ul>
+
+      <h2>Evaluation method and color science</h2>
+      <ul class="links">
+        <li><a href="https://doi.org/10.1016/0734-189X(85)90016-7" rel="noopener noreferrer">Suzuki &amp; Abe (1985): Topological structural analysis of digitized binary images by border following (the algorithm behind findContours)</a></li>
+        <li><a href="https://doi.org/10.1002/nav.3800020109" rel="noopener noreferrer">Kuhn (1955): The Hungarian method for the assignment problem (palette matching)</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Hungarian_algorithm" rel="noopener noreferrer">Hungarian algorithm (overview)</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Color_difference#CIE76" rel="noopener noreferrer">Color difference: CIE76 ΔE and the just-noticeable difference of about 2.3</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/CIELAB_color_space" rel="noopener noreferrer">CIELAB color space (sRGB to Lab conversion)</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/SRGB" rel="noopener noreferrer">sRGB transfer function</a></li>
+        <li><a href="https://doi.org/10.1109/TIT.1982.1056489" rel="noopener noreferrer">Lloyd (1982): Least squares quantization in PCM (k-means)</a></li>
+        <li><a href="https://dl.acm.org/doi/10.5555/1283383.1283494" rel="noopener noreferrer">Arthur &amp; Vassilvitskii (2007): k-means++ (KMEANS_PP_CENTERS)</a></li>
+      </ul>
+
+      <h2>Credits</h2>
+      <ul class="links">
+        <li>Board sizes (29 beads = one small square pegboard, 58 = 2 × 2 boards) come from the project brief for Anya, a fuse-bead crafter.</li>
+        <li>All test and evaluation images are generated by code in this repository (<code>tests/fixtures/make-samples.mjs</code>, <code>tests/eval/make-eval-set.mjs</code>); no third-party images are used.</li>
+        <li>OpenCV is licensed under Apache 2.0 (<a href="https://github.com/opencv/opencv" rel="noopener noreferrer">github.com/opencv/opencv</a>).</li>
       </ul>
     </article>
   </main>

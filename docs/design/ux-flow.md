@@ -131,6 +131,10 @@ The same flow fits cross-stitch: one bead = one stitch.
 | note.none | No tiny spots: every color region is at least 3 beads. |
 | pattern.caption | One square per bead. Bold lines every 10 beads. Dark outlines show separate color regions; pink boxes mark tiny spots. |
 | privacy.camera | Your photo stays on this device. |
+| setting.smoothCaption | Off for drawings and line art · Median for photos (removes stray specks, but also 1–2 bead details) |
+
+The smoothing caption was added after Wave 2: the evaluation showed the median filter erases 1–2-bead details in clean
+drawings (3 true colors lost across 18 flat images) while it is needed for noisy photos.
 
 ## Accessibility additions
 - The switch is a native checkbox with `role="switch"`; label text is the full sentence.
