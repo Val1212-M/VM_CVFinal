@@ -29,7 +29,7 @@ export function renderGallery(list, emptyEl, sprites, { onOpen, onDownload, onDe
     name.textContent = s.name;                         // user-derived: textContent only
     const meta = document.createElement('p');
     meta.className = 'caption';
-    meta.textContent = `${s.width} × ${s.height} px · ${s.settings.paletteSize} colors · ${formatDate(s.createdAt)}`;
+    meta.textContent = `${s.width} × ${s.height} beads · ${s.palette.length} colors · ${formatDate(s.createdAt)}`;
 
     const row = document.createElement('div');
     row.className = 'row row-tight';

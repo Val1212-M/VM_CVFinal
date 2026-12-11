@@ -1,4 +1,6 @@
-/* OpenCV worker (owner: Otto, webassembly-expert). Contract: worker-protocol v1 (web-worker-protocol skill).
+/* OpenCV worker (owner: Otto, webassembly-expert). Contract: worker-protocol v2 (docs/team/contracts.md),
+ * additive over v1 (web-worker-protocol skill): settings pass through untouched, the result carries every
+ * pipeline-output v2 field and also transfers the pattern buffer.
  * CLASSIC worker on purpose: importScripts() is unavailable in module workers, and opencv.js is a classic script.
  * MDN: https://developer.mozilla.org/en-US/docs/Web/API/WorkerGlobalScope/importScripts
  * The worker's CSP comes from this script's own response (netlify.toml: /src/worker/*), which allows the eval that
@@ -76,10 +78,12 @@ self.onmessage = function (e) {
         return;
       }
       var r = pixelate(cvRef, img, msg.settings, function (stage) { post({ type: 'progress', id: id, stage: stage }); });
-      post({
-        type: 'result', id: id, w: r.w, h: r.h, scale: r.scale, sprite: r.sprite, preview: r.preview,
-        palette: r.palette, compactness: r.compactness, settings: r.settings, ms: r.ms, heapBytes: heapBytes()
-      }, [r.sprite.data.buffer, r.preview.data.buffer]);
+      var out = { type: 'result', id: id, heapBytes: heapBytes() };
+      for (var key in r) if (Object.prototype.hasOwnProperty.call(r, key)) out[key] = r[key];
+      out.type = 'result'; out.id = id;                   // the pipeline can never overwrite the envelope
+      var transfer = [r.sprite.data.buffer, r.preview.data.buffer];
+      if (r.pattern) transfer.push(r.pattern.data.buffer);
+      post(out, transfer);
     } catch (err) {
       post({ type: 'error', id: id, error: readableError(err), code: err instanceof RangeError ? 'settings' : 'cv' });
     }

@@ -1,4 +1,5 @@
-/* IndexedDB layer (owner: Hazel, indexeddb-expert). Contract: db-schema v1 (indexeddb-schema skill).
+/* IndexedDB layer (owner: Hazel, indexeddb-expert). Contract: db-schema v2 (docs/team/contracts.md),
+ * v1 + index `width` + backfilled `shoppingList` (migration case 1, inside the upgrade transaction).
  * Rules (indexeddb-resilience): stores/indexes only in onupgradeneeded (switch on oldVersion); never await anything
  * non-IndexedDB inside a transaction (Blobs are built BEFORE saveSprite is called); resolve writes on `complete`.
  * MDN: https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB
@@ -6,7 +7,8 @@
  *      https://developer.mozilla.org/en-US/docs/Web/API/StorageManager/estimate
  */
 export const DB_NAME = 'pixelart-db';
-export const DB_VERSION = 1;
+export const DB_VERSION = 2;
+export const SCHEMA_VERSION = 2;
 
 let dbPromise = null;
 const listeners = { blocked: new Set(), versionchange: new Set() };
@@ -15,7 +17,13 @@ const listeners = { blocked: new Set(), versionchange: new Set() };
 export function onDbEvent(type, fn) { listeners[type].add(fn); return () => listeners[type].delete(fn); }
 const emit = (type, detail) => listeners[type].forEach((fn) => { try { fn(detail); } catch { /* listener bug */ } });
 
-function upgrade(db, oldVersion) {
+/** v1 palette -> v2 shopping list (beads per color). Regions are unknown for old records (null). */
+export function shoppingListFromPalette(palette = []) {
+  return palette.map((p) => ({ hex: p.hex, r: p.r, g: p.g, b: p.b, beads: p.count,
+    regions: Number.isInteger(p.regions) ? p.regions : null, tiny: Number.isInteger(p.tiny) ? p.tiny : null }));
+}
+
+function upgrade(db, oldVersion, tx) {
   // Stepwise migrations: each case falls through to the next.
   switch (oldVersion) {
     case 0: {
@@ -26,7 +34,22 @@ function upgrade(db, oldVersion) {
       history.createIndex('at', 'at');
       history.createIndex('spriteId', 'spriteId');
     }
-    // case 1: future v2 migration goes here
+    // falls through
+    case 1: {
+      // v2: board-size index + bead shopping list. Uses the upgrade transaction only (no awaits, no other I/O).
+      const sprites = tx.objectStore('sprites');
+      if (!sprites.indexNames.contains('width')) sprites.createIndex('width', 'width');
+      if (oldVersion === 1) {
+        sprites.openCursor().onsuccess = (e) => {
+          const c = e.target.result;
+          if (!c) return;
+          const r = c.value;
+          if (!r.shoppingList) c.update({ ...r, shoppingList: shoppingListFromPalette(r.palette), regions: r.regions ?? null, schemaVersion: 2 });
+          c.continue();
+        };
+      }
+    }
+    // case 2: future v3 migration goes here
   }
 }
 
@@ -35,7 +58,7 @@ export function openDB() {
   dbPromise = new Promise((resolve, reject) => {
     let req;
     try { req = indexedDB.open(DB_NAME, DB_VERSION); } catch (e) { reject(e); return; }
-    req.onupgradeneeded = (e) => upgrade(req.result, e.oldVersion);
+    req.onupgradeneeded = (e) => upgrade(req.result, e.oldVersion, req.transaction);
     req.onblocked = (e) => emit('blocked', { oldVersion: e.oldVersion, newVersion: e.newVersion });
     req.onerror = () => reject(req.error);
     req.onsuccess = () => {
@@ -67,7 +90,8 @@ export function isQuotaError(err) {
 
 export async function saveSprite(record) {
   const db = await openDB();
-  const rec = { ...record, id: record.id || crypto.randomUUID(), createdAt: record.createdAt || Date.now() };
+  const rec = { ...record, id: record.id || crypto.randomUUID(), createdAt: record.createdAt || Date.now(), schemaVersion: SCHEMA_VERSION };
+  if (!rec.shoppingList && Array.isArray(rec.palette)) rec.shoppingList = shoppingListFromPalette(rec.palette);
   const tx = db.transaction(['sprites', 'history'], 'readwrite');
   tx.objectStore('sprites').put(rec);
   tx.objectStore('history').add({ at: rec.createdAt, action: 'create', spriteId: rec.id });

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Turn a photo into pixel art in your browser with OpenCV.js. Photos never leave your device.">
+  <meta name="description" content="Turn a photo into a fuse-bead or cross-stitch pattern with a bead shopping list, in your browser. Photos never leave your device.">
   <meta name="color-scheme" content="light dark">
-  <title>Pixel-Art Maker</title>
+  <title>Bead Pattern Maker</title>
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles/tokens.css">
   <link rel="stylesheet" href="/styles/app.css">
@@ -14,8 +14,8 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="topbar glass">
-    <a class="brand" href="/" aria-label="Pixel-Art Maker home">
-      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Pixel-Art Maker</span>
+    <a class="brand" href="/" aria-label="Bead Pattern Maker home">
+      <img src="/assets/icons/logo.svg" alt="" width="28" height="28"><span>Bead Pattern Maker</span>
     </a>
     <nav class="topnav" aria-label="Pages">
       <a href="/how-it-works.html">How it works</a>
@@ -30,18 +30,19 @@
 
   <main id="main" class="layout">
     <section class="card create" aria-labelledby="create-title">
-      <h1 id="create-title" class="title">Make pixel art from a photo</h1>
-      <p class="subtitle">Choose a photo, pick a size and a number of colors, then press Make Pixel Art.</p>
+      <h1 id="create-title" class="title">Turn a photo into a bead pattern</h1>
+      <p class="subtitle" data-testid="intro">Charting a photo onto graph paper and counting beads by hand takes about an hour per design. Upload a photo, pick a board size and a number of colors, and get a printable bead pattern and a shopping list in seconds. For fuse beads (Perler, Hama) and cross-stitch.</p>
 
       <div class="dropzone" data-testid="dropzone">
         <p class="dropzone-hint">Drop a photo here</p>
         <div class="row">
           <label class="btn btn-primary file-btn">
-            <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-testid="file-input" aria-label="Upload Photo">
+            <input type="file" accept="image/*" data-testid="file-input" aria-label="Upload Photo">
             Upload Photo
           </label>
           <button type="button" class="btn" data-testid="camera-open">Take Photo</button>
         </div>
+        <input type="file" accept="image/*" capture="environment" data-testid="capture-input" aria-label="Take Photo with the camera" hidden>
       </div>
 
       <div class="camera" data-testid="camera" hidden>
@@ -63,12 +64,15 @@
 
       <div class="settings">
         <div class="setting">
-          <span class="setting-label" id="lbl-width">Sprite width</span>
-          <div class="segmented" role="radiogroup" aria-labelledby="lbl-width" data-setting="spriteWidth">
+          <span class="setting-label" id="lbl-width">Board width (beads)</span>
+          <div class="segmented segmented-wide" role="radiogroup" aria-labelledby="lbl-width" aria-describedby="cap-width" data-setting="spriteWidth">
+            <button type="button" role="radio" data-value="29">29</button>
             <button type="button" role="radio" data-value="32">32</button>
+            <button type="button" role="radio" data-value="58">58</button>
             <button type="button" role="radio" data-value="64">64</button>
             <button type="button" role="radio" data-value="128">128</button>
           </div>
+          <span class="caption" id="cap-width">29 = one small pegboard · 58 = 2 × 2 boards</span>
         </div>
         <div class="setting">
           <span class="setting-label" id="lbl-colors">Colors</span>
@@ -86,11 +90,15 @@
             <button type="button" role="radio" data-value="bilateral">Bilateral</button>
           </div>
         </div>
+        <label class="toggle">
+          <input type="checkbox" role="switch" data-testid="merge-tiny">
+          <span>Merge tiny spots (1–2 beads) into a neighbour</span>
+        </label>
       </div>
 
       <div class="row actions">
         <button type="button" class="btn btn-primary btn-large" data-testid="generate" disabled>
-          <span class="spinner" aria-hidden="true"></span><span class="btn-label">Make Pixel Art</span>
+          <span class="spinner" aria-hidden="true"></span><span class="btn-label">Make Pattern</span>
         </button>
         <button type="button" class="btn" data-testid="cancel" hidden>Cancel</button>
       </div>
@@ -100,10 +108,11 @@
 
     <section class="card result" aria-labelledby="result-title" data-testid="result" hidden>
       <div class="result-head">
-        <h2 id="result-title" class="title">Your pixel art</h2>
+        <h2 id="result-title" class="title">Your bead pattern</h2>
         <div class="segmented segmented-small" role="radiogroup" aria-label="View" data-view>
           <button type="button" role="radio" data-value="side">Side by side</button>
           <button type="button" role="radio" data-value="slider">Slider</button>
+          <button type="button" role="radio" data-value="pattern">Pattern</button>
         </div>
       </div>
       <div class="compare" data-testid="compare" data-mode="side">
@@ -112,21 +121,33 @@
           <figcaption class="tag">Before</figcaption>
         </figure>
         <figure class="pane pane-after">
-          <canvas class="canvas-after" data-testid="after-canvas" aria-label="After: pixel art"></canvas>
+          <canvas class="canvas-after" data-testid="after-canvas" aria-label="After: bead colors"></canvas>
           <figcaption class="tag">After</figcaption>
         </figure>
       </div>
+      <figure class="pattern-pane" data-testid="pattern-pane" data-fit="true" hidden>
+        <div class="pattern-scroll">
+          <canvas data-testid="pattern-canvas" aria-label="Printable bead pattern: one square per bead, outlined color regions, tiny spots boxed in pink"></canvas>
+        </div>
+        <figcaption class="caption">One square per bead. Bold lines every 10 beads. Dark outlines show separate color regions; pink boxes mark tiny spots.
+          <button type="button" class="btn btn-small" data-testid="pattern-zoom">Show full size</button></figcaption>
+      </figure>
       <label class="slider-row" data-testid="slider-row" hidden>
         <span class="caption">Before</span>
         <input type="range" min="0" max="100" value="50" data-testid="compare-slider" aria-label="Compare before and after">
         <span class="caption">After</span>
       </label>
       <p class="meta" data-testid="result-meta"></p>
-      <h3 class="section-title" id="palette-title">Palette</h3>
-      <ul class="palette" data-testid="palette" aria-labelledby="palette-title"></ul>
+      <h3 class="section-title" id="palette-title">Bead shopping list</h3>
+      <p class="bead-total" data-testid="bead-total"></p>
+      <ul class="palette beads" data-testid="palette" aria-labelledby="palette-title"></ul>
+      <p class="note" role="status" aria-live="polite" data-testid="tiny-note"></p>
       <div class="row">
         <button type="button" class="btn btn-primary" data-testid="download">Download PNG</button>
         <button type="button" class="btn" data-testid="download-big">Download ×8</button>
+        <button type="button" class="btn" data-testid="download-pattern">Download Pattern</button>
+        <button type="button" class="btn" data-testid="print-pattern">Print Pattern</button>
+        <button type="button" class="btn" data-testid="download-list">Download List (CSV)</button>
       </div>
     </section>
 
@@ -135,13 +156,14 @@
         <h2 id="gallery-title" class="title">Gallery</h2>
         <p class="caption" data-testid="storage"></p>
       </div>
-      <p class="caption" data-testid="gallery-empty">Your sprites will appear here.</p>
+      <p class="caption" data-testid="gallery-empty">Your patterns will appear here.</p>
       <ul class="gallery-grid" data-testid="gallery"></ul>
     </section>
   </main>
 
   <footer class="footer">
     <p>Photos never leave your device. Everything runs in your browser.</p>
+    <p>Made for Anya and every crafter who used to chart patterns by hand.</p>
     <p><a href="/how-it-works.html">How it works</a> · <a href="/resources.html">Resources</a></p>
     <button type="button" class="btn btn-danger-quiet" data-testid="reset">Reset app data</button>
   </footer>

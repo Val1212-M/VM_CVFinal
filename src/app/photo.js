@@ -2,7 +2,9 @@
 import { toCappedImageData, MAX_SIDE } from '../worker/cv-client.js';
 
 export const MAX_BYTES = 25 * 1024 * 1024;
-const OK_TYPES = ['image/png', 'image/jpeg', 'image/webp', 'image/gif'];
+// Any image type the browser can decode (phones may hand over HEIC/AVIF from the photo library or camera);
+// createImageBitmap is the real check. An empty type (unknown extension) is also left to the decoder.
+const isImageType = (t) => t === '' || /^image\//.test(t);
 
 export class PhotoError extends Error {
   constructor(message, code) { super(message); this.name = 'PhotoError'; this.code = code; }
@@ -21,14 +23,14 @@ function baseName(name) {
 }
 
 /** File -> { imageData (capped), bitmap, blob, name, source } */
-export async function loadFile(file) {
-  if (!OK_TYPES.includes(file.type))
+export async function loadFile(file, sourceKind = 'upload') {
+  if (!isImageType(file.type))
     throw new PhotoError("This file type isn't supported. Try a JPEG, PNG or WebP photo.", 'type');
   if (file.size > MAX_BYTES) throw new PhotoError('This photo is larger than 25 MB. Try a smaller one.', 'size');
   let bmp;
   try { bmp = await createImageBitmap(file); }
   catch { throw new PhotoError("This photo couldn't be opened. It may be damaged.", 'decode'); }
-  return fromBitmap(bmp, baseName(file.name), 'upload');
+  return fromBitmap(bmp, sourceKind === 'webcam' ? 'Camera photo' : baseName(file.name), sourceKind);
 }
 
 /** Any drawable (ImageBitmap, video frame) -> photo object capped at MAX_SIDE. */

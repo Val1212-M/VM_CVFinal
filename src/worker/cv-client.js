@@ -1,4 +1,4 @@
-/* Main-thread client for the OpenCV worker (owner: Otto, webassembly-expert). Contract: worker-protocol v1.
+/* Main-thread client for the OpenCV worker (owner: Otto, webassembly-expert). Contract: worker-protocol v2 (additive).
  * - loads opencv.js once per worker (the worker is kept alive across jobs)
  * - one job at a time (requests are queued), boot timeout, per-job watchdog, cancel = terminate + respawn
  * - caps the input at MAX_SIDE on the long side before anything reaches OpenCV
@@ -29,7 +29,7 @@ export function toCappedImageData(source, maxSide = MAX_SIDE) {
 }
 
 export class CvClient extends EventTarget {
-  constructor(url = '/src/worker/cv-worker.js', { bootMs = 30000, jobMs = 20000 } = {}) {
+  constructor(url = '/src/worker/cv-worker.js', { bootMs = 90000, jobMs = 20000 } = {}) {
     super();
     Object.assign(this, { url, bootMs, jobMs, nextId: 1, pending: new Map(), restarts: 0, version: null, state: 'loading', gen: 0, lastRestart: null });
     this.queue = Promise.resolve();

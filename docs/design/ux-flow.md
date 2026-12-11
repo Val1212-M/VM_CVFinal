@@ -78,3 +78,61 @@ use a confirm dialog with the destructive button labelled by its action.
 - Every control reachable by Tab, visible focus ring (`--color-focus`), targets ≥ 44 × 44 px.
 - Status in a polite live region; errors `role=alert`. Swatches show the hex as text.
 - Respect `prefers-reduced-motion` and `prefers-reduced-transparency`.
+
+
+---
+
+# Release 2 (2026-12-11): Bead Pattern Maker for Anya (owner: Wren)
+
+**Who:** Anya, a hobbyist who sells fuse-bead (Perler) keychains at craft fairs. Today she spends about an hour per
+design charting a photo onto graph paper and counting beads by color. **Job to be done:** "Give me a pattern I can
+print and lay next to my pegboard, and tell me how many beads of each color to buy or pull from my stash."
+The same flow fits cross-stitch: one bead = one stitch.
+
+## Changes to the layout
+1. **Header and title:** "Bead Pattern Maker". Intro states Anya's problem in one sentence, then the promise
+   (a printable pattern and a bead shopping list in seconds, on her own device).
+2. **Source row:** Upload Photo (any image type the browser can open) · Take Photo. On a phone or tablet
+   (coarse pointer) or a browser without `getUserMedia`, **Take Photo opens the system camera** through
+   `<input type="file" accept="image/*" capture="environment">` instead of the in-page preview. HIG *Camera and
+   photos*: prefer the system UI when it does the job.
+3. **Board width (beads):** segmented 29 · 32 · 58 · 64 · 128 (default 64, unchanged). Caption below:
+   "29 = one small pegboard · 58 = 2 × 2 boards".
+4. **Merge tiny spots** switch (`role=switch`, off by default): "Merge tiny spots (1–2 beads) into a neighbour".
+   Same rule as D6: changing it does not re-run; the button reads **Make Again**.
+5. **Primary button:** **Make Pattern** (then **Make Again**).
+6. **Result card** "Your bead pattern". View control: **Side by side · Slider · Pattern**. Pattern shows the printable
+   chart: one square per bead, bold line every 10 beads, a heavy seam where 29-bead pegboards meet, dark outlines
+   around every separate color region, and **pink boxes around tiny spots**.
+7. **Bead shopping list** (replaces the bare palette, same list element): one row per color, in count order:
+   swatch · hex (text, never color alone) · "N beads" · "R regions · T tiny". Total line below:
+   "841 beads · 6 colors · 23 regions".
+8. **Tiny-spot note** (polite status text under the list), see copy.
+9. **Actions:** Download PNG · Download ×8 · **Download Pattern** · **Print Pattern** · **Download List (CSV)**.
+   Print shows only the pattern and the shopping list (print stylesheet).
+10. Gallery items open with their saved pattern and list. Sprites saved before this release show "–" for regions.
+
+## Copy deck additions and changes
+| Key | Text |
+|---|---|
+| title | Bead Pattern Maker |
+| intro | Charting a photo onto graph paper and counting beads by hand takes about an hour per design. Upload a photo, pick a board size and a number of colors, and get a printable bead pattern and a shopping list in seconds. |
+| setting.width | Board width (beads) |
+| setting.widthCaption | 29 = one small pegboard · 58 = 2 × 2 boards |
+| setting.merge | Merge tiny spots (1–2 beads) into a neighbour |
+| button.make | Make Pattern |
+| status.working | Making your pattern… |
+| status.done | Pattern ready, {w} by {h} beads, {k} colors. |
+| list.title | Bead shopping list |
+| list.row | {n} beads · {r} regions · {t} tiny |
+| list.total | {beads} beads · {k} colors · {regions} regions |
+| note.tiny | {n} tiny spots (1–2 beads) are boxed in pink on the pattern. They are fiddly to place. Turn on Merge tiny spots and press Make Again to fold them into a neighbouring color. |
+| note.merged | {m} tiny spots were merged into a neighbouring color. |
+| note.none | No tiny spots: every color region is at least 3 beads. |
+| pattern.caption | One square per bead. Bold lines every 10 beads. Dark outlines show separate color regions; pink boxes mark tiny spots. |
+| privacy.camera | Your photo stays on this device. |
+
+## Accessibility additions
+- The switch is a native checkbox with `role="switch"`; label text is the full sentence.
+- Pattern canvas has an `aria-label`; the same information is in the text list (counts, regions, tiny).
+- Phone: every control ≥ 44 × 44 px; no horizontal page scroll at 390 px; the pattern scrolls inside its own box.

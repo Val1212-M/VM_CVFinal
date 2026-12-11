@@ -29,3 +29,17 @@ export function downloadBlob(blob, name) {
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+/** Bead shopping list as CSV (opens in any spreadsheet). Values are numbers and hex codes only: no user text. */
+export function shoppingListCsv(palette, { w, h } = {}) {
+  const rows = [['color', 'hex', 'beads', 'regions', 'tiny_regions']];
+  palette.forEach((p, i) => rows.push([i + 1, p.hex, p.count, Number.isInteger(p.regions) ? p.regions : '', Number.isInteger(p.tiny) ? p.tiny : '']));
+  rows.push(['total', '', palette.reduce((a, p) => a + p.count, 0), '', '']);
+  if (w && h) rows.push(['board', `${w}x${h}`, '', '', '']);
+  return new Blob([rows.map((r) => r.join(',')).join('\r\n') + '\r\n'], { type: 'text/csv' });
+}
+
+export function patternFileName({ w, h, k, date = new Date() }, ext = 'png') {
+  const d = date.toISOString().slice(0, 10).replace(/-/g, '');
+  return `bead-${ext === 'csv' ? 'list' : 'pattern'}-${w}x${h}-${k}c-${d}`.replace(/[^a-z0-9-]/g, '') + '.' + ext;
+}

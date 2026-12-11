@@ -8,21 +8,27 @@ export const COPY = {
   engineReady: 'Engine ready',
   engineFailed: 'Pixel engine failed to load',
   photoReady: 'Photo ready.',
-  working: 'Making pixel art…',
-  done: (w, h, k) => `Pixel art ready, ${w} by ${h}, ${k} colors.`,
+  working: 'Making your pattern…',
+  done: (w, h, k) => `Pattern ready, ${w} by ${h} beads, ${k} colors.`,
   saved: 'Saved to gallery.',
   cancelled: 'Cancelled. Your settings are kept.',
   errEngine: "The pixel engine couldn't load. Check your connection and try again.",
-  errJob: 'Something went wrong while making pixel art. Try again.',
-  errTimeout: 'That took too long, so it was stopped. Try a smaller sprite width.',
+  errJob: 'Something went wrong while making the pattern. Try again.',
+  errTimeout: 'That took too long, so it was stopped. Try a smaller board width.',
   errCameraDenied: 'Camera access is off. Allow it in your browser settings, or upload a photo instead.',
   errCameraMissing: 'No camera was found. Upload a photo instead.',
   errCamera: "The camera couldn't start. Upload a photo instead.",
   errQuota: 'Storage is full. Delete some sprites from the gallery and try again.',
-  errBlocked: 'Pixel-Art Maker is open in another tab. Close the other tab to finish updating.',
-  errDbUnavailable: "The gallery isn't available in this browser mode. You can still make and download pixel art.",
-  versionChanged: 'Pixel-Art Maker was updated in another tab. Reload this page to keep using the gallery.',
-  galleryEmpty: 'Your sprites will appear here.',
+  errBlocked: 'Bead Pattern Maker is open in another tab. Close the other tab to finish updating.',
+  errDbUnavailable: "The gallery isn't available in this browser mode. You can still make and download patterns.",
+  versionChanged: 'Bead Pattern Maker was updated in another tab. Reload this page to keep using the gallery.',
+  galleryEmpty: 'Your patterns will appear here.',
+  listRow: (n, r, t) => `${n} beads · ${r === null || r === undefined ? '–' : r} regions · ${t === null || t === undefined ? '–' : t} tiny`,
+  listTotal: (beads, k, regions) => `${beads} beads · ${k} colors · ${regions === null ? '–' : regions} regions`,
+  noteTiny: (n) => `${n} tiny ${n === 1 ? 'spot' : 'spots'} (1–2 beads) ${n === 1 ? 'is' : 'are'} boxed in pink on the pattern. They are fiddly to place. Turn on Merge tiny spots and press Make Again to fold them into a neighbouring color.`,
+  noteMerged: (m) => `${m} tiny ${m === 1 ? 'spot was' : 'spots were'} merged into a neighbouring color.`,
+  noteNone: 'No tiny spots: every color region is at least 3 beads.',
+  noteUnknown: 'Saved before region counting existed. Make it again to count regions and tiny spots.',
 };
 
 /** Segmented control (role=radiogroup): click + arrow keys, roving tabindex. */
@@ -68,6 +74,7 @@ export function drawSmooth(canvas, bitmap, width, height) {
   ctx.drawImage(bitmap, 0, 0, width, height);
 }
 
+/** Bead shopping list: one row per color (swatch, hex as text, beads, regions, tiny). Same list element as v1. */
 export function renderPalette(list, palette) {
   list.replaceChildren();
   for (const p of palette) {
@@ -77,11 +84,22 @@ export function renderPalette(list, palette) {
     chip.className = 'swatch-chip';
     chip.style.backgroundColor = p.hex;                 // CSSOM, allowed under style-src 'self'
     chip.setAttribute('aria-hidden', 'true');
+    const text = document.createElement('span');
+    text.className = 'swatch-text';
     const label = document.createElement('span');
     label.className = 'swatch-hex';
     label.textContent = p.hex;
-    li.title = `${p.hex} · ${p.count} pixels`;
-    li.append(chip, label);
+    const beads = document.createElement('span');
+    beads.className = 'swatch-beads';
+    beads.textContent = `${p.count} beads`;
+    const regions = document.createElement('span');
+    regions.className = 'swatch-regions';
+    const r = Number.isInteger(p.regions) ? p.regions : null, t = Number.isInteger(p.tiny) ? p.tiny : null;
+    regions.textContent = `${r === null ? '–' : r} regions · ${t === null ? '–' : t} tiny`;
+    if (t) regions.classList.add('has-tiny');
+    li.title = `${p.hex} · ${p.count} beads`;
+    text.append(label, beads, regions);
+    li.append(chip, text);
     list.append(li);
   }
 }

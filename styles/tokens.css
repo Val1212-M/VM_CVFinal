@@ -11,6 +11,7 @@
   --color-focus: #2f5fd8;       --color-separator: rgba(60, 60, 67, .18);
   --color-checker-a: #e7e9ee;   --color-checker-b: #f7f8fa;
   --color-segment-on: #ffffff;
+  --color-tiny: #b0005f;        --color-grid: rgba(60, 60, 67, .28);
   /* glass */
   --glass-tint: rgba(255, 255, 255, .62); --glass-blur: 24px;
   --glass-stroke: rgba(255, 255, 255, .55); --glass-highlight: rgba(255, 255, 255, .8);
@@ -36,6 +37,7 @@
     --color-separator: rgba(255, 255, 255, .14);
     --color-checker-a: #24272e; --color-checker-b: #2c3038;
     --color-segment-on: #3b404c;
+    --color-tiny: #ff7ab8;       --color-grid: rgba(255, 255, 255, .22);
     --glass-tint: rgba(30, 32, 38, .55); --glass-stroke: rgba(255, 255, 255, .12);
     --glass-highlight: rgba(255, 255, 255, .18);
     --glass-edge: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 -1px 0 rgba(0, 0, 0, .3);

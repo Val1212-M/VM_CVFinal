@@ -55,7 +55,7 @@ async function upload(page, file) {
 }
 async function generate(page) {
   await page.click(tid('generate'));
-  await page.waitForFunction(() => /Pixel art ready/.test(document.querySelector('[data-testid="status"]').textContent)
+  await page.waitForFunction(() => /Pattern ready/.test(document.querySelector('[data-testid="status"]').textContent)
     && document.body.dataset.busy === 'false', null, { timeout: 30_000 });
 }
 /** Decode PNG bytes in the page (no network): returns size + unique colors. */
@@ -132,7 +132,7 @@ test('pipeline: every sprite width x palette size gives exact width, <= K colors
     assert.ok(swatches >= 2 && swatches <= k, `${swatches} swatches <= ${k}`);
     const meta = await page.textContent(tid('result-meta'));
     const expectH = Math.round(640 * w / 960);
-    assert.ok(meta.startsWith(`${w} × ${expectH} px`), meta);
+    assert.ok(meta.startsWith(`${w} × ${expectH} beads`), meta);
     // Download the native PNG and check it
     const [dl] = await Promise.all([page.waitForEvent('download'), page.click(tid('download'))]);
     assert.match(dl.suggestedFilename(), new RegExp(`^pixelart-${w}x${expectH}-${swatches}c-\\d{8}\\.png$`));
@@ -194,7 +194,7 @@ test('gallery: survives a reload, settings restored, open and delete work', asyn
   await page.waitForFunction(() => document.querySelectorAll('[data-testid="gallery"] li').length === 2);
   assert.equal(await page.getAttribute('[data-setting="spriteWidth"] [data-value="32"]', 'aria-checked'), 'true');
   assert.equal(await page.getAttribute('[data-setting="paletteSize"] [data-value="16"]', 'aria-checked'), 'true');
-  // stored record shape (db-schema v1)
+  // stored record shape (db-schema v2: v1 fields + shoppingList, regions, pattern)
   const rec = await page.evaluate(() => new Promise((res) => {
     indexedDB.open('pixelart-db').onsuccess = (e) => {
       const db = e.target.result;
@@ -207,7 +207,7 @@ test('gallery: survives a reload, settings restored, open and delete work', asyn
       };
     };
   }));
-  assert.equal(rec.n, 2); assert.equal(rec.version, 1);
+  assert.equal(rec.n, 2); assert.equal(rec.version, 2);   // db-schema v2 (release 2)
   assert.deepEqual(rec.stores.sort(), ['history', 'settings', 'sprites']);
   assert.ok(rec.originalIsBlob); assert.equal(rec.spriteType, 'image/png'); assert.equal(rec.w, 32);
   assert.equal(rec.k, 16); assert.ok(rec.palette <= 16); assert.ok(rec.hasDate); assert.ok(rec.name.length > 0);
